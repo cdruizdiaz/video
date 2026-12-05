@@ -23,6 +23,7 @@ public/trabajos/*/img/*
 public/biblioteca/**/*.*
 !public/biblioteca/**/.gitkeep
 !public/biblioteca/LICENCIAS-mixkit.json
+!public/biblioteca/REGISTRO-audio.json
 
 # Herramientas y archivos temporales pesados
 .venv/

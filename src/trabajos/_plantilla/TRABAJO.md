@@ -29,7 +29,7 @@
 
 ## Decisiones
 - **Plantilla:**
-- **Música:** (tema, fuente, id, sha256 del original — primeros 12 caracteres, de `public/biblioteca/LICENCIAS-mixkit.json` —, tramo usado, LUFS)
+- **Música:** (la anota sola `node scripts/audio.mjs usar` en "Audio elegido": tema, fuente, id, link, sha256, tramo y LUFS; Mixkit: de `public/biblioteca/LICENCIAS-mixkit.json`)
 - **Otras:**
 
 ## Entregas
