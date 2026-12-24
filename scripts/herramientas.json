@@ -6,6 +6,7 @@
   "whisperVersion": "1.9.6",
   "modeloWhisper": "large-v3-turbo-q8_0",
   "carpetaModelosWhisper": "C:/Videos/_herramientas/modelos-whisper",
+  "modeloBirefnet": "C:/Videos/_herramientas/modelos-birefnet/BiRefNet_lite.onnx",
   "modeloParakeet": "C:/Videos/_herramientas/modelos-parakeet/ggml-parakeet-tdt-0.6b-v3-q8_0.bin",
   "python": "C:/Videos/_herramientas/.venv/Scripts/python.exe",
   "deepFilter": "C:/Videos/_herramientas/.venv/Scripts/deepFilter.exe",

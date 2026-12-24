@@ -73,6 +73,7 @@ NO usar el --vad de whisper-cli.
 | Carpeta en _herramientas | Archivo                                  | Para qué                                   | Fuente |
 |--------------------------|------------------------------------------|--------------------------------------------|--------|
 | modelos-whisper/         | ggml-large-v3-turbo-q8_0.bin (~870 MB)   | transcripción (el que se usa)              | huggingface.co/ggerganov/whisper.cpp (lo baja instalar-whisper.mjs) |
+| modelos-birefnet/        | BiRefNet_lite.onnx (224 MB; es onnx/model.onnx renombrado; sha256 5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333) | mascaras.py --motor birefnet | huggingface.co/onnx-community/BiRefNet_lite-ONNX (MIT) |
 | modelos-parakeet/        | ggml-parakeet-tdt-0.6b-v3-q8_0.bin (669 MB; sha256 4d64e9e96c2792186d072fde0034df0ad670cf680a2f53069052ead827fd600e) | transcribir.mjs --motor parakeet (el programa ya viene con whisper.cpp 1.9.6) | huggingface.co/ggml-org/parakeet-GGUF (modelo de NVIDIA, CC-BY-4.0) |
 | modelos-whisper/         | ggml-large-v3-turbo.bin (f16, 1,6 GB)    | OPCIONAL, respaldo; no se usa              | ídem |
 | modelos-mediapipe/       | blaze_face_short_range.tflite            | detección de caras (encuadre 9:16, hoja de fragmentos) | storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/latest/ |
