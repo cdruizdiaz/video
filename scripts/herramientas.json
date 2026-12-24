@@ -26,5 +26,7 @@
   "carpetaCola": "C:/Videos/cola",
   "carpetaClientes": "C:/Users/LUCIA/Documents/RASTRO/Clientes",
   "carpetaBibliotecaAudio": "C:/Videos/biblioteca-audio",
-  "bandejaAudio": "C:/Videos/bandeja_audio"
+  "bandejaAudio": "C:/Videos/bandeja_audio",
+  "earshotPython": "C:/Videos/_herramientas/earshot/.venv/Scripts/python.exe",
+  "earshotHome": "C:/Videos/_herramientas/earshot/cache"
 }

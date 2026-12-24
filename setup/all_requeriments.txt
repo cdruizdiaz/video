@@ -55,6 +55,15 @@ Opcional / manual:
 | ffmpeg/       | junction al ffmpeg de winget (ver punto 2) | —                                                            | ffmpeg/bin/ffmpeg.exe, ffprobe.exe      |
 | propainter/   | ProPainter (OPCIONAL; licencia NO comercial: solo trabajos personales, en la Ryzen) | git clone github.com/sczhou/ProPainter + pesos de sus releases en weights/ (ProPainter.pth, raft-things.pth, recurrent_flow_completion.pth) | propainter/inference_propainter.py (nivel 2 de scripts/limpiar_persona.py) |
 
+Earshot 1.0.0 (MIT; ordena efectos por cómo suenan, scripts/audio.mjs sfx oir). OPCIONAL, ~2,5 GB, entorno propio (pide
+torch y transformers nuevos: NO instalarlo en el .venv de la suite):
+  py -3.11 -m venv C:\Videos\_herramientas\earshot\.venv
+  <ese python> -m pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+  <ese python> -m pip install "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@v1.0.0"
+  con EARSHOT_HOME=C:/Videos/_herramientas/earshot/cache y ffmpeg en el PATH: <ese python> -m earshot doctor --fetch
+  después: node scripts/audio.mjs sfx oir   (escucha la biblioteca una vez y lo guarda)
+Desinstalar: borrar C:\Videos\_herramientas\earshot.
+
 Notas whisper.cpp: desde la 1.9.3 los .zip de Windows están en el release "nightly" que enlaza cada versión, no en la versión. Cada versión en su carpeta; la activa la dice herramientas.json.
 NO usar el --vad de whisper-cli.
 

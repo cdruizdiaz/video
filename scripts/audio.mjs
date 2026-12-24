@@ -27,6 +27,9 @@
 //   node scripts/audio.mjs sfx indexar                      indexa C:/Videos/biblioteca-audio/sfx/** (Sonniss, etc.)
 //   node scripts/audio.mjs sfx buscar <términos> [--max 20] [--hasta-s 3]   (acepta castellano: "golpe", "viento"…)
 //        → lista numerada + tmp/sfx-busqueda.html para escucharlos
+//   node scripts/audio.mjs sfx oir "<descripción en inglés>" [--max 20] [--hasta-s 3] [--en <términos>]
+//        → ordena por cómo SUENAN (Earshot), no por el nombre: "a short dull thud"; --en limita a lo que da buscar
+//        (la primera vez escucha toda la biblioteca y lo guarda; sin descripción, solo eso)
 //   node scripts/audio.mjs sfx usar <n|ruta> <trabajo> [--nombre x]   → public/trabajos/<trabajo>/audio/sfx_<nombre>.wav
 //   node scripts/audio.mjs verificar                        archivos faltantes o cambiados (sha256), sin red
 import { execFileSync, spawnSync } from "node:child_process";
@@ -543,12 +546,17 @@ function sfxBuscar() {
     .filter((e) => e.puntaje > 0)
     .sort((a, b) => b.puntaje - a.puntaje || a.duracionSeg - b.duracionSeg)
     .slice(0, max);
+  mostrarEfectos(consulta, res);
+}
+
+// Lista numerada + página para escucharlos; "sfx usar <n>" toma el número de acá
+function mostrarEfectos(consulta, res) {
   fs.mkdirSync(path.dirname(BUSQUEDA_SFX), { recursive: true });
   fs.writeFileSync(BUSQUEDA_SFX, JSON.stringify({ consulta, fecha: new Date().toISOString(), resultados: res }, null, 2));
   const filas = res
     .map(
       (e, i) =>
-        `<tr><td>${i + 1}</td><td><b>${e.nombre}</b><br><small>${e.fuente} · ${e.carpeta}</small></td><td>${e.duracionSeg} s</td>` +
+        `<tr><td>${i + 1}</td><td><b>${e.nombre}</b><br><small>${e.fuente} · ${e.carpeta}</small></td><td>${e.duracionSeg} s${e.veredicto ? `<br><small>${e.veredicto}</small>` : ""}</td>` +
         `<td><audio controls preload="none" src="file:///${posix(path.join(BIB, "sfx", e.ruta))}"></audio></td></tr>`,
     )
     .join("");
@@ -557,8 +565,38 @@ function sfxBuscar() {
     `<!DOCTYPE html><meta charset="utf-8"><title>Efectos: ${consulta}</title><style>body{font-family:system-ui;margin:24px}td{padding:6px 10px;border-bottom:1px solid #eee}small{color:#777}</style>` +
       `<h2>Efectos: "${consulta}"</h2><p>Elegí por número: <code>node scripts/audio.mjs sfx usar &lt;n&gt; &lt;trabajo&gt;</code></p><table>${filas}</table>`,
   );
-  res.forEach((e, i) => console.log(`${String(i + 1).padStart(3)}. ${e.nombre}  (${e.duracionSeg} s · ${e.fuente} · ${e.carpeta})`));
+  res.forEach((e, i) => console.log(`${String(i + 1).padStart(3)}. ${e.nombre}  (${e.duracionSeg} s · ${e.fuente} · ${e.carpeta})${e.veredicto ? ` [${e.veredicto} ${e.z}]` : ""}`));
   console.log(`${res.length} resultado(s) · para escucharlos: ${rel(BUSQUEDA_SFX.replace(/\.json$/, ".html"))}`);
+}
+
+function sfxOir() {
+  const consulta = posicionales().slice(2).join(" ");
+  if (!HERR.earshotPython || !fs.existsSync(HERR.earshotPython)) throw new Error("Falta Earshot (earshotPython en herramientas.json): ver setup/all_requeriments.txt");
+  const indice = leerJson(INDICE_SFX, null);
+  if (!indice) throw new Error("No hay índice: correr  sfx indexar");
+  const hastaS = opcion("--hasta-s") ? Number(opcion("--hasta-s")) : Infinity;
+  const grupos = opcion("--en") ? terminosDeBusqueda(opcion("--en")) : null;
+  const porRuta = new Map(
+    indice.efectos
+      .filter((e) => e.duracionSeg <= hastaS && (!grupos || puntajeEfecto(e, grupos) > 0))
+      .map((e) => [posix(path.join(BIB, "sfx", e.ruta)), e]),
+  );
+  if (!porRuta.size) throw new Error("Ningún efecto cumple el filtro");
+  const pedido = BUSQUEDA_SFX.replace(/\.json$/, "-pedido.json");
+  const salida = BUSQUEDA_SFX.replace(/\.json$/, "-oido.json");
+  fs.mkdirSync(path.dirname(pedido), { recursive: true });
+  fs.writeFileSync(pedido, JSON.stringify({ archivos: [...porRuta.keys()], consulta, max: Number(opcion("--max", 20)) }));
+  // Earshot llama a ffmpeg por su nombre: su carpeta va en el PATH (con la clave que ya usa el sistema, Path o PATH)
+  const clavePath = Object.keys(process.env).find((k) => k.toUpperCase() === "PATH") ?? "PATH";
+  const r = spawnSync(HERR.earshotPython, [path.join(RAIZ, "scripts/oir_sfx.py"), pedido, salida], {
+    stdio: ["ignore", "inherit", "pipe"],
+    encoding: "utf8",
+    env: { ...process.env, [clavePath]: `${path.dirname(FFMPEG)};${process.env[clavePath] ?? ""}`, EARSHOT_HOME: HERR.earshotHome, EARSHOT_OFFLINE: "1", PYTHONUTF8: "1" },
+  });
+  if (r.status !== 0) throw new Error(`Earshot falló:\n${(r.stderr || "").slice(-1500)}`);
+  if (!consulta) return console.log(`${porRuta.size} efectos escuchados y guardados`);
+  const res = leerJson(salida, { resultados: [] }).resultados.map((x) => ({ ...porRuta.get(posix(x.ruta)), z: x.z, veredicto: x.veredicto, suena: x.suena }));
+  mostrarEfectos(consulta, res);
 }
 
 function sfxUsar() {
@@ -639,6 +677,7 @@ try {
   else if (comando === "verificar") verificar();
   else if (comando === "sfx" && sub === "indexar") sfxIndexar();
   else if (comando === "sfx" && sub === "buscar") sfxBuscar();
+  else if (comando === "sfx" && sub === "oir") sfxOir();
   else if (comando === "sfx" && sub === "usar") sfxUsar();
   else if (comando === "bandeja") {
     crearBandeja();
