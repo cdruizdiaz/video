@@ -47,7 +47,7 @@ Opcional / manual:
 --------------------------------------------------------------------------
 | Carpeta       | Programa / versión                       | Fuente                                                         | Ejecutable (herramientas.json)          |
 |---------------|------------------------------------------|----------------------------------------------------------------|-----------------------------------------|
-| whisper.cpp/  | whisper.cpp 1.9.2 (CPU, whisper-bin-x64) | node setup/herramientas/instalar-whisper.mjs (via @remotion/install-whisper-cpp) | whisper.cpp/build/bin/whisper-cli.exe |
+| whisper.cpp-1.9.6/ | whisper.cpp 1.9.6 (CPU, whisper-bin-x64 del nightly b5907) | node setup/herramientas/instalar-whisper.mjs (verifica sha256) | whisper.cpp-1.9.6/build/bin/whisper-cli.exe |
 | rhubarb/      | Rhubarb Lip Sync 1.14.0 (MIT)            | github.com/DanielSWolf/rhubarb-lip-sync/releases               | rhubarb/rhubarb.exe                     |
 | rife/         | rife-ncnn-vulkan 20221029 (MIT), con todos sus modelos (usa rife-v4.6) | github.com/nihui/rife-ncnn-vulkan/releases | rife/rife-ncnn-vulkan.exe     |
 | realesrgan/   | realesrgan-ncnn-vulkan 20220424 (BSD-3), modelos x4plus, x4plus-anime, animevideov3 x2/x3/x4 | github.com/xinntao/Real-ESRGAN/releases (v0.2.5.0) | realesrgan/realesrgan-ncnn-vulkan.exe |
@@ -55,7 +55,7 @@ Opcional / manual:
 | ffmpeg/       | junction al ffmpeg de winget (ver punto 2) | —                                                            | ffmpeg/bin/ffmpeg.exe, ffprobe.exe      |
 | propainter/   | ProPainter (OPCIONAL; licencia NO comercial: solo trabajos personales, en la Ryzen) | git clone github.com/sczhou/ProPainter + pesos de sus releases en weights/ (ProPainter.pth, raft-things.pth, recurrent_flow_completion.pth) | propainter/inference_propainter.py (nivel 2 de scripts/limpiar_persona.py) |
 
-Notas whisper.cpp: el zip oficial trae los .exe en Release\ → renombrar a build\bin\ (Remotion los busca ahí).
+Notas whisper.cpp: desde la 1.9.3 los .zip de Windows están en el release "nightly" que enlaza cada versión, no en la versión. Cada versión en su carpeta; la activa la dice herramientas.json.
 NO usar el --vad de whisper-cli.
 
 

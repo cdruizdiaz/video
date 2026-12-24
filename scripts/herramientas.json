@@ -1,9 +1,9 @@
 {
   "ffmpeg": "C:/Videos/_herramientas/ffmpeg/bin/ffmpeg.exe",
   "ffprobe": "C:/Videos/_herramientas/ffmpeg/bin/ffprobe.exe",
-  "whisperPath": "C:/Videos/_herramientas/whisper.cpp",
-  "whisperExe": "C:/Videos/_herramientas/whisper.cpp/build/bin/whisper-cli.exe",
-  "whisperVersion": "1.9.2",
+  "whisperPath": "C:/Videos/_herramientas/whisper.cpp-1.9.6",
+  "whisperExe": "C:/Videos/_herramientas/whisper.cpp-1.9.6/build/bin/whisper-cli.exe",
+  "whisperVersion": "1.9.6",
   "modeloWhisper": "large-v3-turbo-q8_0",
   "carpetaModelosWhisper": "C:/Videos/_herramientas/modelos-whisper",
   "python": "C:/Videos/_herramientas/.venv/Scripts/python.exe",
