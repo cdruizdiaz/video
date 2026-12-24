@@ -1,11 +1,13 @@
 {
   "ffmpeg": "C:/Videos/_herramientas/ffmpeg/bin/ffmpeg.exe",
   "ffprobe": "C:/Videos/_herramientas/ffmpeg/bin/ffprobe.exe",
-  "whisperPath": "C:/Videos/_herramientas/whisper.cpp",
-  "whisperExe": "C:/Videos/_herramientas/whisper.cpp/build/bin/whisper-cli.exe",
-  "whisperVersion": "1.9.2",
+  "whisperPath": "C:/Videos/_herramientas/whisper.cpp-1.9.6",
+  "whisperExe": "C:/Videos/_herramientas/whisper.cpp-1.9.6/build/bin/whisper-cli.exe",
+  "whisperVersion": "1.9.6",
   "modeloWhisper": "large-v3-turbo-q8_0",
   "carpetaModelosWhisper": "C:/Videos/_herramientas/modelos-whisper",
+  "modeloBirefnet": "C:/Videos/_herramientas/modelos-birefnet/BiRefNet_lite.onnx",
+  "modeloParakeet": "C:/Videos/_herramientas/modelos-parakeet/ggml-parakeet-tdt-0.6b-v3-q8_0.bin",
   "python": "C:/Videos/_herramientas/.venv/Scripts/python.exe",
   "deepFilter": "C:/Videos/_herramientas/.venv/Scripts/deepFilter.exe",
   "modeloCaras": "C:/Videos/_herramientas/modelos-mediapipe/blaze_face_short_range.tflite",
@@ -25,5 +27,9 @@
   "propainter": "C:/Videos/_herramientas/propainter",
   "blender": "C:/Videos/_herramientas/blender/blender.exe",
   "carpetaCola": "C:/Videos/cola",
-  "carpetaClientes": "C:/Users/LUCIA/Documents/RASTRO/Clientes"
+  "carpetaClientes": "C:/Users/LUCIA/Documents/RASTRO/Clientes",
+  "carpetaBibliotecaAudio": "C:/Videos/biblioteca-audio",
+  "bandejaAudio": "C:/Videos/bandeja_audio",
+  "earshotPython": "C:/Videos/_herramientas/earshot/.venv/Scripts/python.exe",
+  "earshotHome": "C:/Videos/_herramientas/earshot/cache"
 }

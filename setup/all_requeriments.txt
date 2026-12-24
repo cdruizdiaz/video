@@ -47,7 +47,7 @@ Opcional / manual:
 --------------------------------------------------------------------------
 | Carpeta       | Programa / versión                       | Fuente                                                         | Ejecutable (herramientas.json)          |
 |---------------|------------------------------------------|----------------------------------------------------------------|-----------------------------------------|
-| whisper.cpp/  | whisper.cpp 1.9.2 (CPU, whisper-bin-x64) | node setup/herramientas/instalar-whisper.mjs (via @remotion/install-whisper-cpp) | whisper.cpp/build/bin/whisper-cli.exe |
+| whisper.cpp-1.9.6/ | whisper.cpp 1.9.6 (CPU, whisper-bin-x64 del nightly b5907) | node setup/herramientas/instalar-whisper.mjs (verifica sha256) | whisper.cpp-1.9.6/build/bin/whisper-cli.exe |
 | rhubarb/      | Rhubarb Lip Sync 1.14.0 (MIT)            | github.com/DanielSWolf/rhubarb-lip-sync/releases               | rhubarb/rhubarb.exe                     |
 | rife/         | rife-ncnn-vulkan 20221029 (MIT), con todos sus modelos (usa rife-v4.6) | github.com/nihui/rife-ncnn-vulkan/releases | rife/rife-ncnn-vulkan.exe     |
 | realesrgan/   | realesrgan-ncnn-vulkan 20220424 (BSD-3), modelos x4plus, x4plus-anime, animevideov3 x2/x3/x4 | github.com/xinntao/Real-ESRGAN/releases (v0.2.5.0) | realesrgan/realesrgan-ncnn-vulkan.exe |
@@ -55,7 +55,16 @@ Opcional / manual:
 | ffmpeg/       | junction al ffmpeg de winget (ver punto 2) | —                                                            | ffmpeg/bin/ffmpeg.exe, ffprobe.exe      |
 | propainter/   | ProPainter (OPCIONAL; licencia NO comercial: solo trabajos personales, en la Ryzen) | git clone github.com/sczhou/ProPainter + pesos de sus releases en weights/ (ProPainter.pth, raft-things.pth, recurrent_flow_completion.pth) | propainter/inference_propainter.py (nivel 2 de scripts/limpiar_persona.py) |
 
-Notas whisper.cpp: el zip oficial trae los .exe en Release\ → renombrar a build\bin\ (Remotion los busca ahí).
+Earshot 1.0.0 (MIT; ordena efectos por cómo suenan, scripts/audio.mjs sfx oir). OPCIONAL, ~2,5 GB, entorno propio (pide
+torch y transformers nuevos: NO instalarlo en el .venv de la suite):
+  py -3.11 -m venv C:\Videos\_herramientas\earshot\.venv
+  <ese python> -m pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+  <ese python> -m pip install "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@v1.0.0"
+  con EARSHOT_HOME=C:/Videos/_herramientas/earshot/cache y ffmpeg en el PATH: <ese python> -m earshot doctor --fetch
+  después: node scripts/audio.mjs sfx oir   (escucha la biblioteca una vez y lo guarda)
+Desinstalar: borrar C:\Videos\_herramientas\earshot.
+
+Notas whisper.cpp: desde la 1.9.3 los .zip de Windows están en el release "nightly" que enlaza cada versión, no en la versión. Cada versión en su carpeta; la activa la dice herramientas.json.
 NO usar el --vad de whisper-cli.
 
 
@@ -64,6 +73,8 @@ NO usar el --vad de whisper-cli.
 | Carpeta en _herramientas | Archivo                                  | Para qué                                   | Fuente |
 |--------------------------|------------------------------------------|--------------------------------------------|--------|
 | modelos-whisper/         | ggml-large-v3-turbo-q8_0.bin (~870 MB)   | transcripción (el que se usa)              | huggingface.co/ggerganov/whisper.cpp (lo baja instalar-whisper.mjs) |
+| modelos-birefnet/        | BiRefNet_lite.onnx (224 MB; es onnx/model.onnx renombrado; sha256 5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333) | mascaras.py --motor birefnet | huggingface.co/onnx-community/BiRefNet_lite-ONNX (MIT) |
+| modelos-parakeet/        | ggml-parakeet-tdt-0.6b-v3-q8_0.bin (669 MB; sha256 4d64e9e96c2792186d072fde0034df0ad670cf680a2f53069052ead827fd600e) | transcribir.mjs --motor parakeet (el programa ya viene con whisper.cpp 1.9.6) | huggingface.co/ggml-org/parakeet-GGUF (modelo de NVIDIA, CC-BY-4.0) |
 | modelos-whisper/         | ggml-large-v3-turbo.bin (f16, 1,6 GB)    | OPCIONAL, respaldo; no se usa              | ídem |
 | modelos-mediapipe/       | blaze_face_short_range.tflite            | detección de caras (encuadre 9:16, hoja de fragmentos) | storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/latest/ |
 | modelos-mediapipe/       | pose_landmarker_full.task                | mocap (scripts/rig/mocap.py)               | storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/latest/ |
@@ -71,7 +82,7 @@ NO usar el --vad de whisper-cli.
 | modelos-mediapipe/       | selfie_multiclass_256x256.tflite         | recorte de personas (scripts/mascaras.py)  | storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/ |
 | modelos-profundidad/     | depth_anything_v2_small.onnx (+ LICENCIA.md) | profundidad / oclusión / fotos 2,5D    | huggingface.co/onnx-community/depth-anything-v2-small (onnx/model.onnx, renombrado). Apache-2.0. NO usar Base ni Large (no comerciales) |
 | modelos-lama/            | lama_fp32.onnx (~200 MB)                 | borrar una persona del video (scripts/limpiar_persona.py) | huggingface.co/Carve/LaMa-ONNX (big-lama en ONNX). Apache-2.0 |
-| modelos-piper/           | es_AR-daniela-high (.onnx + .onnx.json)  | voz en español (default, vozPiperEs)       | python -m piper.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz> |
+| modelos-piper/           | es_AR-daniela-high (.onnx + .onnx.json)  | voz en español (default, vozPiperEs)       | python -m piper_tts.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz> |
 | modelos-piper/           | es_MX-claude-high                        | voz en español alternativa                 | ídem |
 | modelos-piper/           | en_US-hfc_female-medium, en_US-amy-medium, en_US-kristin-medium | voces en inglés      | ídem |
 | modelos-piper/           | en_GB-alba-medium, en_GB-cori-medium, en_GB-jenny_dioco-medium | voces en inglés (opcionales) | ídem |
@@ -92,6 +103,9 @@ Qué usa cada paquete principal:
   limpiar_persona, detectar_glitches) · onnxruntime (profundidad, LaMa) · librosa (pulsos de la música)
   piper-tts (voz sintética sin internet) · edge-tts (voces neuronales de Microsoft, con internet) · PyMuPDF (rigs desde .ai)
   pillow (hojas de contacto) · soundfile/sounddevice (audio)
+  transformers 4.44.2 (alineación forzada de subtítulos: scripts/alinear.py y alinear_en.py; la versión va fija porque
+  las más nuevas piden un torch más nuevo que el 2.0.1 de DeepFilterNet). La primera vez baja a ~/.cache/huggingface
+  los modelos jonatasgrosman/wav2vec2-large-xlsr-53-spanish (~1,2 GB) y facebook/wav2vec2-base-960h (~360 MB).
   torchvision, av, einops, imageio, tqdm: solo para ProPainter (opcional; se pueden omitir)
 
 --- inicio pip freeze ---
@@ -113,12 +127,14 @@ cycler==0.12.1
 decorator==5.3.1
 DeepFilterLib==0.5.6
 DeepFilterNet==0.5.6
-edge-tts==7.2.8
+edge-tts==7.4.2
 einops==0.8.2
 filelock==3.32.3
 flatbuffers==25.12.19
 fonttools==4.66.0
 frozenlist==1.8.0
+fsspec==2026.9.0
+huggingface-hub==0.36.2
 idna==3.20
 ImageIO==2.38.0
 imageio-ffmpeg==0.6.0
@@ -144,7 +160,7 @@ opencv-contrib-python==4.11.0.86
 packaging==23.2
 pathvalidate==3.3.1
 pillow==12.3.0
-piper-tts==1.8.0
+piper-tts==1.9.2
 platformdirs==4.12.3
 pooch==1.9.0
 propcache==0.5.4
@@ -153,7 +169,10 @@ pycparser==3.0
 pymupdf==1.28.2
 pyparsing==3.3.3
 python-dateutil==2.9.0.post0
+PyYAML==6.0.5
+regex==2026.12.23
 requests==2.34.2
+safetensors==0.8.0
 scikit-learn==1.9.1
 scipy==1.17.1
 six==1.17.0
@@ -163,10 +182,12 @@ soxr==1.1.0
 sympy==1.14.0
 tabulate==0.10.0
 threadpoolctl==3.7.0
+tokenizers==0.19.1
 torch==2.0.1+cpu
 torchaudio==2.0.2+cpu
 torchvision==0.15.2+cpu
 tqdm==4.70.1
+transformers==4.44.2
 typing_extensions==4.16.0
 urllib3==2.8.0
 win32_setctime==1.2.0
@@ -179,9 +200,9 @@ Blender trae su propio Python (bpy, bmesh, mathutils): no se instala nada para l
 6. NODE: dependencias del proyecto (package.json, se instalan con `npm install`)
 ------------------------------------------------------------------------------
 Todas las @remotion/* en la MISMA versión exacta que remotion (comprobar con `npx remotion versions`).
-  remotion 4.0.529 · @remotion/cli, studio, captions, google-fonts, install-whisper-cpp, media-utils,
-  motion-blur, tailwind-v4, three, transitions, zod-types, eslint-config-flat 4.0.529
-  react / react-dom 19.2.3 · three 0.186.1 · @react-three/fiber 9.8.1 · tailwindcss 4.0.0 · zod 4.5.4
+  remotion 4.0.551 · @remotion/cli, studio, captions, google-fonts, install-whisper-cpp, media-utils,
+  motion-blur, tailwind-v4, three, transitions, zod-types, eslint-config-flat 4.0.551
+  react / react-dom 19.2.3 · three 0.186.1 · @react-three/fiber 9.8.1 · tailwindcss 4.0.0 · zod 4.6.7
   dev: typescript 5.9.3 · eslint 9.19.0 · prettier 3.8.1 · vitest ^3.2.7 · @types/react 19.2.7 · @types/three 0.186.0 · @types/web 0.0.166
 Remotion baja solo su Chrome Headless Shell la primera vez que renderiza (necesita red).
 Google Fonts se bajan por @remotion/google-fonts al renderizar (necesita red).

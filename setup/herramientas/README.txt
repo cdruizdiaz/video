@@ -26,7 +26,7 @@ cpu, ffmpegVersion, codecBorrador (códec para proxies/borradores), hilosWhisper
 
 Contenido
 ---------
-whisper.cpp\build\bin\whisper-cli.exe   whisper.cpp 1.9.2 (binario oficial x64, CPU)
+whisper.cpp-1.9.6\build\bin\whisper-cli.exe   whisper.cpp 1.9.6 (binario oficial x64, CPU, nightly b5907)
   Nota: el zip oficial trae la carpeta "Release\"; se renombró a "build\bin\"
   porque @remotion/install-whisper-cpp (>=1.7.4) busca el ejecutable ahí.
 modelos-whisper\ggml-large-v3-turbo-q8_0.bin  Modelo de transcripción cuantizado (~870 MB; mismo resultado que el f16, más rápido)

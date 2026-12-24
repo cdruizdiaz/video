@@ -51,7 +51,7 @@ const original = fs.existsSync(entrada) ? fs.readFileSync(entrada, "utf8").trim(
 const texto = edge || eleven ? original : original.replace(/[¡¿]/g, "");
 const modelo = path.join(herr.carpetaPiper, `${voz}.onnx`);
 if (!edge && !eleven && !fs.existsSync(modelo)) {
-  console.error(`No está la voz ${modelo}. Bajarla: python -m piper.download_voices --data-dir ${herr.carpetaPiper} ${voz}`);
+  console.error(`No está la voz ${modelo}. Bajarla: python -m piper_tts.download_voices --data-dir ${herr.carpetaPiper} ${voz}`);
   process.exit(1);
 }
 const idioma = opc("idioma", eleven ? "es" : voz.slice(0, 2).toLowerCase());
@@ -115,7 +115,7 @@ try {
       "--write-media", crudo,
     ]);
   } else {
-    correr(herr.python, ["-m", "piper", "-m", modelo, "--length-scale", String(1 / velocidad), ...extrasPiper, "-f", crudo], texto);
+    correr(herr.python, ["-m", "piper_tts", "-m", modelo, "--length-scale", String(1 / velocidad), ...extrasPiper, "-f", crudo], texto);
   }
   const filtros = [nene ? `rubberband=pitch=${tono}:formant=shifted` : null, RECORTE, COLA].filter(Boolean).join(",");
   const limpio = path.join(tmp, "limpio.wav");

@@ -274,6 +274,33 @@ bpy.ops.render.render(write_still=True)`;
   return `${ver} · Eevee renderiza${fs.existsSync(blend) ? " · Bloomie 3D armado" : ""}`;
 }, { opcional: true });
 
+paso("Parakeet (transcripción)", () => {
+  const exe = path.join(path.dirname(herr.whisperExe), "parakeet-cli.exe");
+  if (!herr.modeloParakeet || !fs.existsSync(herr.modeloParakeet)) throw new NoInstalado("falta el modelo (ver setup/all_requeriments.txt)");
+  existe(exe);
+  const r = spawnSync(exe, ["-m", herr.modeloParakeet, "-np", "-f", VOZ], { encoding: "utf8" });
+  const texto = (r.stdout ?? "").trim();
+  if (r.status !== 0 || !texto) throw new Error((r.stderr || "sin texto").slice(-300));
+  return `"${texto.slice(0, 60)}"`;
+}, { opcional: true });
+paso("Earshot (oído)", () => {
+  // Un pitido y un ruido: al pedir un pitido tiene que ir primero el pitido
+  if (!herr.earshotPython || !fs.existsSync(herr.earshotPython)) throw new NoInstalado("no instalado (ver setup/all_requeriments.txt)");
+  const pitido = path.join(TMP, "oido_pitido.wav").replaceAll("\\", "/");
+  const ruido = path.join(TMP, "oido_ruido.wav").replaceAll("\\", "/");
+  correr(herr.ffmpeg, ["-v", "error", "-y", "-f", "lavfi", "-i", "sine=f=1000:d=1", "-ar", "48000", pitido]);
+  correr(herr.ffmpeg, ["-v", "error", "-y", "-f", "lavfi", "-i", "anoisesrc=d=1:c=pink:a=0.3:seed=1", "-ar", "48000", ruido]);
+  const pedido = path.join(TMP, "oido_pedido.json");
+  const salida = path.join(TMP, "oido.json");
+  fs.writeFileSync(pedido, JSON.stringify({ archivos: [ruido, pitido], consulta: "an electronic beep tone" }));
+  const clavePath = Object.keys(process.env).find((k) => k.toUpperCase() === "PATH") ?? "PATH";
+  const env = { ...process.env, [clavePath]: `${path.dirname(herr.ffmpeg)};${process.env[clavePath] ?? ""}`, EARSHOT_HOME: herr.earshotHome, EARSHOT_OFFLINE: "1", PYTHONUTF8: "1" };
+  const r = spawnSync(herr.earshotPython, ["scripts/oir_sfx.py", pedido, salida], { encoding: "utf8", env });
+  if (r.status !== 0) throw new Error((r.stderr || "").slice(-400));
+  const [primero, segundo] = JSON.parse(fs.readFileSync(salida, "utf8")).resultados;
+  if (!primero.ruta.endsWith("oido_pitido.wav")) throw new Error("no distinguió un pitido de un ruido");
+  return `pitido ${primero.z} vs ruido ${segundo.z}`;
+}, { opcional: true });
 paso("Mixkit (biblioteca)", () => {
   const r = spawnSync("node", ["scripts/mixkit.mjs", "verificar"], { encoding: "utf8" });
   const ultima = r.stdout.trim().split("\n").at(-1);

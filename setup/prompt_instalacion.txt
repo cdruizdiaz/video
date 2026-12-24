@@ -42,7 +42,7 @@ Actualizado el 2026-10-23.)
 === PASO 1: Herramientas compartidas (C:\Videos\_herramientas) ===
 Estructura:
   C:\Videos\_herramientas\
-    whisper.cpp\          ejecutable de whisper.cpp
+    whisper.cpp-1.9.6\    ejecutable de whisper.cpp (una carpeta por versión)
     modelos-whisper\      modelos
     modelos-mediapipe\    modelo de detección de caras
     .venv\                entorno Python
@@ -50,11 +50,8 @@ Estructura:
     README.txt            qué hay aquí, versiones y cómo se usa
 
 1a. whisper.cpp
-   - Copia setup/herramientas/instalar-whisper.mjs a C:\Videos\_herramientas\ (si no existe) y ejecútalo desde la raíz del proyecto: `node C:/Videos/_herramientas/instalar-whisper.mjs`. Usa @remotion/install-whisper-cpp (en la versión EXACTA de remotion):
-     installWhisperCpp({ to: 'C:/Videos/_herramientas/whisper.cpp', version: <ver> })
-   - Versión probada que funciona: 1.9.2 (compatible con large-v3-turbo-q8_0). Si hay una más nueva en github.com/ggml-org/whisper.cpp/releases con el asset whisper-bin-x64.zip, puedes probarla; si falla, vuelve a 1.9.2.
-   - PROBLEMA CONOCIDO: el zip oficial de Windows trae los ejecutables en "Release\", pero Remotion (versiones >= 1.7.4) los busca en "build\bin\whisper-cli.exe". Después de instalar, renombra Release\ a build\bin\.
-   - `getWhisperExecutablePath` NO se exporta desde el paquete: arma la ruta a mano (build/bin/whisper-cli.exe).
+   - Copia setup/herramientas/instalar-whisper.mjs a C:\Videos\_herramientas\ y ejecútalo: `node C:/Videos/_herramientas/instalar-whisper.mjs`. Baja whisper.cpp 1.9.6 (CPU) a whisper.cpp-1.9.6\build\bin\ y verifica el sha256.
+   - Versión probada que funciona: 1.9.6. Desde la 1.9.3 los binarios de Windows están en el release "nightly" que enlaza cada versión (b5907 para la 1.9.6): el installWhisperCpp de Remotion no los encuentra, no lo uses.
    - El script baja el modelo large-v3-turbo-q8_0 (~870 MB) de Hugging Face (huggingface.co/ggerganov/whisper.cpp), porque downloadWhisperModel no ofrece modelos cuantizados. Mismo texto y tiempos que el f16 (1,6 GB) y ~25 % más rápido en CPU. Muéstrame el progreso resumido (cada 10 %).
    - NO uses el --vad de whisper-cli: deja los tiempos por palabra desfasados. Los silencios los salta scripts/transcribir.mjs.
 
@@ -84,7 +81,7 @@ Estructura:
    - modelos-profundidad\depth_anything_v2_small.onnx (SOLO Small: Base y Large no son de uso comercial) + LICENCIA.md.
    - modelos-lama\lama_fp32.onnx (big-lama ONNX de huggingface.co/Carve/LaMa-ONNX, Apache-2.0): borrar personas del video.
    - Voces de Piper en modelos-piper\: es_AR-daniela-high y es_MX-claude-high (y las inglesas de la lista) con
-     C:\Videos\_herramientas\.venv\Scripts\python.exe -m piper.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz>
+     C:\Videos\_herramientas\.venv\Scripts\python.exe -m piper_tts.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz>
    - Edge TTS no se baja: es el paquete edge-tts del .venv (necesita internet al usarlo). Probalo con
      node scripts/voz.mjs "Hola, esto es una prueba" tmp/edge.wav --voz es-AR-ElenaNeural
    - NO instales ProPainter (licencia no comercial, horas por clip en estas PC) ni configures ElevenLabs: son opcionales,
