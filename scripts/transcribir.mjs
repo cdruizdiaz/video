@@ -1,4 +1,4 @@
-// Transcribe un audio o video con whisper.cpp, con tiempos por palabra (DTW), saltando los silencios.
+// Transcribe un audio o video con whisper.cpp (o Parakeet), con tiempos por palabra (DTW), saltando los silencios.
 //
 // Por qué no el --vad de whisper-cli: con --vad solo los tiempos de los segmentos vuelven al audio
 // original; los de cada palabra (offsets y t_dtw) quedan en la línea de tiempo "sin silencios" y no
@@ -13,6 +13,9 @@
 //     --modelo <nombre>    modelo de Whisper (default: modeloWhisper de herramientas.json)
 //     --prompt "<texto>"   vocabulario/contexto para Whisper (nombres propios: "Odoo, Tango, Volto")
 //     --idioma en          idioma del audio (default es)
+//     --motor parakeet     Parakeet v3 en vez de Whisper: ~4x más rápido, respeta mejor el voseo y rescata voces bajas,
+//                          pero con mucho ruido inventa frases y no usa --prompt (detecta el idioma solo)
+// Al final imprime "Sugerencia:" cuando conviene probar el otro motor o escuchar un momento (transcripcion/parakeet.mjs).
 //
 // Salida (JSON): { archivo, modelo, duracionMs, vad, segmentos: [{desdeMs, hastaMs, texto}],
 //                  tokens: [{text, fromMs, toMs, dtwMs, p}] }  ← mismo formato de tokens que el trabajo Volto.
@@ -20,6 +23,7 @@
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import { leerTokensParakeet, partirAudio, segmentosDeTokens, sugerencias } from "./transcripcion/parakeet.mjs";
 
 const RAIZ = process.cwd();
 const herr = JSON.parse(fs.readFileSync(path.join(RAIZ, "scripts/herramientas.json"), "utf8"));
@@ -39,7 +43,9 @@ if (!entrada || !salida) {
 const conVad = !args.includes("--sin-vad");
 const UMBRAL = Number(opcion("--umbral", -35));
 const SILENCIO_MIN = Number(opcion("--silencio-min", 0.8));
-const MODELO = opcion("--modelo", herr.modeloWhisper);
+const MOTOR = opcion("--motor", "whisper");
+if (!["whisper", "parakeet"].includes(MOTOR)) throw new Error(`--motor ${MOTOR}: usar whisper o parakeet`);
+const MODELO = MOTOR === "parakeet" ? path.basename(herr.modeloParakeet ?? "", ".bin").replace(/^ggml-/, "") : opcion("--modelo", herr.modeloWhisper);
 const PROMPT = opcion("--prompt", null);
 const IDIOMA = opcion("--idioma", "es");
 const MARGEN = 0.25; // s de aire que se deja a cada lado de la voz
@@ -118,34 +124,75 @@ const aOriginal = (ms, lado = "fin") => {
   return Math.round((m.origDesde + Math.min(s, m.compHasta) - m.compDesde) * 1000);
 };
 
-// 4. Whisper con DTW (tiempos por palabra). DTW necesita flash attention desactivado (-nfa).
-const archivoModelo = path.join(herr.carpetaModelosWhisper, `ggml-${MODELO}.bin`);
-const presetDtw = MODELO.replace(/-q\d_\d$/, "").replaceAll("-", ".");
-const t0 = Date.now();
-const wa = ["-m", archivoModelo, "-f", audioWhisper, "-l", IDIOMA, "-t", String(equipo.hilosWhisper),
-  "--dtw", presetDtw, "-nfa", "-ojf", "-of", `${base}_whisper`, "-np"];
-if (PROMPT) wa.push("--prompt", PROMPT);
-correr(herr.whisperExe, wa);
-const seg = (Date.now() - t0) / 1000;
-const crudo = JSON.parse(fs.readFileSync(`${base}_whisper.json`, "utf8"));
+// 4a. Whisper con DTW (tiempos por palabra). DTW necesita flash attention desactivado (-nfa).
+function conWhisper() {
+  const archivoModelo = path.join(herr.carpetaModelosWhisper, `ggml-${MODELO}.bin`);
+  const presetDtw = MODELO.replace(/-q\d_\d$/, "").replaceAll("-", ".");
+  const wa = ["-m", archivoModelo, "-f", audioWhisper, "-l", IDIOMA, "-t", String(equipo.hilosWhisper),
+    "--dtw", presetDtw, "-nfa", "-ojf", "-of", `${base}_whisper`, "-np"];
+  if (PROMPT) wa.push("--prompt", PROMPT);
+  correr(herr.whisperExe, wa);
+  const crudo = JSON.parse(fs.readFileSync(`${base}_whisper.json`, "utf8"));
 
-// 5. Devolver cada tiempo al audio original.
-const segmentos = crudo.transcription.map((s) => ({
-  desdeMs: aOriginal(s.offsets.from, "inicio"),
-  hastaMs: aOriginal(s.offsets.to),
-  texto: s.text.trim(),
-}));
-const tokens = crudo.transcription.flatMap((s) =>
-  s.tokens
-    .filter((t) => !t.text.startsWith("[_"))
-    .map((t) => ({
-      text: t.text,
-      fromMs: aOriginal(t.offsets.from, "inicio"),
-      toMs: aOriginal(t.offsets.to),
-      dtwMs: t.t_dtw >= 0 ? aOriginal(t.t_dtw * 10) : -1,
-      p: t.p,
-    })),
-);
+  // Devolver cada tiempo al audio original.
+  const segmentos = crudo.transcription.map((s) => ({
+    desdeMs: aOriginal(s.offsets.from, "inicio"),
+    hastaMs: aOriginal(s.offsets.to),
+    texto: s.text.trim(),
+  }));
+  const tokens = crudo.transcription.flatMap((s) =>
+    s.tokens
+      .filter((t) => !t.text.startsWith("[_"))
+      .map((t) => ({
+        text: t.text,
+        fromMs: aOriginal(t.offsets.from, "inicio"),
+        toMs: aOriginal(t.offsets.to),
+        dtwMs: t.t_dtw >= 0 ? aOriginal(t.t_dtw * 10) : -1,
+        p: t.p,
+      })),
+  );
+  return { segmentos, tokens };
+}
+
+// 4b. Parakeet: el audio va en partes de hasta 60 s (entero, 5,5 min ocupan 3,8 GB de memoria), con el modelo cargado una vez.
+function conParakeet() {
+  if (!herr.modeloParakeet || !fs.existsSync(herr.modeloParakeet)) throw new Error("Falta el modelo de Parakeet (modeloParakeet en herramientas.json): ver setup/all_requeriments.txt");
+  const PASO = 0.05; // s
+  const HZ = 16000;
+  const buf = fs.readFileSync(audioWhisper);
+  const datos = buf.indexOf("data", 12, "latin1") + 8;
+  const total = Math.floor((buf.length - datos) / 2);
+  const ventana = PASO * HZ;
+  const energia = Array.from({ length: Math.ceil(total / ventana) }, (_, i) => {
+    let suma = 0;
+    const fin = Math.min(total, (i + 1) * ventana);
+    for (let k = i * ventana; k < fin; k++) suma += Math.abs(buf.readInt16LE(datos + k * 2));
+    return suma;
+  });
+  const partes = partirAudio(energia, PASO);
+  const archivos = partes.map((p, i) => {
+    const f = `${base}_parte${i}.wav`;
+    correr(herr.ffmpeg, ["-v", "error", "-y", "-ss", p.desde.toFixed(3), "-t", (p.hasta - p.desde).toFixed(3), "-i", audioWhisper, "-c:a", "pcm_s16le", f]);
+    return f;
+  });
+  const exe = path.join(path.dirname(herr.whisperExe), "parakeet-cli.exe");
+  const log = correr(exe, ["-m", herr.modeloParakeet, "-t", String(equipo.hilosWhisper), "-ps", ...archivos]);
+  archivos.forEach((f) => fs.rmSync(f));
+  const porParte = leerTokensParakeet(log);
+  if (porParte.length !== partes.length) throw new Error(`Parakeet devolvió ${porParte.length} partes de ${partes.length}`);
+  const tokens = porParte.flatMap((ts, i) => {
+    const corrida = partes[i].desde * 1000;
+    return ts.map((t) => {
+      const fromMs = aOriginal(t.fromMs + corrida, "inicio");
+      return { text: t.text, fromMs, toMs: Math.max(fromMs, aOriginal(t.toMs + corrida)), dtwMs: fromMs, p: t.p };
+    });
+  });
+  return { segmentos: segmentosDeTokens(tokens), tokens };
+}
+
+const t0 = Date.now();
+const { segmentos, tokens } = MOTOR === "parakeet" ? conParakeet() : conWhisper();
+const seg = (Date.now() - t0) / 1000;
 
 const conVozSeg = tramos.reduce((s, t) => s + t.hasta - t.desde, 0);
 fs.mkdirSync(path.dirname(path.resolve(salida)), { recursive: true });
@@ -169,6 +216,7 @@ fs.writeFileSync(
 console.log(
   `${path.basename(entrada)}: ${duracion.toFixed(1)} s` +
     (compactado ? ` → ${conVozSeg.toFixed(1)} s de voz (${tramos.length} tramos)` : " (sin compactar)") +
-    ` · Whisper ${MODELO} ${seg.toFixed(0)} s (${(seg / duracion).toFixed(1)}x el tiempo real) → ${salida}`,
+    ` · ${MOTOR === "parakeet" ? "Parakeet" : "Whisper"} ${MODELO} ${seg.toFixed(0)} s (${(seg / duracion).toFixed(1)}x el tiempo real) → ${salida}`,
 );
 for (const s of segmentos) console.log(`  [${(s.desdeMs / 1000).toFixed(2)}–${(s.hastaMs / 1000).toFixed(2)}] ${s.texto}`);
+for (const x of sugerencias({ motor: MOTOR, idioma: IDIOMA, duracionS: duracion, tokens, segmentos, voz: tramos, prompt: PROMPT })) console.log(`Sugerencia: ${x}`);

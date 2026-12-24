@@ -108,6 +108,8 @@ Reglas:
   - **`drawtext` se cuelga en esta PC** (Fontconfig sin configuración → segmentation fault): las hojas de contacto van sin texto. Para medir dónde están las cabezas y ubicar gráficos: `drawgrid=w=1080:h=200:t=3:c=red@0.8` (una línea cada 200 px) sobre cuadros de cada plano.
   - `npx remotion ffmpeg` queda solo como respaldo: le faltan filtros (`ebur128`) y rompe los `filter_complex` desde Git Bash.
 - Whisper: **`node scripts/transcribir.mjs <audio|video> <salida.json> [--prompt "Odoo, Tango"]`**. Usa el modelo `modeloWhisper` de `herramientas.json` (`large-v3-turbo-q8_0`), idioma `es` (otro con `--idioma en`), tiempos por palabra con DTW y todos los hilos (`hilosWhisper` de `equipo.json`). Salta los silencios largos con ffmpeg y devuelve cada palabra a su tiempo real: en crudos con pausas tarda la mitad. Velocidad: ~2,8x el tiempo real en la i3 con pausas (antes ~10x); en la Ryzen 7, menos de 1x. Si el audio es largo, correrlo en segundo plano.
+  - **`--motor parakeet`** (Parakeet v3 de NVIDIA, `modeloParakeet`; segunda opción, Whisper sigue siendo el de siempre): ~4x más rápido en la i3, respeta mejor el voseo, tiempos por palabra más precisos y rescata voces bajas o lejanas que Whisper se salta. En contra: con mucho ruido inventa frases y no usa `--prompt`. Mismo JSON de salida.
+  - **Sugerirlo a las editoras (regla):** ellas no tienen por qué conocer las herramientas; Claude propone, en una frase simple, qué ganan y cuánto tarda, y ellas deciden. Cuándo: (1) `transcribir.mjs` imprime una línea `Sugerencia:` → pasársela siempre en palabras simples, nunca dejarla en la consola; (2) crudo de más de 10 min para elegir fragmentos → proponer una primera lectura con Parakeet; (3) dicen que falta una frase, que un subtítulo no coincide o que la persona está lejos del micrófono → proponer transcribir ese tramo con Parakeet y mostrar las dos versiones; (4) los subtítulos perdieron el voseo ("sabes" por "sabés"). No sugerirlo si el resultado ya está bien. Lo que va a pantalla se confirma siempre a oído.
   - NO usar el `--vad` de whisper-cli: los tiempos por palabra quedan en la línea de tiempo sin silencios (desfasados).
   - Whisper omite muletillas ("eh", "este"): para detectarlas, mirar los huecos entre palabras, no el texto.
   - No hay GPU NVIDIA en ninguna notebook (2026-09-29): whisper.cpp corre en CPU con el binario oficial.
@@ -157,7 +159,7 @@ Reglas:
 | Normalizar volumen (-14 LUFS) / medirlo | ffmpeg `loudnorm` / `ebur128` |
 | Hojas de contacto, revisar frames | ffmpeg `filter_complex` (tile/hstack) o Pillow del `.venv` |
 | Limpiar ruido de voz | DeepFilterNet |
-| Transcribir, tiempos por palabra | whisper.cpp |
+| Transcribir, tiempos por palabra | whisper.cpp; lectura rápida de crudos largos o voces que Whisper se salta: `--motor parakeet` |
 | Silencios y muletillas | whisper.cpp (huecos entre palabras) → Remotion corta |
 | Elegir fragmentos | leer la transcripción (texto, nunca el video) → candidatos en `public/trabajos/<ID>/datos/candidatos.json` → **`scripts/hoja_fragmentos.py <ID>`** (Python del `.venv`): alertas de desenfoque, brillo y caras + hoja en `out/<ID>/revision/`; descartar los que tengan alertas y recién ahí proponer → `clips.json` |
 | Cuadros vacíos, congelados o flashes en un render | `scripts/detectar_glitches.py` (después de cada borrador) |

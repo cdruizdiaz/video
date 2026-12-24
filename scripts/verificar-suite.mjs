@@ -274,6 +274,15 @@ bpy.ops.render.render(write_still=True)`;
   return `${ver} · Eevee renderiza${fs.existsSync(blend) ? " · Bloomie 3D armado" : ""}`;
 }, { opcional: true });
 
+paso("Parakeet (transcripción)", () => {
+  const exe = path.join(path.dirname(herr.whisperExe), "parakeet-cli.exe");
+  if (!herr.modeloParakeet || !fs.existsSync(herr.modeloParakeet)) throw new NoInstalado("falta el modelo (ver setup/all_requeriments.txt)");
+  existe(exe);
+  const r = spawnSync(exe, ["-m", herr.modeloParakeet, "-np", "-f", VOZ], { encoding: "utf8" });
+  const texto = (r.stdout ?? "").trim();
+  if (r.status !== 0 || !texto) throw new Error((r.stderr || "sin texto").slice(-300));
+  return `"${texto.slice(0, 60)}"`;
+}, { opcional: true });
 paso("Earshot (oído)", () => {
   // Un pitido y un ruido: al pedir un pitido tiene que ir primero el pitido
   if (!herr.earshotPython || !fs.existsSync(herr.earshotPython)) throw new NoInstalado("no instalado (ver setup/all_requeriments.txt)");
