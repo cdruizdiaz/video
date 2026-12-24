@@ -92,6 +92,9 @@ Qué usa cada paquete principal:
   limpiar_persona, detectar_glitches) · onnxruntime (profundidad, LaMa) · librosa (pulsos de la música)
   piper-tts (voz sintética sin internet) · edge-tts (voces neuronales de Microsoft, con internet) · PyMuPDF (rigs desde .ai)
   pillow (hojas de contacto) · soundfile/sounddevice (audio)
+  transformers 4.44.2 (alineación forzada de subtítulos: scripts/alinear.py y alinear_en.py; la versión va fija porque
+  las más nuevas piden un torch más nuevo que el 2.0.1 de DeepFilterNet). La primera vez baja a ~/.cache/huggingface
+  los modelos jonatasgrosman/wav2vec2-large-xlsr-53-spanish (~1,2 GB) y facebook/wav2vec2-base-960h (~360 MB).
   torchvision, av, einops, imageio, tqdm: solo para ProPainter (opcional; se pueden omitir)
 
 --- inicio pip freeze ---
@@ -119,6 +122,8 @@ filelock==3.32.3
 flatbuffers==25.12.19
 fonttools==4.66.0
 frozenlist==1.8.0
+fsspec==2026.9.0
+huggingface-hub==0.36.2
 idna==3.20
 ImageIO==2.38.0
 imageio-ffmpeg==0.6.0
@@ -153,7 +158,10 @@ pycparser==3.0
 pymupdf==1.28.2
 pyparsing==3.3.3
 python-dateutil==2.9.0.post0
+PyYAML==6.0.5
+regex==2026.12.23
 requests==2.34.2
+safetensors==0.8.0
 scikit-learn==1.9.1
 scipy==1.17.1
 six==1.17.0
@@ -163,10 +171,12 @@ soxr==1.1.0
 sympy==1.14.0
 tabulate==0.10.0
 threadpoolctl==3.7.0
+tokenizers==0.19.1
 torch==2.0.1+cpu
 torchaudio==2.0.2+cpu
 torchvision==0.15.2+cpu
 tqdm==4.70.1
+transformers==4.44.2
 typing_extensions==4.16.0
 urllib3==2.8.0
 win32_setctime==1.2.0
