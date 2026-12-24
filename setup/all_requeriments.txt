@@ -71,7 +71,7 @@ NO usar el --vad de whisper-cli.
 | modelos-mediapipe/       | selfie_multiclass_256x256.tflite         | recorte de personas (scripts/mascaras.py)  | storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/ |
 | modelos-profundidad/     | depth_anything_v2_small.onnx (+ LICENCIA.md) | profundidad / oclusión / fotos 2,5D    | huggingface.co/onnx-community/depth-anything-v2-small (onnx/model.onnx, renombrado). Apache-2.0. NO usar Base ni Large (no comerciales) |
 | modelos-lama/            | lama_fp32.onnx (~200 MB)                 | borrar una persona del video (scripts/limpiar_persona.py) | huggingface.co/Carve/LaMa-ONNX (big-lama en ONNX). Apache-2.0 |
-| modelos-piper/           | es_AR-daniela-high (.onnx + .onnx.json)  | voz en español (default, vozPiperEs)       | python -m piper.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz> |
+| modelos-piper/           | es_AR-daniela-high (.onnx + .onnx.json)  | voz en español (default, vozPiperEs)       | python -m piper_tts.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz> |
 | modelos-piper/           | es_MX-claude-high                        | voz en español alternativa                 | ídem |
 | modelos-piper/           | en_US-hfc_female-medium, en_US-amy-medium, en_US-kristin-medium | voces en inglés      | ídem |
 | modelos-piper/           | en_GB-alba-medium, en_GB-cori-medium, en_GB-jenny_dioco-medium | voces en inglés (opcionales) | ídem |
@@ -149,7 +149,7 @@ opencv-contrib-python==4.11.0.86
 packaging==23.2
 pathvalidate==3.3.1
 pillow==12.3.0
-piper-tts==1.8.0
+piper-tts==1.9.2
 platformdirs==4.12.3
 pooch==1.9.0
 propcache==0.5.4

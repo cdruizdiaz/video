@@ -84,7 +84,7 @@ Estructura:
    - modelos-profundidad\depth_anything_v2_small.onnx (SOLO Small: Base y Large no son de uso comercial) + LICENCIA.md.
    - modelos-lama\lama_fp32.onnx (big-lama ONNX de huggingface.co/Carve/LaMa-ONNX, Apache-2.0): borrar personas del video.
    - Voces de Piper en modelos-piper\: es_AR-daniela-high y es_MX-claude-high (y las inglesas de la lista) con
-     C:\Videos\_herramientas\.venv\Scripts\python.exe -m piper.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz>
+     C:\Videos\_herramientas\.venv\Scripts\python.exe -m piper_tts.download_voices --data-dir C:/Videos/_herramientas/modelos-piper <voz>
    - Edge TTS no se baja: es el paquete edge-tts del .venv (necesita internet al usarlo). Probalo con
      node scripts/voz.mjs "Hola, esto es una prueba" tmp/edge.wav --voz es-AR-ElenaNeural
    - NO instales ProPainter (licencia no comercial, horas por clip en estas PC) ni configures ElevenLabs: son opcionales,
