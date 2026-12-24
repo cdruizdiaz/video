@@ -12,6 +12,7 @@ const ARCHIVOS: { archivo: string; peso: string; estilo?: string }[] = [
   { archivo: "FilsonProRegular.otf", peso: "400" },
   { archivo: "FilsonProMedium.otf", peso: "500" },
   { archivo: "FilsonProBold.otf", peso: "700" },
+  { archivo: "FilsonProHeavy.otf", peso: "800" }, // 2026-11-23: placas de capítulo de TBOW (copiada de las fuentes instaladas)
   { archivo: "FilsonProRegularItalic.otf", peso: "400", estilo: "italic" },
 ];
 const ARCHIVOS_NEW_SPIRIT: { archivo: string; peso: string }[] = [

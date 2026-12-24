@@ -1,0 +1,78 @@
+{
+  "archivo": "c0373.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3505,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3480,
+      "texto": "¡Suscríbete al canal!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 0,
+      "toMs": 160,
+      "dtwMs": 1040,
+      "p": 0.189504
+    },
+    {
+      "text": "S",
+      "fromMs": 160,
+      "toMs": 320,
+      "dtwMs": 1040,
+      "p": 0.0915535
+    },
+    {
+      "text": "us",
+      "fromMs": 320,
+      "toMs": 650,
+      "dtwMs": 1080,
+      "p": 0.916072
+    },
+    {
+      "text": "cr",
+      "fromMs": 650,
+      "toMs": 980,
+      "dtwMs": 1080,
+      "p": 0.988449
+    },
+    {
+      "text": "íb",
+      "fromMs": 980,
+      "toMs": 1310,
+      "dtwMs": 1080,
+      "p": 0.994926
+    },
+    {
+      "text": "ete",
+      "fromMs": 1310,
+      "toMs": 1800,
+      "dtwMs": 1240,
+      "p": 0.999071
+    },
+    {
+      "text": " al",
+      "fromMs": 1800,
+      "toMs": 2130,
+      "dtwMs": 3340,
+      "p": 0.885708
+    },
+    {
+      "text": " canal",
+      "fromMs": 2130,
+      "toMs": 2950,
+      "dtwMs": 3440,
+      "p": 0.995977
+    },
+    {
+      "text": "!",
+      "fromMs": 2950,
+      "toMs": 3480,
+      "dtwMs": 3460,
+      "p": 0.990476
+    }
+  ]
+}

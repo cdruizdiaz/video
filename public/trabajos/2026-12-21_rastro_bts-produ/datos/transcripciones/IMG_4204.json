@@ -1,0 +1,120 @@
+{
+  "archivo": "IMG_4204.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6698,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6700,
+      "texto": "eso, me gusta que, así como que te hagan la noche,"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " eso",
+      "fromMs": 0,
+      "toMs": 490,
+      "dtwMs": 440,
+      "p": 0.997689
+    },
+    {
+      "text": ",",
+      "fromMs": 490,
+      "toMs": 810,
+      "dtwMs": 1220,
+      "p": 1
+    },
+    {
+      "text": " me",
+      "fromMs": 810,
+      "toMs": 1130,
+      "dtwMs": 4200,
+      "p": 0.981163
+    },
+    {
+      "text": " gusta",
+      "fromMs": 1130,
+      "toMs": 1930,
+      "dtwMs": 4340,
+      "p": 0.999901
+    },
+    {
+      "text": " que",
+      "fromMs": 1930,
+      "toMs": 2430,
+      "dtwMs": 5540,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 2430,
+      "toMs": 2740,
+      "dtwMs": 5700,
+      "p": 0.611306
+    },
+    {
+      "text": " así",
+      "fromMs": 2740,
+      "toMs": 3230,
+      "dtwMs": 5920,
+      "p": 0.980617
+    },
+    {
+      "text": " como",
+      "fromMs": 3240,
+      "toMs": 3890,
+      "dtwMs": 6060,
+      "p": 0.999989
+    },
+    {
+      "text": " que",
+      "fromMs": 3890,
+      "toMs": 4380,
+      "dtwMs": 6180,
+      "p": 0.989312
+    },
+    {
+      "text": " te",
+      "fromMs": 4380,
+      "toMs": 4700,
+      "dtwMs": 6240,
+      "p": 0.973639
+    },
+    {
+      "text": " ha",
+      "fromMs": 4700,
+      "toMs": 5020,
+      "dtwMs": 6320,
+      "p": 0.724683
+    },
+    {
+      "text": "gan",
+      "fromMs": 5020,
+      "toMs": 5500,
+      "dtwMs": 6420,
+      "p": 0.999607
+    },
+    {
+      "text": " la",
+      "fromMs": 5500,
+      "toMs": 5820,
+      "dtwMs": 6600,
+      "p": 0.973131
+    },
+    {
+      "text": " noche",
+      "fromMs": 5820,
+      "toMs": 6690,
+      "dtwMs": 6660,
+      "p": 0.90563
+    },
+    {
+      "text": ",",
+      "fromMs": 6690,
+      "toMs": 6690,
+      "dtwMs": 6660,
+      "p": 0.955274
+    }
+  ]
+}

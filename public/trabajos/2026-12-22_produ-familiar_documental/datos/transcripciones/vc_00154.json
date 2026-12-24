@@ -1,0 +1,205 @@
+{
+  "archivo": "vc_00154.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 26048,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1780,
+      "texto": "La abuela con el nieco"
+    },
+    {
+      "desdeMs": 1780,
+      "hastaMs": 5880,
+      "texto": "La revea"
+    },
+    {
+      "desdeMs": 5880,
+      "hastaMs": 23060,
+      "texto": "Ay, mi amor"
+    },
+    {
+      "desdeMs": 23060,
+      "hastaMs": 25540,
+      "texto": "¿Por qué no vas a hacer llorar?"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " La",
+      "fromMs": 10,
+      "toMs": 190,
+      "dtwMs": 760,
+      "p": 0.14641
+    },
+    {
+      "text": " ab",
+      "fromMs": 190,
+      "toMs": 380,
+      "dtwMs": 860,
+      "p": 0.274765
+    },
+    {
+      "text": "uela",
+      "fromMs": 380,
+      "toMs": 770,
+      "dtwMs": 1040,
+      "p": 0.961615
+    },
+    {
+      "text": " con",
+      "fromMs": 770,
+      "toMs": 1060,
+      "dtwMs": 1280,
+      "p": 0.640092
+    },
+    {
+      "text": " el",
+      "fromMs": 1060,
+      "toMs": 1250,
+      "dtwMs": 1420,
+      "p": 0.837892
+    },
+    {
+      "text": " nie",
+      "fromMs": 1250,
+      "toMs": 1540,
+      "dtwMs": 1600,
+      "p": 0.100072
+    },
+    {
+      "text": "co",
+      "fromMs": 1540,
+      "toMs": 1780,
+      "dtwMs": 1760,
+      "p": 0.743661
+    },
+    {
+      "text": " La",
+      "fromMs": 1790,
+      "toMs": 2950,
+      "dtwMs": 3860,
+      "p": 0.55755
+    },
+    {
+      "text": " re",
+      "fromMs": 2950,
+      "toMs": 4120,
+      "dtwMs": 5420,
+      "p": 0.424422
+    },
+    {
+      "text": "ve",
+      "fromMs": 4120,
+      "toMs": 5280,
+      "dtwMs": 5580,
+      "p": 0.542053
+    },
+    {
+      "text": "a",
+      "fromMs": 5280,
+      "toMs": 5880,
+      "dtwMs": 5840,
+      "p": 0.679677
+    },
+    {
+      "text": " Ay",
+      "fromMs": 5890,
+      "toMs": 7120,
+      "dtwMs": 12540,
+      "p": 0.187027
+    },
+    {
+      "text": ",",
+      "fromMs": 7120,
+      "toMs": 11090,
+      "dtwMs": 16260,
+      "p": 0.577804
+    },
+    {
+      "text": " mi",
+      "fromMs": 11090,
+      "toMs": 15080,
+      "dtwMs": 22640,
+      "p": 0.978246
+    },
+    {
+      "text": " amor",
+      "fromMs": 15080,
+      "toMs": 23060,
+      "dtwMs": 23040,
+      "p": 0.473939
+    },
+    {
+      "text": " ¿",
+      "fromMs": 23070,
+      "toMs": 23150,
+      "dtwMs": 24020,
+      "p": 0.773716
+    },
+    {
+      "text": "Por",
+      "fromMs": 23150,
+      "toMs": 23420,
+      "dtwMs": 24140,
+      "p": 0.985936
+    },
+    {
+      "text": " qué",
+      "fromMs": 23420,
+      "toMs": 23690,
+      "dtwMs": 24360,
+      "p": 0.999701
+    },
+    {
+      "text": " no",
+      "fromMs": 23690,
+      "toMs": 23870,
+      "dtwMs": 24520,
+      "p": 0.680735
+    },
+    {
+      "text": " vas",
+      "fromMs": 23870,
+      "toMs": 24140,
+      "dtwMs": 24760,
+      "p": 0.36158
+    },
+    {
+      "text": " a",
+      "fromMs": 24140,
+      "toMs": 24230,
+      "dtwMs": 24840,
+      "p": 0.963324
+    },
+    {
+      "text": " hacer",
+      "fromMs": 24230,
+      "toMs": 24680,
+      "dtwMs": 25020,
+      "p": 0.550677
+    },
+    {
+      "text": " ll",
+      "fromMs": 24680,
+      "toMs": 24860,
+      "dtwMs": 25240,
+      "p": 0.989113
+    },
+    {
+      "text": "orar",
+      "fromMs": 24860,
+      "toMs": 25220,
+      "dtwMs": 25520,
+      "p": 0.988176
+    },
+    {
+      "text": "?",
+      "fromMs": 25220,
+      "toMs": 25540,
+      "dtwMs": 25520,
+      "p": 0.997973
+    }
+  ]
+}

@@ -138,6 +138,9 @@ export const Subtitulo: React.FC<{ texto: string; marca: Marca; desde: number; s
   const maxTexto = 1080 - 2 * SUB_MARGEN - 2 * SUB_PADDING_X;
   const { lineas, tam } = partir(texto, marca.fuente, SUB_TAMANO, maxTexto);
   const ingles = es !== undefined;
+  // el español también se parte en 2 renglones si no entra en el mismo ancho que el inglés (TBOW R2, 2026-12-07: las
+  // frases largas se iban a los bordes y las tapaba la interfaz de Instagram)
+  const esPartido = ingles ? partir(es, marca.fuente, SUB_ES_TAMANO, 1080 - 2 * SUB_MARGEN - 2 * SUB_ES_PADDING_X) : null;
   return (
     <div
       style={{
@@ -178,12 +181,13 @@ export const Subtitulo: React.FC<{ texto: string; marca: Marca; desde: number; s
             color: SUB_COLOR,
             fontFamily: marca.fuente,
             fontWeight: 500,
-            fontSize: SUB_ES_TAMANO,
+            fontSize: esPartido?.tam ?? SUB_ES_TAMANO,
             lineHeight: SUB_INTERLINEA,
+            textAlign: "center",
             whiteSpace: "pre",
           }}
         >
-          {es}
+          {esPartido?.lineas.join("\n")}
         </div>
       ) : null}
     </div>

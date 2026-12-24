@@ -1,0 +1,105 @@
+{
+  "archivo": "IMG_0284.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5968,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        1681,
+        2587
+      ],
+      [
+        4063,
+        5968
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 1681,
+      "hastaMs": 4137,
+      "texto": "no, gracias."
+    },
+    {
+      "desdeMs": 4137,
+      "hastaMs": 5968,
+      "texto": "Uno hace lo que puede."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " no",
+      "fromMs": 1681,
+      "toMs": 1861,
+      "dtwMs": 2001,
+      "p": 0.126752
+    },
+    {
+      "text": ",",
+      "fromMs": 1871,
+      "toMs": 2041,
+      "dtwMs": 2161,
+      "p": 0.826289
+    },
+    {
+      "text": " gracias",
+      "fromMs": 2041,
+      "toMs": 2581,
+      "dtwMs": 2381,
+      "p": 0.359137
+    },
+    {
+      "text": ".",
+      "fromMs": 4063,
+      "toMs": 4137,
+      "dtwMs": 2587,
+      "p": 0.632767
+    },
+    {
+      "text": " Uno",
+      "fromMs": 4137,
+      "toMs": 4457,
+      "dtwMs": 4417,
+      "p": 0.53189
+    },
+    {
+      "text": " hace",
+      "fromMs": 4457,
+      "toMs": 4877,
+      "dtwMs": 4557,
+      "p": 0.953246
+    },
+    {
+      "text": " lo",
+      "fromMs": 4877,
+      "toMs": 5037,
+      "dtwMs": 4657,
+      "p": 0.997961
+    },
+    {
+      "text": " que",
+      "fromMs": 5337,
+      "toMs": 5417,
+      "dtwMs": 4757,
+      "p": 0.992549
+    },
+    {
+      "text": " puede",
+      "fromMs": 5587,
+      "toMs": 5967,
+      "dtwMs": 4957,
+      "p": 0.960835
+    },
+    {
+      "text": ".",
+      "fromMs": 5968,
+      "toMs": 5968,
+      "dtwMs": 5317,
+      "p": 0.54313
+    }
+  ]
+}

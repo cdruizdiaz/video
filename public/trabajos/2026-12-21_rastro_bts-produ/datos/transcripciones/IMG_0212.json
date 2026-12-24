@@ -1,0 +1,146 @@
+{
+  "archivo": "IMG_0212.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7702,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        2452
+      ],
+      [
+        2758,
+        3813
+      ],
+      [
+        6757,
+        7702
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7702,
+      "texto": "ayer porque volvimos de Chiron y me quedé y para esto"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " a",
+      "fromMs": 0,
+      "toMs": 500,
+      "dtwMs": 20,
+      "p": 0.192939
+    },
+    {
+      "text": "yer",
+      "fromMs": 500,
+      "toMs": 1990,
+      "dtwMs": 380,
+      "p": 0.998995
+    },
+    {
+      "text": " porque",
+      "fromMs": 1990,
+      "toMs": 2220,
+      "dtwMs": 760,
+      "p": 0.442558
+    },
+    {
+      "text": " vol",
+      "fromMs": 2220,
+      "toMs": 2310,
+      "dtwMs": 1200,
+      "p": 0.952568
+    },
+    {
+      "text": "v",
+      "fromMs": 2330,
+      "toMs": 2340,
+      "dtwMs": 1240,
+      "p": 0.969768
+    },
+    {
+      "text": "imos",
+      "fromMs": 2350,
+      "toMs": 2440,
+      "dtwMs": 1360,
+      "p": 0.93365
+    },
+    {
+      "text": " de",
+      "fromMs": 2758,
+      "toMs": 2452,
+      "dtwMs": 1480,
+      "p": 0.573845
+    },
+    {
+      "text": " Ch",
+      "fromMs": 2758,
+      "toMs": 2452,
+      "dtwMs": 1660,
+      "p": 0.513783
+    },
+    {
+      "text": "iron",
+      "fromMs": 2758,
+      "toMs": 2786,
+      "dtwMs": 1780,
+      "p": 0.931408
+    },
+    {
+      "text": " y",
+      "fromMs": 2786,
+      "toMs": 2815,
+      "dtwMs": 2000,
+      "p": 0.592967
+    },
+    {
+      "text": " me",
+      "fromMs": 2815,
+      "toMs": 2886,
+      "dtwMs": 2040,
+      "p": 0.806179
+    },
+    {
+      "text": " qued",
+      "fromMs": 2886,
+      "toMs": 3026,
+      "dtwMs": 2180,
+      "p": 0.818335
+    },
+    {
+      "text": "é",
+      "fromMs": 3026,
+      "toMs": 3126,
+      "dtwMs": 2340,
+      "p": 0.997782
+    },
+    {
+      "text": " y",
+      "fromMs": 3126,
+      "toMs": 3296,
+      "dtwMs": 3246,
+      "p": 0.15133
+    },
+    {
+      "text": " para",
+      "fromMs": 3336,
+      "toMs": 6840,
+      "dtwMs": 3466,
+      "p": 0.90506
+    },
+    {
+      "text": " esto",
+      "fromMs": 6840,
+      "toMs": 7690,
+      "dtwMs": 3726,
+      "p": 0.502007
+    }
+  ]
+}

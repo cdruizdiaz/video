@@ -51,7 +51,19 @@ export type Icono =
   | "pago"
   | "hojas-unidas"
   | "certifica"
-  | "contenido-no";
+  | "contenido-no"
+  // sumados el 2026-11-27 (reels de diciembre: secreto profesional y firma digital)
+  | "candado"
+  | "libro-etica"
+  | "dos-personas"
+  | "sobre-cerrado"
+  | "globo-no"
+  | "alerta"
+  | "articulo"
+  | "archivo-digital"
+  | "copia-no"
+  | "papel"
+  | "firma-mano";
 
 export type Modulo = {
   x: number;
@@ -489,6 +501,235 @@ export const IconoSvg: React.FC<{ icono: Icono; t: number; tinta: string; fondo:
         </>
       );
       break;
+    // ---------- íconos sumados el 2026-11-27 ----------
+    case "candado": {
+      // cuerpo + arco que baja y cierra
+      const cuerpoColor = fondo === P.chili ? P.indigo : P.chili;
+      cuerpo = (
+        <>
+          <path
+            d="M62 96 V62 A38 38 0 0 1 138 62 V96"
+            fill="none"
+            stroke={tinta}
+            strokeWidth={17}
+            strokeLinecap="round"
+            transform={`translate(0 ${(1 - a(0.35, 0.7)) * -26})`}
+          />
+          <g transform={`translate(100 140) scale(${a(0, 0.35)})`}>
+            <rect x={-68} y={-50} width={136} height={104} rx={20} fill={cuerpoColor} />
+            <circle cy={-6} r={14} fill={papel} />
+            <rect x={-6} y={-6} width={12} height={32} rx={6} fill={papel} />
+          </g>
+        </>
+      );
+      break;
+    }
+    case "libro-etica": {
+      // libro cerrado con una balanza en la tapa (la balanza se equilibra)
+      const tapa = fondo === P.chili ? P.indigo : P.chili;
+      const giro = interpolate(a(0.3, 0.9), [0, 1], [-16, 0]);
+      cuerpo = (
+        <>
+          <g transform={`translate(100 190) scale(1 ${a(0, 0.35)}) translate(-100 -190)`}>
+            <rect x={36} y={14} width={136} height={176} rx={14} fill={tapa} />
+            <rect x={36} y={14} width={22} height={176} rx={8} fill={P.indigo} opacity={0.35} />
+            <rect x={160} y={24} width={12} height={156} fill={papel} opacity={0.9} />
+          </g>
+          <g opacity={a(0.25, 0.45)} stroke={P.marfil} strokeWidth={6} strokeLinecap="round" fill="none">
+            <path d="M110 60 V150 M88 150 H132" />
+            <g transform={`rotate(${giro} 110 64)`}>
+              <path d="M72 64 H148" />
+              <path d="M72 64 L60 104 M72 64 L84 104 M148 64 L136 104 M148 64 L160 104" strokeWidth={3} />
+              <path d="M56 104 A16 12 0 0 0 88 104 Z M132 104 A16 12 0 0 0 164 104 Z" fill={P.marfil} strokeWidth={2} />
+            </g>
+          </g>
+        </>
+      );
+      break;
+    }
+    case "dos-personas": {
+      // traductor y cliente, unidos por un arco
+      const otra = fondo === P.wisteria ? P.chili : P.wisteria;
+      cuerpo = (
+        <>
+          <g transform={`translate(52 190) scale(${a(0, 0.35)}) translate(0 -190)`}>
+            <circle cx={0} cy={78} r={30} fill={tinta} />
+            <path d="M-56 190 A 56 56 0 0 1 56 190 Z" fill={tinta} />
+          </g>
+          <g transform={`translate(148 190) scale(${a(0.15, 0.5)}) translate(0 -190)`}>
+            <circle cx={0} cy={78} r={30} fill={otra} />
+            <path d="M-56 190 A 56 56 0 0 1 56 190 Z" fill={otra} />
+          </g>
+          <path
+            d="M52 36 Q100 -4 148 36"
+            fill="none"
+            stroke={fondo === P.chili ? P.marfil : P.chili}
+            strokeWidth={8}
+            strokeLinecap="round"
+            pathLength={1}
+            strokeDasharray={1}
+            strokeDashoffset={1 - a(0.45, 0.85)}
+          />
+        </>
+      );
+      break;
+    }
+    case "sobre-cerrado":
+      cuerpo = (
+        <>
+          <g transform={`translate(100 110) scale(${a(0, 0.35)}) translate(-100 -110)`}>
+            <rect x={16} y={48} width={168} height={120} rx={12} fill={papel} />
+            <path d="M16 168 L100 104 L184 168" fill="none" stroke={P.indigo} strokeWidth={5} opacity={0.3} />
+          </g>
+          <path
+            d="M18 54 L100 118 L182 54"
+            fill="none"
+            stroke={P.indigo}
+            strokeWidth={6}
+            strokeLinejoin="round"
+            pathLength={1}
+            strokeDasharray={1}
+            strokeDashoffset={1 - a(0.3, 0.6)}
+          />
+          <g transform={`translate(100 118) scale(${a(0.6, 0.85)})`}>
+            <circle r={28} fill={P.chili} />
+            <circle r={17} fill="none" stroke={P.marfil} strokeWidth={4} />
+          </g>
+        </>
+      );
+      break;
+    case "globo-no":
+      cuerpo = (
+        <>
+          <g transform={`translate(30 150) scale(${a(0, 0.35)}) translate(-30 -150)`}>
+            <rect x={14} y={24} width={172} height={118} rx={34} fill={papel} />
+            <path d="M42 136 L30 178 L82 140 Z" fill={papel} />
+            {[0, 1, 2].map((i) => (
+              <circle key={i} cx={66 + i * 34} cy={83} r={11} fill={P.indigo} opacity={a(0.2 + i * 0.08, 0.35 + i * 0.08)} />
+            ))}
+          </g>
+          <g transform={`translate(160 150) scale(${a(0.5, 0.8)})`}>
+            <circle r={36} fill={fondo === P.chili ? P.indigo : P.chili} />
+            <path d="M-14 -14 L14 14 M14 -14 L-14 14" stroke={P.marfil} strokeWidth={9} strokeLinecap="round" />
+          </g>
+        </>
+      );
+      break;
+    case "alerta":
+      cuerpo = (
+        <g transform={`translate(100 120) scale(${a(0, 0.4)}) rotate(${(1 - a(0, 0.4)) * -25})`}>
+          <path
+            d="M0 -92 L92 70 L-92 70 Z"
+            fill={fondo === P.chili ? P.marfil : P.chili}
+            stroke={fondo === P.chili ? P.marfil : P.chili}
+            strokeWidth={22}
+            strokeLinejoin="round"
+          />
+          <rect x={-9} y={-40} width={18} height={66} rx={9} fill={fondo === P.chili ? P.chili : P.marfil} />
+          <circle cy={50} r={11} fill={fondo === P.chili ? P.chili : P.marfil} />
+        </g>
+      );
+      break;
+    case "articulo":
+      cuerpo = (
+        <g transform={`translate(100 100) scale(${a(0, 0.4)})`}>
+          <circle r={92} fill={papel} />
+          <circle r={92} fill="none" stroke={fondo === P.chili ? P.indigo : P.chili} strokeWidth={10}
+            pathLength={1} strokeDasharray={1} strokeDashoffset={1 - a(0.3, 0.8)} />
+          <text
+            y={44}
+            textAnchor="middle"
+            fontFamily={`"${ALMARAI}", sans-serif`}
+            fontWeight={800}
+            fontSize={128}
+            fill={P.indigo}
+          >
+            §
+          </text>
+        </g>
+      );
+      break;
+    case "archivo-digital":
+      // archivo con la esquina doblada, firma digital y tilde de validez
+      cuerpo = (
+        <>
+          <g transform={`translate(100 190) scale(${a(0, 0.35)}) translate(-100 -190)`}>
+            <path d="M34 10 H128 L170 52 V178 A12 12 0 0 1 158 190 H46 A12 12 0 0 1 34 178 V22 A12 12 0 0 1 46 10 Z" fill={papel} />
+            <path d="M128 10 V52 H170 Z" fill={P.wisteria} />
+          </g>
+          {[0, 1, 2, 3].map((i) => (
+            <rect key={i} x={54 + i * 22} y={68} width={14} height={14} rx={3} fill={P.indigo}
+              opacity={a(0.15 + i * 0.06, 0.25 + i * 0.06) * (i % 2 ? 0.45 : 0.9)} />
+          ))}
+          <g transform="translate(20 96) scale(0.7)">
+            <Firma t={a(0.3, 0.75)} color={P.chili} />
+          </g>
+          <g transform={`translate(160 162) scale(${a(0.7, 0.95)})`}>
+            <circle r={34} fill={fondo === P.indigo ? P.wisteria : P.indigo} />
+            <path d="M-14 0 L-4 11 L15 -10" fill="none" stroke={P.marfil} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+        </>
+      );
+      break;
+    case "copia-no": {
+      // impresora que saca una copia, y la cruz
+      const sale = a(0.2, 0.6);
+      const cuerpoColor = fondo === P.indigo ? P.wisteria : P.indigo;
+      cuerpo = (
+        <>
+          <rect x={52} y={14} width={96} height={50} rx={6} fill={papel} opacity={0.8} />
+          <rect x={58} y={110} width={84} height={90 * sale} rx={4} fill={papel} />
+          <Renglones x={70} y={124} w={60} n={3} color={P.indigo} t={a(0.4, 0.7)} />
+          <rect x={14} y={50} width={172} height={74} rx={18} fill={cuerpoColor} />
+          <rect x={48} y={104} width={104} height={10} rx={5} fill={P.indigo} opacity={0.5} />
+          <circle cx={160} cy={74} r={7} fill={P.chili} />
+          <g transform={`translate(162 168) scale(${a(0.65, 0.9)})`}>
+            <circle r={34} fill={fondo === P.chili ? P.indigo : P.chili} />
+            <path d="M-13 -13 L13 13 M13 -13 L-13 13" stroke={P.marfil} strokeWidth={8} strokeLinecap="round" />
+          </g>
+        </>
+      );
+      break;
+    }
+    case "papel":
+      // hoja impresa con un signo de pregunta
+      cuerpo = (
+        <>
+          <rect x={44} y={20} width={124} height={168} rx={12} fill={tinta} opacity={0.25 * a(0, 0.3)}
+            transform="rotate(-9 106 104)" />
+          <g transform={`translate(100 190) scale(${a(0.05, 0.4)}) translate(-100 -190)`}>
+            <rect x={36} y={14} width={124} height={170} rx={12} fill={papel} />
+          </g>
+          <Renglones x={54} y={42} w={88} n={5} color={P.indigo} t={a(0.25, 0.6)} />
+          <g transform={`translate(152 152) scale(${a(0.55, 0.85)})`}>
+            <circle r={38} fill={fondo === P.chili ? P.indigo : P.chili} />
+            <text y={19} textAnchor="middle" fontFamily={`"${ALMARAI}", sans-serif`} fontWeight={800} fontSize={56} fill={P.marfil}>
+              ?
+            </text>
+          </g>
+        </>
+      );
+      break;
+    case "firma-mano": {
+      // lapicera que firma sobre la hoja (firma ológrafa)
+      const t2 = a(0.2, 0.85);
+      cuerpo = (
+        <>
+          <g transform={`translate(100 180) scale(${a(0, 0.3)}) translate(-100 -180)`}>
+            <rect x={12} y={60} width={176} height={120} rx={12} fill={papel} />
+          </g>
+          <rect x={30} y={154} width={140} height={5} rx={2.5} fill={P.indigo} opacity={0.3 * a(0.1, 0.3)} />
+          <g transform="translate(4 92) scale(0.95 0.9)">
+            <Firma t={t2} color={P.indigo} />
+          </g>
+          <g transform={`translate(${30 + t2 * 140} ${118 - Math.sin(t2 * 12) * 10}) rotate(35)`} opacity={a(0.1, 0.25)}>
+            <rect x={-9} y={-110} width={18} height={92} rx={5} fill={fondo === P.chili ? P.indigo : P.chili} />
+            <path d="M-9 -18 L0 0 L9 -18 Z" fill={tinta} />
+          </g>
+        </>
+      );
+      break;
+    }
   }
   return (
     <svg viewBox="0 0 200 200" width={tamano} height={tamano} style={{ overflow: "visible" }}>

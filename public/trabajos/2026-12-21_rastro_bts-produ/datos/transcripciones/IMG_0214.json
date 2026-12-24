@@ -1,0 +1,40 @@
+{
+  "archivo": "IMG_0214.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 2333,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        2083,
+        2333
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 2083,
+      "hastaMs": 2323,
+      "texto": "Gracias."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Gracias",
+      "fromMs": 2083,
+      "toMs": 2243,
+      "dtwMs": 2303,
+      "p": 0.91813
+    },
+    {
+      "text": ".",
+      "fromMs": 2243,
+      "toMs": 2323,
+      "dtwMs": 2303,
+      "p": 0.995871
+    }
+  ]
+}

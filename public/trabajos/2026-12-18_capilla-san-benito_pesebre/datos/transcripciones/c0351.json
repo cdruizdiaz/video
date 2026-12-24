@@ -1,0 +1,300 @@
+{
+  "archivo": "c0351.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 240,
+      "hastaMs": 7100,
+      "texto": "Hoy les ha nacido en el pueblo de David un salvador, que es Cristo, el Señor."
+    },
+    {
+      "desdeMs": 7780,
+      "hastaMs": 13480,
+      "texto": "Como señal, ustedes encontrarán a niños vueltos bañales y acostados."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Hoy",
+      "fromMs": 250,
+      "toMs": 330,
+      "dtwMs": 1060,
+      "p": 0.981351
+    },
+    {
+      "text": " les",
+      "fromMs": 330,
+      "toMs": 660,
+      "dtwMs": 1780,
+      "p": 0.975401
+    },
+    {
+      "text": " ha",
+      "fromMs": 660,
+      "toMs": 880,
+      "dtwMs": 1900,
+      "p": 0.97552
+    },
+    {
+      "text": " nac",
+      "fromMs": 880,
+      "toMs": 1210,
+      "dtwMs": 2180,
+      "p": 0.99902
+    },
+    {
+      "text": "ido",
+      "fromMs": 1210,
+      "toMs": 1540,
+      "dtwMs": 2360,
+      "p": 0.999983
+    },
+    {
+      "text": " en",
+      "fromMs": 1540,
+      "toMs": 1720,
+      "dtwMs": 2560,
+      "p": 0.99972
+    },
+    {
+      "text": " el",
+      "fromMs": 1810,
+      "toMs": 1980,
+      "dtwMs": 2720,
+      "p": 0.999001
+    },
+    {
+      "text": " pueblo",
+      "fromMs": 1980,
+      "toMs": 2650,
+      "dtwMs": 3000,
+      "p": 0.935615
+    },
+    {
+      "text": " de",
+      "fromMs": 2650,
+      "toMs": 2870,
+      "dtwMs": 3180,
+      "p": 0.999966
+    },
+    {
+      "text": " David",
+      "fromMs": 2870,
+      "toMs": 3430,
+      "dtwMs": 3520,
+      "p": 0.998551
+    },
+    {
+      "text": " un",
+      "fromMs": 3430,
+      "toMs": 3650,
+      "dtwMs": 4020,
+      "p": 0.987747
+    },
+    {
+      "text": " salv",
+      "fromMs": 3650,
+      "toMs": 4100,
+      "dtwMs": 4260,
+      "p": 0.429568
+    },
+    {
+      "text": "ador",
+      "fromMs": 4100,
+      "toMs": 4620,
+      "dtwMs": 4560,
+      "p": 0.999497
+    },
+    {
+      "text": ",",
+      "fromMs": 4620,
+      "toMs": 4810,
+      "dtwMs": 5080,
+      "p": 0.752267
+    },
+    {
+      "text": " que",
+      "fromMs": 4810,
+      "toMs": 5090,
+      "dtwMs": 5140,
+      "p": 0.96266
+    },
+    {
+      "text": " es",
+      "fromMs": 5100,
+      "toMs": 5280,
+      "dtwMs": 5360,
+      "p": 0.999908
+    },
+    {
+      "text": " Cristo",
+      "fromMs": 5310,
+      "toMs": 5880,
+      "dtwMs": 5880,
+      "p": 0.998291
+    },
+    {
+      "text": ",",
+      "fromMs": 5880,
+      "toMs": 6070,
+      "dtwMs": 6260,
+      "p": 0.977553
+    },
+    {
+      "text": " el",
+      "fromMs": 6070,
+      "toMs": 6260,
+      "dtwMs": 6620,
+      "p": 0.998477
+    },
+    {
+      "text": " Señor",
+      "fromMs": 6260,
+      "toMs": 6750,
+      "dtwMs": 6940,
+      "p": 0.998877
+    },
+    {
+      "text": ".",
+      "fromMs": 6750,
+      "toMs": 7100,
+      "dtwMs": 7620,
+      "p": 0.995516
+    },
+    {
+      "text": " Como",
+      "fromMs": 7780,
+      "toMs": 7780,
+      "dtwMs": 7960,
+      "p": 0.999846
+    },
+    {
+      "text": " señ",
+      "fromMs": 7790,
+      "toMs": 7810,
+      "dtwMs": 8260,
+      "p": 0.999893
+    },
+    {
+      "text": "al",
+      "fromMs": 7810,
+      "toMs": 8000,
+      "dtwMs": 8500,
+      "p": 0.99062
+    },
+    {
+      "text": ",",
+      "fromMs": 8000,
+      "toMs": 8210,
+      "dtwMs": 8840,
+      "p": 0.996824
+    },
+    {
+      "text": " ustedes",
+      "fromMs": 8210,
+      "toMs": 8930,
+      "dtwMs": 9580,
+      "p": 0.999603
+    },
+    {
+      "text": " encontrar",
+      "fromMs": 8930,
+      "toMs": 9850,
+      "dtwMs": 10420,
+      "p": 0.999903
+    },
+    {
+      "text": "án",
+      "fromMs": 9850,
+      "toMs": 10050,
+      "dtwMs": 10740,
+      "p": 0.998477
+    },
+    {
+      "text": " a",
+      "fromMs": 10050,
+      "toMs": 10150,
+      "dtwMs": 10860,
+      "p": 0.466101
+    },
+    {
+      "text": " niños",
+      "fromMs": 10150,
+      "toMs": 10660,
+      "dtwMs": 11240,
+      "p": 0.764411
+    },
+    {
+      "text": " vu",
+      "fromMs": 10660,
+      "toMs": 10860,
+      "dtwMs": 11580,
+      "p": 0.451216
+    },
+    {
+      "text": "elt",
+      "fromMs": 10860,
+      "toMs": 11160,
+      "dtwMs": 11700,
+      "p": 0.984819
+    },
+    {
+      "text": "os",
+      "fromMs": 11160,
+      "toMs": 11360,
+      "dtwMs": 11780,
+      "p": 0.987786
+    },
+    {
+      "text": " ba",
+      "fromMs": 11360,
+      "toMs": 11530,
+      "dtwMs": 12000,
+      "p": 0.373748
+    },
+    {
+      "text": "ñ",
+      "fromMs": 11570,
+      "toMs": 11660,
+      "dtwMs": 12100,
+      "p": 0.998331
+    },
+    {
+      "text": "ales",
+      "fromMs": 11660,
+      "toMs": 12070,
+      "dtwMs": 12480,
+      "p": 0.999279
+    },
+    {
+      "text": " y",
+      "fromMs": 12070,
+      "toMs": 12170,
+      "dtwMs": 12960,
+      "p": 0.996651
+    },
+    {
+      "text": " acost",
+      "fromMs": 12170,
+      "toMs": 12660,
+      "dtwMs": 13280,
+      "p": 0.835585
+    },
+    {
+      "text": "ados",
+      "fromMs": 12690,
+      "toMs": 13090,
+      "dtwMs": 13460,
+      "p": 0.995104
+    },
+    {
+      "text": ".",
+      "fromMs": 13090,
+      "toMs": 13480,
+      "dtwMs": 13460,
+      "p": 0.549016
+    }
+  ]
+}

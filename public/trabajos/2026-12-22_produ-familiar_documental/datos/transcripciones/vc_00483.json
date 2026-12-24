@@ -1,0 +1,312 @@
+{
+  "archivo": "vc_00483.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6016,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "¡Vamos! ¡Vamos Colón! ¡Vámonosotros!"
+    },
+    {
+      "desdeMs": 2000,
+      "hastaMs": 4000,
+      "texto": "¡Vámonos! ¡Chao Pecado!"
+    },
+    {
+      "desdeMs": 4000,
+      "hastaMs": 6000,
+      "texto": "¡Chao Pecado! ¡Nos vemos más!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 110,
+      "dtwMs": 520,
+      "p": 0.0840334
+    },
+    {
+      "text": "V",
+      "fromMs": 110,
+      "toMs": 220,
+      "dtwMs": 640,
+      "p": 0.850949
+    },
+    {
+      "text": "amos",
+      "fromMs": 220,
+      "toMs": 650,
+      "dtwMs": 880,
+      "p": 0.929952
+    },
+    {
+      "text": "!",
+      "fromMs": 660,
+      "toMs": 1000,
+      "dtwMs": 880,
+      "p": 0.340205
+    },
+    {
+      "text": " ¡",
+      "fromMs": 1000,
+      "toMs": 1030,
+      "dtwMs": 980,
+      "p": 0.760208
+    },
+    {
+      "text": "V",
+      "fromMs": 1030,
+      "toMs": 1060,
+      "dtwMs": 1020,
+      "p": 0.991713
+    },
+    {
+      "text": "amos",
+      "fromMs": 1060,
+      "toMs": 1180,
+      "dtwMs": 1100,
+      "p": 0.988073
+    },
+    {
+      "text": " Col",
+      "fromMs": 1200,
+      "toMs": 1280,
+      "dtwMs": 1340,
+      "p": 0.661712
+    },
+    {
+      "text": "ón",
+      "fromMs": 1280,
+      "toMs": 1340,
+      "dtwMs": 1460,
+      "p": 0.976462
+    },
+    {
+      "text": "!",
+      "fromMs": 1340,
+      "toMs": 1450,
+      "dtwMs": 1460,
+      "p": 0.871079
+    },
+    {
+      "text": " ¡",
+      "fromMs": 1460,
+      "toMs": 1490,
+      "dtwMs": 1520,
+      "p": 0.539482
+    },
+    {
+      "text": "V",
+      "fromMs": 1490,
+      "toMs": 1520,
+      "dtwMs": 1840,
+      "p": 0.819289
+    },
+    {
+      "text": "á",
+      "fromMs": 1520,
+      "toMs": 1550,
+      "dtwMs": 1940,
+      "p": 0.669089
+    },
+    {
+      "text": "mon",
+      "fromMs": 1550,
+      "toMs": 1650,
+      "dtwMs": 1980,
+      "p": 0.999535
+    },
+    {
+      "text": "os",
+      "fromMs": 1650,
+      "toMs": 1710,
+      "dtwMs": 2160,
+      "p": 0.99972
+    },
+    {
+      "text": "otros",
+      "fromMs": 1710,
+      "toMs": 1870,
+      "dtwMs": 2380,
+      "p": 0.0543853
+    },
+    {
+      "text": "!",
+      "fromMs": 1870,
+      "toMs": 2000,
+      "dtwMs": 2720,
+      "p": 0.966532
+    },
+    {
+      "text": " ¡",
+      "fromMs": 2010,
+      "toMs": 2090,
+      "dtwMs": 2760,
+      "p": 0.861516
+    },
+    {
+      "text": "V",
+      "fromMs": 2090,
+      "toMs": 2180,
+      "dtwMs": 2760,
+      "p": 0.956406
+    },
+    {
+      "text": "á",
+      "fromMs": 2180,
+      "toMs": 2270,
+      "dtwMs": 2840,
+      "p": 0.80973
+    },
+    {
+      "text": "mon",
+      "fromMs": 2270,
+      "toMs": 2540,
+      "dtwMs": 2880,
+      "p": 0.999836
+    },
+    {
+      "text": "os",
+      "fromMs": 2540,
+      "toMs": 2720,
+      "dtwMs": 3040,
+      "p": 0.999861
+    },
+    {
+      "text": "!",
+      "fromMs": 2720,
+      "toMs": 3000,
+      "dtwMs": 3540,
+      "p": 0.356114
+    },
+    {
+      "text": " ¡",
+      "fromMs": 3000,
+      "toMs": 3070,
+      "dtwMs": 3540,
+      "p": 0.545024
+    },
+    {
+      "text": "C",
+      "fromMs": 3070,
+      "toMs": 3140,
+      "dtwMs": 3540,
+      "p": 0.0716127
+    },
+    {
+      "text": "hao",
+      "fromMs": 3140,
+      "toMs": 3350,
+      "dtwMs": 3540,
+      "p": 0.993517
+    },
+    {
+      "text": " Pe",
+      "fromMs": 3350,
+      "toMs": 3490,
+      "dtwMs": 3600,
+      "p": 0.200389
+    },
+    {
+      "text": "cado",
+      "fromMs": 3490,
+      "toMs": 3770,
+      "dtwMs": 3820,
+      "p": 0.575391
+    },
+    {
+      "text": "!",
+      "fromMs": 3770,
+      "toMs": 4000,
+      "dtwMs": 4100,
+      "p": 0.933841
+    },
+    {
+      "text": " ¡",
+      "fromMs": 4010,
+      "toMs": 4140,
+      "dtwMs": 4200,
+      "p": 0.825057
+    },
+    {
+      "text": "C",
+      "fromMs": 4140,
+      "toMs": 4270,
+      "dtwMs": 4300,
+      "p": 0.799394
+    },
+    {
+      "text": "hao",
+      "fromMs": 4280,
+      "toMs": 4700,
+      "dtwMs": 4400,
+      "p": 0.999846
+    },
+    {
+      "text": " Pe",
+      "fromMs": 4700,
+      "toMs": 4980,
+      "dtwMs": 4560,
+      "p": 0.973119
+    },
+    {
+      "text": "cado",
+      "fromMs": 4980,
+      "toMs": 5550,
+      "dtwMs": 4780,
+      "p": 0.987566
+    },
+    {
+      "text": "!",
+      "fromMs": 5550,
+      "toMs": 6000,
+      "dtwMs": 4900,
+      "p": 0.852283
+    },
+    {
+      "text": " ¡",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 4900,
+      "p": 0.481496
+    },
+    {
+      "text": "N",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 4980,
+      "p": 0.497573
+    },
+    {
+      "text": "os",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 4980,
+      "p": 0.914982
+    },
+    {
+      "text": " vemos",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 5060,
+      "p": 0.473407
+    },
+    {
+      "text": " más",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 5340,
+      "p": 0.799444
+    },
+    {
+      "text": "!",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 5660,
+      "p": 0.987038
+    }
+  ]
+}

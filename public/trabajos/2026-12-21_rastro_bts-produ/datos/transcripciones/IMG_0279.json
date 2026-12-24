@@ -1,0 +1,138 @@
+{
+  "archivo": "IMG_0279.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5402,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        814,
+        5402
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 814,
+      "hastaMs": 5394,
+      "texto": "un saludo con un saludo, un saludo, un saludo."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " un",
+      "fromMs": 824,
+      "toMs": 1954,
+      "dtwMs": 1134,
+      "p": 0.253035
+    },
+    {
+      "text": " sal",
+      "fromMs": 1954,
+      "toMs": 3664,
+      "dtwMs": 1314,
+      "p": 0.589431
+    },
+    {
+      "text": "udo",
+      "fromMs": 3664,
+      "toMs": 5394,
+      "dtwMs": 1414,
+      "p": 0.648342
+    },
+    {
+      "text": " con",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 1694,
+      "p": 0.00711612
+    },
+    {
+      "text": " un",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 1914,
+      "p": 0.164847
+    },
+    {
+      "text": " sal",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 1914,
+      "p": 0.882137
+    },
+    {
+      "text": "udo",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 1914,
+      "p": 0.999081
+    },
+    {
+      "text": ",",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 1914,
+      "p": 0.235218
+    },
+    {
+      "text": " un",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 2554,
+      "p": 0.400442
+    },
+    {
+      "text": " sal",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 2774,
+      "p": 0.993502
+    },
+    {
+      "text": "udo",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 2774,
+      "p": 0.999754
+    },
+    {
+      "text": ",",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 2774,
+      "p": 0.322836
+    },
+    {
+      "text": " un",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 3094,
+      "p": 0.67152
+    },
+    {
+      "text": " sal",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 3094,
+      "p": 0.993923
+    },
+    {
+      "text": "udo",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 3094,
+      "p": 0.999783
+    },
+    {
+      "text": ".",
+      "fromMs": 5394,
+      "toMs": 5394,
+      "dtwMs": 4754,
+      "p": 0.228139
+    }
+  ]
+}

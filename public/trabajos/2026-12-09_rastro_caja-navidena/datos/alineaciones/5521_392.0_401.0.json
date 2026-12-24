@@ -1,0 +1,75 @@
+{
+ "texto": "Ok, lo logré, ¡lo logré! qué soy qué soy qué soy qué soy mamá",
+ "palabras": [
+  {
+   "palabra": "Ok,",
+   "ini": 393.04,
+   "fin": 393.18
+  },
+  {
+   "palabra": "lo",
+   "ini": 393.68,
+   "fin": 393.74
+  },
+  {
+   "palabra": "logré,",
+   "ini": 393.84,
+   "fin": 394.08
+  },
+  {
+   "palabra": "¡lo",
+   "ini": 394.98,
+   "fin": 395.08
+  },
+  {
+   "palabra": "logré!",
+   "ini": 395.2,
+   "fin": 395.66
+  },
+  {
+   "palabra": "qué",
+   "ini": 397.94,
+   "fin": 398.18
+  },
+  {
+   "palabra": "soy",
+   "ini": 398.22,
+   "fin": 398.42
+  },
+  {
+   "palabra": "qué",
+   "ini": 398.48,
+   "fin": 398.84
+  },
+  {
+   "palabra": "soy",
+   "ini": 399.02,
+   "fin": 399.16
+  },
+  {
+   "palabra": "qué",
+   "ini": 399.72,
+   "fin": 399.78
+  },
+  {
+   "palabra": "soy",
+   "ini": 399.86,
+   "fin": 400.04
+  },
+  {
+   "palabra": "qué",
+   "ini": 400.06,
+   "fin": 400.12
+  },
+  {
+   "palabra": "soy",
+   "ini": 400.14,
+   "fin": 400.2
+  },
+  {
+   "palabra": "mamá",
+   "ini": 400.22,
+   "fin": 400.44
+  }
+ ]
+}

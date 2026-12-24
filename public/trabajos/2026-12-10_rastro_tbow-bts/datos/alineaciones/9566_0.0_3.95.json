@@ -1,0 +1,55 @@
+{
+ "texto": "Hoy revivimos nuestra niñez. Te mostramos el detrás de escena.",
+ "palabras": [
+  {
+   "palabra": "Hoy",
+   "ini": 0.52,
+   "fin": 0.66
+  },
+  {
+   "palabra": "revivimos",
+   "ini": 0.76,
+   "fin": 1.18
+  },
+  {
+   "palabra": "nuestra",
+   "ini": 1.22,
+   "fin": 1.42
+  },
+  {
+   "palabra": "niñez.",
+   "ini": 1.5,
+   "fin": 1.78
+  },
+  {
+   "palabra": "Te",
+   "ini": 2.22,
+   "fin": 2.26
+  },
+  {
+   "palabra": "mostramos",
+   "ini": 2.32,
+   "fin": 2.74
+  },
+  {
+   "palabra": "el",
+   "ini": 2.84,
+   "fin": 2.9
+  },
+  {
+   "palabra": "detrás",
+   "ini": 2.92,
+   "fin": 3.1
+  },
+  {
+   "palabra": "de",
+   "ini": 3.12,
+   "fin": 3.16
+  },
+  {
+   "palabra": "escena.",
+   "ini": 3.2,
+   "fin": 3.46
+  }
+ ]
+}

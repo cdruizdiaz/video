@@ -1,0 +1,190 @@
+{
+  "archivo": "IMG_4192.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8998,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 9000,
+      "texto": "de por el costado. No se cual es mi perfil de costado, me gusta el niño, que se."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " de",
+      "fromMs": 0,
+      "toMs": 260,
+      "dtwMs": 560,
+      "p": 0.480207
+    },
+    {
+      "text": " por",
+      "fromMs": 260,
+      "toMs": 650,
+      "dtwMs": 680,
+      "p": 0.999912
+    },
+    {
+      "text": " el",
+      "fromMs": 650,
+      "toMs": 910,
+      "dtwMs": 720,
+      "p": 1
+    },
+    {
+      "text": " cost",
+      "fromMs": 910,
+      "toMs": 1420,
+      "dtwMs": 920,
+      "p": 1
+    },
+    {
+      "text": "ado",
+      "fromMs": 1420,
+      "toMs": 1820,
+      "dtwMs": 1140,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 1820,
+      "toMs": 2210,
+      "dtwMs": 1460,
+      "p": 0.83585
+    },
+    {
+      "text": " No",
+      "fromMs": 2210,
+      "toMs": 2470,
+      "dtwMs": 4780,
+      "p": 0.997798
+    },
+    {
+      "text": " se",
+      "fromMs": 2470,
+      "toMs": 2730,
+      "dtwMs": 4880,
+      "p": 0.783772
+    },
+    {
+      "text": " cual",
+      "fromMs": 2730,
+      "toMs": 3250,
+      "dtwMs": 5060,
+      "p": 0.999996
+    },
+    {
+      "text": " es",
+      "fromMs": 3250,
+      "toMs": 3510,
+      "dtwMs": 5160,
+      "p": 1
+    },
+    {
+      "text": " mi",
+      "fromMs": 3510,
+      "toMs": 3770,
+      "dtwMs": 5240,
+      "p": 0.999981
+    },
+    {
+      "text": " perf",
+      "fromMs": 3770,
+      "toMs": 4290,
+      "dtwMs": 5620,
+      "p": 0.970206
+    },
+    {
+      "text": "il",
+      "fromMs": 4290,
+      "toMs": 4550,
+      "dtwMs": 5820,
+      "p": 1
+    },
+    {
+      "text": " de",
+      "fromMs": 4550,
+      "toMs": 4810,
+      "dtwMs": 5900,
+      "p": 0.999996
+    },
+    {
+      "text": " cost",
+      "fromMs": 4810,
+      "toMs": 5330,
+      "dtwMs": 6140,
+      "p": 0.999996
+    },
+    {
+      "text": "ado",
+      "fromMs": 5330,
+      "toMs": 5720,
+      "dtwMs": 6220,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 5720,
+      "toMs": 5980,
+      "dtwMs": 6260,
+      "p": 0.685866
+    },
+    {
+      "text": " me",
+      "fromMs": 5980,
+      "toMs": 6240,
+      "dtwMs": 6840,
+      "p": 0.830783
+    },
+    {
+      "text": " gusta",
+      "fromMs": 6240,
+      "toMs": 6890,
+      "dtwMs": 7420,
+      "p": 0.999985
+    },
+    {
+      "text": " el",
+      "fromMs": 6890,
+      "toMs": 7150,
+      "dtwMs": 7580,
+      "p": 0.782332
+    },
+    {
+      "text": " niño",
+      "fromMs": 7150,
+      "toMs": 7670,
+      "dtwMs": 7760,
+      "p": 0.917715
+    },
+    {
+      "text": ",",
+      "fromMs": 7670,
+      "toMs": 7930,
+      "dtwMs": 7960,
+      "p": 0.878735
+    },
+    {
+      "text": " que",
+      "fromMs": 7930,
+      "toMs": 8320,
+      "dtwMs": 8240,
+      "p": 0.999889
+    },
+    {
+      "text": " se",
+      "fromMs": 8320,
+      "toMs": 8570,
+      "dtwMs": 8380,
+      "p": 0.999985
+    },
+    {
+      "text": ".",
+      "fromMs": 8570,
+      "toMs": 8990,
+      "dtwMs": 8680,
+      "p": 0.995019
+    }
+  ]
+}

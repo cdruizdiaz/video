@@ -1,0 +1,85 @@
+{
+  "archivo": "c0322.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3020,
+      "texto": "Solo los grabo un poquito, ahí está."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Solo",
+      "fromMs": 10,
+      "toMs": 760,
+      "dtwMs": 1860,
+      "p": 0.531315
+    },
+    {
+      "text": " los",
+      "fromMs": 760,
+      "toMs": 1330,
+      "dtwMs": 2040,
+      "p": 0.951032
+    },
+    {
+      "text": " gra",
+      "fromMs": 1330,
+      "toMs": 1900,
+      "dtwMs": 2200,
+      "p": 0.829474
+    },
+    {
+      "text": "bo",
+      "fromMs": 1900,
+      "toMs": 2300,
+      "dtwMs": 2280,
+      "p": 0.988823
+    },
+    {
+      "text": " un",
+      "fromMs": 2300,
+      "toMs": 2360,
+      "dtwMs": 2380,
+      "p": 0.98584
+    },
+    {
+      "text": " poquito",
+      "fromMs": 2370,
+      "toMs": 2700,
+      "dtwMs": 2700,
+      "p": 0.998734
+    },
+    {
+      "text": ",",
+      "fromMs": 2700,
+      "toMs": 2750,
+      "dtwMs": 2740,
+      "p": 0.383107
+    },
+    {
+      "text": " ahí",
+      "fromMs": 2750,
+      "toMs": 2830,
+      "dtwMs": 2940,
+      "p": 0.976893
+    },
+    {
+      "text": " está",
+      "fromMs": 2830,
+      "toMs": 2890,
+      "dtwMs": 3000,
+      "p": 0.985938
+    },
+    {
+      "text": ".",
+      "fromMs": 2950,
+      "toMs": 3020,
+      "dtwMs": 3000,
+      "p": 0.745382
+    }
+  ]
+}

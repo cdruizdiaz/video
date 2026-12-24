@@ -1,0 +1,345 @@
+{
+  "archivo": "c0337.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1920,
+      "texto": "...muy esperado a través de nuestros hijos."
+    },
+    {
+      "desdeMs": 2860,
+      "hastaMs": 4540,
+      "texto": "Es obra de Dios nuestro Padre."
+    },
+    {
+      "desdeMs": 5780,
+      "hastaMs": 7680,
+      "texto": "Para Él nada es imposible."
+    },
+    {
+      "desdeMs": 8420,
+      "hastaMs": 13520,
+      "texto": "Por eso mismo, tu prima Isabel, aunque ya es grande, está en la vida."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ...",
+      "fromMs": 10,
+      "toMs": 410,
+      "dtwMs": 40,
+      "p": 0.465612
+    },
+    {
+      "text": "m",
+      "fromMs": 410,
+      "toMs": 450,
+      "dtwMs": 200,
+      "p": 0.674334
+    },
+    {
+      "text": "uy",
+      "fromMs": 450,
+      "toMs": 540,
+      "dtwMs": 280,
+      "p": 0.998079
+    },
+    {
+      "text": " esper",
+      "fromMs": 540,
+      "toMs": 760,
+      "dtwMs": 580,
+      "p": 0.994571
+    },
+    {
+      "text": "ado",
+      "fromMs": 760,
+      "toMs": 890,
+      "dtwMs": 840,
+      "p": 0.940394
+    },
+    {
+      "text": " a",
+      "fromMs": 890,
+      "toMs": 930,
+      "dtwMs": 1040,
+      "p": 0.981759
+    },
+    {
+      "text": " través",
+      "fromMs": 930,
+      "toMs": 1200,
+      "dtwMs": 1180,
+      "p": 0.994361
+    },
+    {
+      "text": " de",
+      "fromMs": 1200,
+      "toMs": 1290,
+      "dtwMs": 1380,
+      "p": 0.999317
+    },
+    {
+      "text": " nuestros",
+      "fromMs": 1290,
+      "toMs": 1650,
+      "dtwMs": 1520,
+      "p": 0.638672
+    },
+    {
+      "text": " hijos",
+      "fromMs": 1650,
+      "toMs": 1910,
+      "dtwMs": 1860,
+      "p": 0.711971
+    },
+    {
+      "text": ".",
+      "fromMs": 1910,
+      "toMs": 1920,
+      "dtwMs": 2540,
+      "p": 0.759033
+    },
+    {
+      "text": " Es",
+      "fromMs": 2860,
+      "toMs": 2860,
+      "dtwMs": 3000,
+      "p": 0.997681
+    },
+    {
+      "text": " obra",
+      "fromMs": 2860,
+      "toMs": 2860,
+      "dtwMs": 3260,
+      "p": 0.976062
+    },
+    {
+      "text": " de",
+      "fromMs": 2860,
+      "toMs": 2860,
+      "dtwMs": 3460,
+      "p": 0.992034
+    },
+    {
+      "text": " Dios",
+      "fromMs": 2880,
+      "toMs": 3060,
+      "dtwMs": 3680,
+      "p": 0.99967
+    },
+    {
+      "text": " nuestro",
+      "fromMs": 3060,
+      "toMs": 3730,
+      "dtwMs": 4040,
+      "p": 0.86948
+    },
+    {
+      "text": " Pad",
+      "fromMs": 3730,
+      "toMs": 4020,
+      "dtwMs": 4380,
+      "p": 0.920191
+    },
+    {
+      "text": "re",
+      "fromMs": 4020,
+      "toMs": 4210,
+      "dtwMs": 4540,
+      "p": 0.998475
+    },
+    {
+      "text": ".",
+      "fromMs": 4210,
+      "toMs": 4540,
+      "dtwMs": 5420,
+      "p": 0.979759
+    },
+    {
+      "text": " Para",
+      "fromMs": 5780,
+      "toMs": 5780,
+      "dtwMs": 6000,
+      "p": 0.999851
+    },
+    {
+      "text": " Él",
+      "fromMs": 5780,
+      "toMs": 5780,
+      "dtwMs": 6300,
+      "p": 0.930717
+    },
+    {
+      "text": " nada",
+      "fromMs": 5790,
+      "toMs": 5840,
+      "dtwMs": 6720,
+      "p": 0.903783
+    },
+    {
+      "text": " es",
+      "fromMs": 5840,
+      "toMs": 6100,
+      "dtwMs": 6960,
+      "p": 0.99975
+    },
+    {
+      "text": " impos",
+      "fromMs": 6100,
+      "toMs": 6750,
+      "dtwMs": 7280,
+      "p": 0.998639
+    },
+    {
+      "text": "ible",
+      "fromMs": 6750,
+      "toMs": 7270,
+      "dtwMs": 7640,
+      "p": 0.999176
+    },
+    {
+      "text": ".",
+      "fromMs": 7270,
+      "toMs": 7680,
+      "dtwMs": 8360,
+      "p": 0.99827
+    },
+    {
+      "text": " Por",
+      "fromMs": 8420,
+      "toMs": 8420,
+      "dtwMs": 8520,
+      "p": 0.999928
+    },
+    {
+      "text": " eso",
+      "fromMs": 8430,
+      "toMs": 8530,
+      "dtwMs": 8760,
+      "p": 0.999905
+    },
+    {
+      "text": " mismo",
+      "fromMs": 8540,
+      "toMs": 9280,
+      "dtwMs": 9240,
+      "p": 0.999754
+    },
+    {
+      "text": ",",
+      "fromMs": 9280,
+      "toMs": 9510,
+      "dtwMs": 9740,
+      "p": 0.754224
+    },
+    {
+      "text": " tu",
+      "fromMs": 9510,
+      "toMs": 9740,
+      "dtwMs": 10440,
+      "p": 0.858356
+    },
+    {
+      "text": " prima",
+      "fromMs": 9740,
+      "toMs": 10320,
+      "dtwMs": 10720,
+      "p": 0.995742
+    },
+    {
+      "text": " Is",
+      "fromMs": 10320,
+      "toMs": 10550,
+      "dtwMs": 10960,
+      "p": 0.997716
+    },
+    {
+      "text": "abel",
+      "fromMs": 10550,
+      "toMs": 11010,
+      "dtwMs": 11240,
+      "p": 0.999855
+    },
+    {
+      "text": ",",
+      "fromMs": 11010,
+      "toMs": 11280,
+      "dtwMs": 11700,
+      "p": 0.999363
+    },
+    {
+      "text": " aunque",
+      "fromMs": 11290,
+      "toMs": 11730,
+      "dtwMs": 11960,
+      "p": 0.935652
+    },
+    {
+      "text": " ya",
+      "fromMs": 11730,
+      "toMs": 11880,
+      "dtwMs": 12160,
+      "p": 0.964707
+    },
+    {
+      "text": " es",
+      "fromMs": 11880,
+      "toMs": 12030,
+      "dtwMs": 12240,
+      "p": 0.96272
+    },
+    {
+      "text": " grande",
+      "fromMs": 12030,
+      "toMs": 12480,
+      "dtwMs": 12640,
+      "p": 0.999514
+    },
+    {
+      "text": ",",
+      "fromMs": 12480,
+      "toMs": 12660,
+      "dtwMs": 13180,
+      "p": 0.930529
+    },
+    {
+      "text": " está",
+      "fromMs": 12660,
+      "toMs": 12880,
+      "dtwMs": 13480,
+      "p": 0.570086
+    },
+    {
+      "text": " en",
+      "fromMs": 12880,
+      "toMs": 12990,
+      "dtwMs": 13480,
+      "p": 0.824813
+    },
+    {
+      "text": " la",
+      "fromMs": 12990,
+      "toMs": 13100,
+      "dtwMs": 13480,
+      "p": 0.478145
+    },
+    {
+      "text": " vida",
+      "fromMs": 13100,
+      "toMs": 13320,
+      "dtwMs": 13480,
+      "p": 0.206477
+    },
+    {
+      "text": ".",
+      "fromMs": 13320,
+      "toMs": 13520,
+      "dtwMs": 13480,
+      "p": 0.722153
+    }
+  ]
+}

@@ -625,5 +625,27 @@
     "fuente": "https://assets.mixkit.co/music/1076/1076.mp3",
     "licencia": "Mixkit Stock Music Free License — https://mixkit.co/license/#musicFree",
     "descargado": "2026-11-03"
+  },
+  {
+    "archivo": "public/biblioteca/musica/mixkit/mixkit-351-slow-pop.mp3",
+    "id": "351",
+    "tipo": "musica",
+    "titulo": "Slow Pop",
+    "autor": "Arulo",
+    "duracionSeg": 97.6,
+    "sha256": "82f868158c7895f4887fe314e2aeecbe3ded318f5634d116980a1827e7dfda34",
+    "fuente": "https://assets.mixkit.co/music/351/351.mp3",
+    "licencia": "Mixkit Stock Music Free License — https://mixkit.co/license/#musicFree",
+    "descargado": "2026-11-17"
+  },
+  {
+    "archivo": "public/biblioteca/musica/mixkit/mixkit-706.mp3",
+    "id": "706",
+    "tipo": "musica",
+    "duracionSeg": 118.3,
+    "sha256": "c1129accbe28650b96f19e065b229ac5769d77fd09a184a9f628e2c87571a9ab",
+    "fuente": "https://assets.mixkit.co/music/706/706.mp3",
+    "licencia": "Mixkit Stock Music Free License — https://mixkit.co/license/#musicFree",
+    "descargado": "2026-11-27"
   }
 ]

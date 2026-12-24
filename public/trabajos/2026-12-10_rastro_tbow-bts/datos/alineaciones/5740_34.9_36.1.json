@@ -1,0 +1,25 @@
+{
+ "texto": "¿Querés ver cómo quedó?",
+ "palabras": [
+  {
+   "palabra": "¿Querés",
+   "ini": 35.2,
+   "fin": 35.38
+  },
+  {
+   "palabra": "ver",
+   "ini": 35.42,
+   "fin": 35.5
+  },
+  {
+   "palabra": "cómo",
+   "ini": 35.58,
+   "fin": 35.72
+  },
+  {
+   "palabra": "quedó?",
+   "ini": 35.8,
+   "fin": 36.0
+  }
+ ]
+}

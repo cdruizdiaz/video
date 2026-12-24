@@ -1,0 +1,106 @@
+{
+  "archivo": "vc_00168.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7008,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "¿Sabes lo que me dicen? No entiendo que..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 10,
+      "toMs": 40,
+      "dtwMs": 160,
+      "p": 0.946095
+    },
+    {
+      "text": "Sab",
+      "fromMs": 40,
+      "toMs": 170,
+      "dtwMs": 160,
+      "p": 0.885633
+    },
+    {
+      "text": "es",
+      "fromMs": 170,
+      "toMs": 260,
+      "dtwMs": 260,
+      "p": 1
+    },
+    {
+      "text": " lo",
+      "fromMs": 260,
+      "toMs": 350,
+      "dtwMs": 360,
+      "p": 1
+    },
+    {
+      "text": " que",
+      "fromMs": 350,
+      "toMs": 480,
+      "dtwMs": 400,
+      "p": 1
+    },
+    {
+      "text": " me",
+      "fromMs": 480,
+      "toMs": 570,
+      "dtwMs": 500,
+      "p": 1
+    },
+    {
+      "text": " dicen",
+      "fromMs": 570,
+      "toMs": 800,
+      "dtwMs": 640,
+      "p": 0.997181
+    },
+    {
+      "text": "?",
+      "fromMs": 800,
+      "toMs": 920,
+      "dtwMs": 820,
+      "p": 0.997341
+    },
+    {
+      "text": " No",
+      "fromMs": 930,
+      "toMs": 1020,
+      "dtwMs": 940,
+      "p": 0.763029
+    },
+    {
+      "text": " ent",
+      "fromMs": 1020,
+      "toMs": 1150,
+      "dtwMs": 1020,
+      "p": 0.755338
+    },
+    {
+      "text": "iendo",
+      "fromMs": 1150,
+      "toMs": 1380,
+      "dtwMs": 1080,
+      "p": 1
+    },
+    {
+      "text": " que",
+      "fromMs": 1380,
+      "toMs": 1510,
+      "dtwMs": 1240,
+      "p": 0.999417
+    },
+    {
+      "text": "...",
+      "fromMs": 1510,
+      "toMs": 2000,
+      "dtwMs": 1760,
+      "p": 0.999981
+    }
+  ]
+}

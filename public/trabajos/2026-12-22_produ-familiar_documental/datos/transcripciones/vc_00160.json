@@ -1,0 +1,78 @@
+{
+  "archivo": "vc_00160.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 23552,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 29980,
+      "texto": "¡Gracias por ver el video!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 40,
+      "toMs": 1250,
+      "dtwMs": 2780,
+      "p": 0.147625
+    },
+    {
+      "text": "G",
+      "fromMs": 1250,
+      "toMs": 2490,
+      "dtwMs": 23060,
+      "p": 0.176149
+    },
+    {
+      "text": "rac",
+      "fromMs": 2490,
+      "toMs": 6220,
+      "dtwMs": 23220,
+      "p": 0.933805
+    },
+    {
+      "text": "ias",
+      "fromMs": 6220,
+      "toMs": 9950,
+      "dtwMs": 23220,
+      "p": 0.996348
+    },
+    {
+      "text": " por",
+      "fromMs": 9950,
+      "toMs": 13680,
+      "dtwMs": 23420,
+      "p": 0.312488
+    },
+    {
+      "text": " ver",
+      "fromMs": 13700,
+      "toMs": 17450,
+      "dtwMs": 23440,
+      "p": 0.966854
+    },
+    {
+      "text": " el",
+      "fromMs": 17450,
+      "toMs": 19950,
+      "dtwMs": 23460,
+      "p": 0.879469
+    },
+    {
+      "text": " video",
+      "fromMs": 19950,
+      "toMs": 23510,
+      "dtwMs": 23480,
+      "p": 0.961002
+    },
+    {
+      "text": "!",
+      "fromMs": 23550,
+      "toMs": 23550,
+      "dtwMs": 23500,
+      "p": 0.98292
+    }
+  ]
+}

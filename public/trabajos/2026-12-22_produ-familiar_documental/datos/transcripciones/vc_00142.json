@@ -1,0 +1,69 @@
+{
+  "archivo": "vc_00142.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6528,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1780,
+      "texto": "El más pequeño"
+    },
+    {
+      "desdeMs": 1780,
+      "hastaMs": 4940,
+      "texto": "Él está comiendo"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " El",
+      "fromMs": 10,
+      "toMs": 290,
+      "dtwMs": 1060,
+      "p": 0.444566
+    },
+    {
+      "text": " más",
+      "fromMs": 290,
+      "toMs": 720,
+      "dtwMs": 1200,
+      "p": 0.966794
+    },
+    {
+      "text": " pequeño",
+      "fromMs": 730,
+      "toMs": 1780,
+      "dtwMs": 1760,
+      "p": 0.998938
+    },
+    {
+      "text": " Él",
+      "fromMs": 1790,
+      "toMs": 2230,
+      "dtwMs": 3760,
+      "p": 0.423937
+    },
+    {
+      "text": " está",
+      "fromMs": 2230,
+      "toMs": 3130,
+      "dtwMs": 4040,
+      "p": 0.978083
+    },
+    {
+      "text": " com",
+      "fromMs": 3130,
+      "toMs": 3790,
+      "dtwMs": 4380,
+      "p": 0.993994
+    },
+    {
+      "text": "iendo",
+      "fromMs": 3790,
+      "toMs": 4940,
+      "dtwMs": 4920,
+      "p": 0.999859
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "archivo": "c0362.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11015,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 10980,
+      "texto": "...que nos hablan de corazones sencillos y simples, y así tiene que ser nuestra vida, así tiene que ser nuestra existencia, porque..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ...",
+      "fromMs": 10,
+      "toMs": 720,
+      "dtwMs": 140,
+      "p": 0.340189
+    },
+    {
+      "text": "que",
+      "fromMs": 720,
+      "toMs": 1020,
+      "dtwMs": 1220,
+      "p": 0.855832
+    },
+    {
+      "text": " nos",
+      "fromMs": 1020,
+      "toMs": 1280,
+      "dtwMs": 1400,
+      "p": 0.94268
+    },
+    {
+      "text": " hab",
+      "fromMs": 1280,
+      "toMs": 1540,
+      "dtwMs": 1540,
+      "p": 0.991637
+    },
+    {
+      "text": "lan",
+      "fromMs": 1540,
+      "toMs": 1790,
+      "dtwMs": 1660,
+      "p": 0.874408
+    },
+    {
+      "text": " de",
+      "fromMs": 1790,
+      "toMs": 1960,
+      "dtwMs": 1820,
+      "p": 0.991134
+    },
+    {
+      "text": " coraz",
+      "fromMs": 1960,
+      "toMs": 2390,
+      "dtwMs": 2060,
+      "p": 0.953318
+    },
+    {
+      "text": "ones",
+      "fromMs": 2390,
+      "toMs": 2730,
+      "dtwMs": 2400,
+      "p": 0.999767
+    },
+    {
+      "text": " sencill",
+      "fromMs": 2730,
+      "toMs": 3330,
+      "dtwMs": 3360,
+      "p": 0.868795
+    },
+    {
+      "text": "os",
+      "fromMs": 3330,
+      "toMs": 3500,
+      "dtwMs": 3600,
+      "p": 0.935151
+    },
+    {
+      "text": " y",
+      "fromMs": 3500,
+      "toMs": 3580,
+      "dtwMs": 3760,
+      "p": 0.978155
+    },
+    {
+      "text": " simples",
+      "fromMs": 3580,
+      "toMs": 4240,
+      "dtwMs": 4160,
+      "p": 0.985783
+    },
+    {
+      "text": ",",
+      "fromMs": 4240,
+      "toMs": 4390,
+      "dtwMs": 5300,
+      "p": 0.0629727
+    },
+    {
+      "text": " y",
+      "fromMs": 4390,
+      "toMs": 4460,
+      "dtwMs": 5360,
+      "p": 0.605643
+    },
+    {
+      "text": " así",
+      "fromMs": 4460,
+      "toMs": 4690,
+      "dtwMs": 5500,
+      "p": 0.997647
+    },
+    {
+      "text": " tiene",
+      "fromMs": 4690,
+      "toMs": 5080,
+      "dtwMs": 5680,
+      "p": 0.992595
+    },
+    {
+      "text": " que",
+      "fromMs": 5080,
+      "toMs": 5310,
+      "dtwMs": 5800,
+      "p": 0.999579
+    },
+    {
+      "text": " ser",
+      "fromMs": 5310,
+      "toMs": 5540,
+      "dtwMs": 5960,
+      "p": 0.999277
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 5540,
+      "toMs": 6090,
+      "dtwMs": 6200,
+      "p": 0.996084
+    },
+    {
+      "text": " vida",
+      "fromMs": 6090,
+      "toMs": 6400,
+      "dtwMs": 6580,
+      "p": 0.99899
+    },
+    {
+      "text": ",",
+      "fromMs": 6400,
+      "toMs": 6600,
+      "dtwMs": 7540,
+      "p": 0.955485
+    },
+    {
+      "text": " así",
+      "fromMs": 6600,
+      "toMs": 7800,
+      "dtwMs": 7780,
+      "p": 0.89782
+    },
+    {
+      "text": " tiene",
+      "fromMs": 7800,
+      "toMs": 8080,
+      "dtwMs": 8020,
+      "p": 0.98117
+    },
+    {
+      "text": " que",
+      "fromMs": 8080,
+      "toMs": 8250,
+      "dtwMs": 8140,
+      "p": 0.998287
+    },
+    {
+      "text": " ser",
+      "fromMs": 8250,
+      "toMs": 8420,
+      "dtwMs": 8300,
+      "p": 0.999089
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 8420,
+      "toMs": 8810,
+      "dtwMs": 8620,
+      "p": 0.999338
+    },
+    {
+      "text": " exist",
+      "fromMs": 8810,
+      "toMs": 9090,
+      "dtwMs": 9040,
+      "p": 0.998847
+    },
+    {
+      "text": "encia",
+      "fromMs": 9090,
+      "toMs": 9370,
+      "dtwMs": 9540,
+      "p": 0.99959
+    },
+    {
+      "text": ",",
+      "fromMs": 9370,
+      "toMs": 9500,
+      "dtwMs": 10180,
+      "p": 0.641001
+    },
+    {
+      "text": " porque",
+      "fromMs": 9500,
+      "toMs": 10520,
+      "dtwMs": 10520,
+      "p": 0.849278
+    },
+    {
+      "text": "...",
+      "fromMs": 10520,
+      "toMs": 10980,
+      "dtwMs": 10880,
+      "p": 0.967639
+    }
+  ]
+}

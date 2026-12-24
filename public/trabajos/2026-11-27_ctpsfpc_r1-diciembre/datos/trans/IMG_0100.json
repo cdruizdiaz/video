@@ -1,0 +1,127 @@
+{
+  "archivo": "IMG_0100.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11637,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 11640,
+      "texto": "Lo que dice un documento que entra el cliente y el traductor"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Lo",
+      "fromMs": 0,
+      "toMs": 910,
+      "dtwMs": 3800,
+      "p": 0.0330002
+    },
+    {
+      "text": " que",
+      "fromMs": 930,
+      "toMs": 2290,
+      "dtwMs": 8420,
+      "p": 0.981693
+    },
+    {
+      "text": " dice",
+      "fromMs": 2300,
+      "toMs": 4140,
+      "dtwMs": 8600,
+      "p": 0.989095
+    },
+    {
+      "text": " un",
+      "fromMs": 4140,
+      "toMs": 5060,
+      "dtwMs": 8700,
+      "p": 0.930123
+    },
+    {
+      "text": " document",
+      "fromMs": 5060,
+      "toMs": 8730,
+      "dtwMs": 8960,
+      "p": 0.99218
+    },
+    {
+      "text": "o",
+      "fromMs": 8730,
+      "toMs": 9200,
+      "dtwMs": 9180,
+      "p": 0.997695
+    },
+    {
+      "text": " que",
+      "fromMs": 9200,
+      "toMs": 9330,
+      "dtwMs": 9340,
+      "p": 0.477863
+    },
+    {
+      "text": " entra",
+      "fromMs": 9330,
+      "toMs": 9550,
+      "dtwMs": 9500,
+      "p": 0.547544
+    },
+    {
+      "text": " el",
+      "fromMs": 9550,
+      "toMs": 9660,
+      "dtwMs": 9640,
+      "p": 0.868422
+    },
+    {
+      "text": " client",
+      "fromMs": 9710,
+      "toMs": 10050,
+      "dtwMs": 9860,
+      "p": 0.943518
+    },
+    {
+      "text": "e",
+      "fromMs": 10050,
+      "toMs": 10120,
+      "dtwMs": 10060,
+      "p": 0.998934
+    },
+    {
+      "text": " y",
+      "fromMs": 10120,
+      "toMs": 10240,
+      "dtwMs": 10180,
+      "p": 0.96717
+    },
+    {
+      "text": " el",
+      "fromMs": 10240,
+      "toMs": 10490,
+      "dtwMs": 10300,
+      "p": 0.990987
+    },
+    {
+      "text": " trad",
+      "fromMs": 10490,
+      "toMs": 10990,
+      "dtwMs": 10440,
+      "p": 0.938555
+    },
+    {
+      "text": "u",
+      "fromMs": 10990,
+      "toMs": 11100,
+      "dtwMs": 10560,
+      "p": 0.982527
+    },
+    {
+      "text": "ctor",
+      "fromMs": 11120,
+      "toMs": 11630,
+      "dtwMs": 10700,
+      "p": 0.999954
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "archivo": "c0319.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 15520,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2220,
+      "texto": "A ver, Angelito, ¿me saludan?"
+    },
+    {
+      "desdeMs": 2400,
+      "hastaMs": 3000,
+      "texto": "¿Me saludan?"
+    },
+    {
+      "desdeMs": 4700,
+      "hastaMs": 6180,
+      "texto": "Saluden, saluden."
+    },
+    {
+      "desdeMs": 7080,
+      "hastaMs": 8160,
+      "texto": "Saluden, saluden."
+    },
+    {
+      "desdeMs": 8200,
+      "hastaMs": 8660,
+      "texto": "¿Con las manos?"
+    },
+    {
+      "desdeMs": 8940,
+      "hastaMs": 9820,
+      "texto": "¡Ay, con las..."
+    },
+    {
+      "desdeMs": 9820,
+      "hastaMs": 13260,
+      "texto": "¡Muy bien!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " A",
+      "fromMs": 10,
+      "toMs": 70,
+      "dtwMs": 620,
+      "p": 0.69345
+    },
+    {
+      "text": " ver",
+      "fromMs": 70,
+      "toMs": 300,
+      "dtwMs": 840,
+      "p": 0.999098
+    },
+    {
+      "text": ",",
+      "fromMs": 300,
+      "toMs": 450,
+      "dtwMs": 920,
+      "p": 0.499349
+    },
+    {
+      "text": " Angel",
+      "fromMs": 450,
+      "toMs": 830,
+      "dtwMs": 1160,
+      "p": 0.630756
+    },
+    {
+      "text": "ito",
+      "fromMs": 830,
+      "toMs": 1040,
+      "dtwMs": 1400,
+      "p": 0.940754
+    },
+    {
+      "text": ",",
+      "fromMs": 1040,
+      "toMs": 1200,
+      "dtwMs": 1540,
+      "p": 0.820584
+    },
+    {
+      "text": " ¿",
+      "fromMs": 1200,
+      "toMs": 1270,
+      "dtwMs": 1560,
+      "p": 0.969071
+    },
+    {
+      "text": "me",
+      "fromMs": 1270,
+      "toMs": 1420,
+      "dtwMs": 1620,
+      "p": 0.9972
+    },
+    {
+      "text": " salud",
+      "fromMs": 1420,
+      "toMs": 1800,
+      "dtwMs": 1940,
+      "p": 0.998593
+    },
+    {
+      "text": "an",
+      "fromMs": 1800,
+      "toMs": 1950,
+      "dtwMs": 2200,
+      "p": 0.99915
+    },
+    {
+      "text": "?",
+      "fromMs": 1950,
+      "toMs": 2210,
+      "dtwMs": 2360,
+      "p": 0.960899
+    },
+    {
+      "text": " ¿",
+      "fromMs": 2400,
+      "toMs": 2400,
+      "dtwMs": 2360,
+      "p": 0.993434
+    },
+    {
+      "text": "Me",
+      "fromMs": 2400,
+      "toMs": 2400,
+      "dtwMs": 2460,
+      "p": 0.917078
+    },
+    {
+      "text": " salud",
+      "fromMs": 2410,
+      "toMs": 2690,
+      "dtwMs": 2720,
+      "p": 0.999495
+    },
+    {
+      "text": "an",
+      "fromMs": 2690,
+      "toMs": 2800,
+      "dtwMs": 2980,
+      "p": 0.999918
+    },
+    {
+      "text": "?",
+      "fromMs": 2800,
+      "toMs": 3000,
+      "dtwMs": 4480,
+      "p": 0.999855
+    },
+    {
+      "text": " Sal",
+      "fromMs": 4700,
+      "toMs": 4700,
+      "dtwMs": 4980,
+      "p": 0.959188
+    },
+    {
+      "text": "uden",
+      "fromMs": 4700,
+      "toMs": 4700,
+      "dtwMs": 5280,
+      "p": 0.993818
+    },
+    {
+      "text": ",",
+      "fromMs": 4700,
+      "toMs": 4700,
+      "dtwMs": 5420,
+      "p": 0.995433
+    },
+    {
+      "text": " salud",
+      "fromMs": 4710,
+      "toMs": 5320,
+      "dtwMs": 5680,
+      "p": 0.992622
+    },
+    {
+      "text": "en",
+      "fromMs": 5320,
+      "toMs": 5650,
+      "dtwMs": 6180,
+      "p": 0.980853
+    },
+    {
+      "text": ".",
+      "fromMs": 5650,
+      "toMs": 6180,
+      "dtwMs": 6460,
+      "p": 0.714479
+    },
+    {
+      "text": " Sal",
+      "fromMs": 7080,
+      "toMs": 7080,
+      "dtwMs": 7480,
+      "p": 0.977471
+    },
+    {
+      "text": "uden",
+      "fromMs": 7080,
+      "toMs": 7080,
+      "dtwMs": 7660,
+      "p": 0.998045
+    },
+    {
+      "text": ",",
+      "fromMs": 7090,
+      "toMs": 7280,
+      "dtwMs": 7760,
+      "p": 0.998993
+    },
+    {
+      "text": " salud",
+      "fromMs": 7280,
+      "toMs": 7890,
+      "dtwMs": 7960,
+      "p": 0.997944
+    },
+    {
+      "text": "en",
+      "fromMs": 7890,
+      "toMs": 8160,
+      "dtwMs": 8140,
+      "p": 0.997811
+    },
+    {
+      "text": ".",
+      "fromMs": 8160,
+      "toMs": 8160,
+      "dtwMs": 8240,
+      "p": 0.499923
+    },
+    {
+      "text": " ¿",
+      "fromMs": 8200,
+      "toMs": 8200,
+      "dtwMs": 8240,
+      "p": 0.61507
+    },
+    {
+      "text": "Con",
+      "fromMs": 8210,
+      "toMs": 8280,
+      "dtwMs": 8260,
+      "p": 0.994055
+    },
+    {
+      "text": " las",
+      "fromMs": 8280,
+      "toMs": 8380,
+      "dtwMs": 8400,
+      "p": 0.998771
+    },
+    {
+      "text": " manos",
+      "fromMs": 8380,
+      "toMs": 8540,
+      "dtwMs": 8660,
+      "p": 0.999926
+    },
+    {
+      "text": "?",
+      "fromMs": 8540,
+      "toMs": 8660,
+      "dtwMs": 8880,
+      "p": 0.999876
+    },
+    {
+      "text": " ¡",
+      "fromMs": 8940,
+      "toMs": 8940,
+      "dtwMs": 9080,
+      "p": 0.526528
+    },
+    {
+      "text": "Ay",
+      "fromMs": 8940,
+      "toMs": 8940,
+      "dtwMs": 9180,
+      "p": 0.976017
+    },
+    {
+      "text": ",",
+      "fromMs": 8940,
+      "toMs": 8940,
+      "dtwMs": 9220,
+      "p": 0.686556
+    },
+    {
+      "text": " con",
+      "fromMs": 8950,
+      "toMs": 9100,
+      "dtwMs": 9340,
+      "p": 0.999897
+    },
+    {
+      "text": " las",
+      "fromMs": 9100,
+      "toMs": 9270,
+      "dtwMs": 9500,
+      "p": 0.94511
+    },
+    {
+      "text": "...",
+      "fromMs": 9270,
+      "toMs": 9820,
+      "dtwMs": 9660,
+      "p": 0.359393
+    },
+    {
+      "text": " ¡",
+      "fromMs": 9830,
+      "toMs": 10130,
+      "dtwMs": 12500,
+      "p": 0.477671
+    },
+    {
+      "text": "M",
+      "fromMs": 10130,
+      "toMs": 10440,
+      "dtwMs": 12660,
+      "p": 0.681076
+    },
+    {
+      "text": "uy",
+      "fromMs": 10440,
+      "toMs": 11060,
+      "dtwMs": 12740,
+      "p": 0.999171
+    },
+    {
+      "text": " bien",
+      "fromMs": 11060,
+      "toMs": 12310,
+      "dtwMs": 13100,
+      "p": 0.994808
+    },
+    {
+      "text": "!",
+      "fromMs": 12310,
+      "toMs": 13260,
+      "dtwMs": 13240,
+      "p": 0.999905
+    }
+  ]
+}

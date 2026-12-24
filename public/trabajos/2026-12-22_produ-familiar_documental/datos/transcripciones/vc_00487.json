@@ -1,0 +1,224 @@
+{
+  "archivo": "vc_00487.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 16032,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1000,
+      "texto": "Ahí estás grabando."
+    },
+    {
+      "desdeMs": 5320,
+      "hastaMs": 7520,
+      "texto": "Y cuando pase un ratito cortá."
+    },
+    {
+      "desdeMs": 8180,
+      "hastaMs": 8660,
+      "texto": "Resistir."
+    },
+    {
+      "desdeMs": 11340,
+      "hastaMs": 12540,
+      "texto": "Nada más de lejos."
+    },
+    {
+      "desdeMs": 14260,
+      "hastaMs": 14640,
+      "texto": "Cortá."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ahí",
+      "fromMs": 10,
+      "toMs": 150,
+      "dtwMs": 400,
+      "p": 0.656442
+    },
+    {
+      "text": " estás",
+      "fromMs": 150,
+      "toMs": 410,
+      "dtwMs": 520,
+      "p": 0.848354
+    },
+    {
+      "text": " grab",
+      "fromMs": 410,
+      "toMs": 620,
+      "dtwMs": 740,
+      "p": 0.983764
+    },
+    {
+      "text": "ando",
+      "fromMs": 620,
+      "toMs": 830,
+      "dtwMs": 1000,
+      "p": 0.998117
+    },
+    {
+      "text": ".",
+      "fromMs": 830,
+      "toMs": 1000,
+      "dtwMs": 1260,
+      "p": 0.608768
+    },
+    {
+      "text": " Y",
+      "fromMs": 5320,
+      "toMs": 5320,
+      "dtwMs": 5980,
+      "p": 0.991949
+    },
+    {
+      "text": " cuando",
+      "fromMs": 5320,
+      "toMs": 5320,
+      "dtwMs": 6460,
+      "p": 0.997021
+    },
+    {
+      "text": " pase",
+      "fromMs": 5320,
+      "toMs": 5320,
+      "dtwMs": 6720,
+      "p": 0.875155
+    },
+    {
+      "text": " un",
+      "fromMs": 5320,
+      "toMs": 5320,
+      "dtwMs": 6840,
+      "p": 0.998858
+    },
+    {
+      "text": " rat",
+      "fromMs": 5320,
+      "toMs": 5320,
+      "dtwMs": 6980,
+      "p": 0.999638
+    },
+    {
+      "text": "ito",
+      "fromMs": 5330,
+      "toMs": 5560,
+      "dtwMs": 7120,
+      "p": 0.999912
+    },
+    {
+      "text": " cort",
+      "fromMs": 5560,
+      "toMs": 6520,
+      "dtwMs": 7380,
+      "p": 0.665194
+    },
+    {
+      "text": "á",
+      "fromMs": 6520,
+      "toMs": 6760,
+      "dtwMs": 7520,
+      "p": 0.856745
+    },
+    {
+      "text": ".",
+      "fromMs": 6760,
+      "toMs": 7510,
+      "dtwMs": 8040,
+      "p": 0.96394
+    },
+    {
+      "text": " Res",
+      "fromMs": 8180,
+      "toMs": 8180,
+      "dtwMs": 8340,
+      "p": 0.310981
+    },
+    {
+      "text": "ist",
+      "fromMs": 8180,
+      "toMs": 8180,
+      "dtwMs": 8540,
+      "p": 0.925531
+    },
+    {
+      "text": "ir",
+      "fromMs": 8190,
+      "toMs": 8340,
+      "dtwMs": 8660,
+      "p": 0.816481
+    },
+    {
+      "text": ".",
+      "fromMs": 8340,
+      "toMs": 8660,
+      "dtwMs": 11720,
+      "p": 0.995617
+    },
+    {
+      "text": " Nada",
+      "fromMs": 11340,
+      "toMs": 11340,
+      "dtwMs": 11940,
+      "p": 0.642898
+    },
+    {
+      "text": " más",
+      "fromMs": 11340,
+      "toMs": 11340,
+      "dtwMs": 12160,
+      "p": 0.99906
+    },
+    {
+      "text": " de",
+      "fromMs": 11340,
+      "toMs": 11340,
+      "dtwMs": 12260,
+      "p": 0.99818
+    },
+    {
+      "text": " le",
+      "fromMs": 11340,
+      "toMs": 11340,
+      "dtwMs": 12360,
+      "p": 0.999716
+    },
+    {
+      "text": "jos",
+      "fromMs": 11350,
+      "toMs": 11830,
+      "dtwMs": 12520,
+      "p": 0.999838
+    },
+    {
+      "text": ".",
+      "fromMs": 11830,
+      "toMs": 12540,
+      "dtwMs": 13960,
+      "p": 0.999956
+    },
+    {
+      "text": " Cort",
+      "fromMs": 14260,
+      "toMs": 14260,
+      "dtwMs": 14540,
+      "p": 0.965127
+    },
+    {
+      "text": "á",
+      "fromMs": 14260,
+      "toMs": 14260,
+      "dtwMs": 14620,
+      "p": 0.999411
+    },
+    {
+      "text": ".",
+      "fromMs": 14270,
+      "toMs": 14640,
+      "dtwMs": 14620,
+      "p": 0.999415
+    }
+  ]
+}

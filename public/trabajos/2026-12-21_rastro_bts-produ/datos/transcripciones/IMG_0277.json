@@ -1,0 +1,71 @@
+{
+  "archivo": "IMG_0277.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 1767,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1760,
+      "texto": "cà, cà, cà"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 0,
+      "toMs": 170,
+      "dtwMs": 1500,
+      "p": 0.999783
+    },
+    {
+      "text": "à",
+      "fromMs": 170,
+      "toMs": 340,
+      "dtwMs": 1740,
+      "p": 0.351438
+    },
+    {
+      "text": ",",
+      "fromMs": 340,
+      "toMs": 680,
+      "dtwMs": 1740,
+      "p": 0.997984
+    },
+    {
+      "text": " c",
+      "fromMs": 690,
+      "toMs": 860,
+      "dtwMs": 1740,
+      "p": 0.999969
+    },
+    {
+      "text": "à",
+      "fromMs": 860,
+      "toMs": 1030,
+      "dtwMs": 1740,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 1030,
+      "toMs": 1380,
+      "dtwMs": 1740,
+      "p": 0.998437
+    },
+    {
+      "text": " c",
+      "fromMs": 1380,
+      "toMs": 1550,
+      "dtwMs": 1740,
+      "p": 1
+    },
+    {
+      "text": "à",
+      "fromMs": 1550,
+      "toMs": 1760,
+      "dtwMs": 1740,
+      "p": 1
+    }
+  ]
+}

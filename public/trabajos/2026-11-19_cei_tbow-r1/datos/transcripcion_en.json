@@ -1,0 +1,1983 @@
+{
+  "archivo": "r1_16k.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 91371,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 8000,
+      "texto": "20 years of SAI, can anybody tell me what makes this place so special?"
+    },
+    {
+      "desdeMs": 8000,
+      "hastaMs": 10000,
+      "texto": "Mmm, I don't know whether it's English."
+    },
+    {
+      "desdeMs": 10000,
+      "hastaMs": 12000,
+      "texto": "Oh, but it's much more than that."
+    },
+    {
+      "desdeMs": 12000,
+      "hastaMs": 15000,
+      "texto": "Open, I see."
+    },
+    {
+      "desdeMs": 17000,
+      "hastaMs": 19000,
+      "texto": "Wow, what is that?"
+    },
+    {
+      "desdeMs": 19000,
+      "hastaMs": 21000,
+      "texto": "The book of wishes."
+    },
+    {
+      "desdeMs": 21000,
+      "hastaMs": 25000,
+      "texto": "It all started in 2006."
+    },
+    {
+      "desdeMs": 25000,
+      "hastaMs": 27000,
+      "texto": "Good morning, class."
+    },
+    {
+      "desdeMs": 27000,
+      "hastaMs": 29000,
+      "texto": "Good morning, teacher Marian."
+    },
+    {
+      "desdeMs": 29000,
+      "hastaMs": 32000,
+      "texto": "Today we're going to imagine something."
+    },
+    {
+      "desdeMs": 32000,
+      "hastaMs": 35000,
+      "texto": "What would the best institute in the world have?"
+    },
+    {
+      "desdeMs": 35000,
+      "hastaMs": 38000,
+      "texto": "A Halloween pijama party."
+    },
+    {
+      "desdeMs": 38000,
+      "hastaMs": 40000,
+      "texto": "Here, here, visit to the theater."
+    },
+    {
+      "desdeMs": 40000,
+      "hastaMs": 42000,
+      "texto": "An English breakfast."
+    },
+    {
+      "desdeMs": 42000,
+      "hastaMs": 43000,
+      "texto": "A real one."
+    },
+    {
+      "desdeMs": 43000,
+      "hastaMs": 45000,
+      "texto": "We could go swimming."
+    },
+    {
+      "desdeMs": 45000,
+      "hastaMs": 46000,
+      "texto": "A treat to England."
+    },
+    {
+      "desdeMs": 46000,
+      "hastaMs": 50000,
+      "texto": "When we grow up, we could act like Shakespeare."
+    },
+    {
+      "desdeMs": 50000,
+      "hastaMs": 54000,
+      "texto": "We could go to the zoo."
+    },
+    {
+      "desdeMs": 54000,
+      "hastaMs": 56000,
+      "texto": "Perfect, done."
+    },
+    {
+      "desdeMs": 56000,
+      "hastaMs": 57000,
+      "texto": "There's no way."
+    },
+    {
+      "desdeMs": 57000,
+      "hastaMs": 57000,
+      "texto": "You'll be surprised."
+    },
+    {
+      "desdeMs": 57000,
+      "hastaMs": 57000,
+      "texto": "We can do all that."
+    },
+    {
+      "desdeMs": 57000,
+      "hastaMs": 57000,
+      "texto": "And more."
+    },
+    {
+      "desdeMs": 57000,
+      "hastaMs": 57000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 57000,
+      "hastaMs": 58000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 58000,
+      "hastaMs": 59000,
+      "texto": "We can do all that."
+    },
+    {
+      "desdeMs": 59000,
+      "hastaMs": 59000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 59000,
+      "hastaMs": 59000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 59000,
+      "hastaMs": 60000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 60000,
+      "hastaMs": 61000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 61000,
+      "hastaMs": 61000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 61000,
+      "hastaMs": 62000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 62000,
+      "hastaMs": 65000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 65000,
+      "hastaMs": 69000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 69000,
+      "hastaMs": 77000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 77000,
+      "hastaMs": 78000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 78000,
+      "hastaMs": 91000,
+      "texto": "We're just getting started."
+    },
+    {
+      "desdeMs": 91000,
+      "hastaMs": 91000,
+      "texto": "We're just getting started."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " 20",
+      "fromMs": 1060,
+      "toMs": 1680,
+      "dtwMs": 3220,
+      "p": 0.185244
+    },
+    {
+      "text": " years",
+      "fromMs": 1680,
+      "toMs": 3080,
+      "dtwMs": 3660,
+      "p": 0.927441
+    },
+    {
+      "text": " of",
+      "fromMs": 3080,
+      "toMs": 3640,
+      "dtwMs": 3980,
+      "p": 0.975215
+    },
+    {
+      "text": " SA",
+      "fromMs": 3640,
+      "toMs": 4200,
+      "dtwMs": 4220,
+      "p": 0.215399
+    },
+    {
+      "text": "I",
+      "fromMs": 4200,
+      "toMs": 4420,
+      "dtwMs": 4380,
+      "p": 0.69067
+    },
+    {
+      "text": ",",
+      "fromMs": 4500,
+      "toMs": 4530,
+      "dtwMs": 4500,
+      "p": 0.39355
+    },
+    {
+      "text": " can",
+      "fromMs": 4630,
+      "toMs": 4770,
+      "dtwMs": 4760,
+      "p": 0.913246
+    },
+    {
+      "text": " anybody",
+      "fromMs": 4770,
+      "toMs": 5190,
+      "dtwMs": 5080,
+      "p": 0.952617
+    },
+    {
+      "text": " tell",
+      "fromMs": 5340,
+      "toMs": 5530,
+      "dtwMs": 5440,
+      "p": 0.985769
+    },
+    {
+      "text": " me",
+      "fromMs": 5530,
+      "toMs": 5680,
+      "dtwMs": 5660,
+      "p": 0.993466
+    },
+    {
+      "text": " what",
+      "fromMs": 5680,
+      "toMs": 5940,
+      "dtwMs": 5960,
+      "p": 0.938621
+    },
+    {
+      "text": " makes",
+      "fromMs": 6040,
+      "toMs": 6380,
+      "dtwMs": 6400,
+      "p": 0.977937
+    },
+    {
+      "text": " this",
+      "fromMs": 6490,
+      "toMs": 6610,
+      "dtwMs": 6680,
+      "p": 0.971338
+    },
+    {
+      "text": " place",
+      "fromMs": 6620,
+      "toMs": 7030,
+      "dtwMs": 6940,
+      "p": 0.962028
+    },
+    {
+      "text": " so",
+      "fromMs": 7120,
+      "toMs": 7300,
+      "dtwMs": 7260,
+      "p": 0.992358
+    },
+    {
+      "text": " special",
+      "fromMs": 7300,
+      "toMs": 7980,
+      "dtwMs": 7820,
+      "p": 0.992108
+    },
+    {
+      "text": "?",
+      "fromMs": 7990,
+      "toMs": 8000,
+      "dtwMs": 8440,
+      "p": 0.896558
+    },
+    {
+      "text": " Mmm",
+      "fromMs": 8000,
+      "toMs": 8180,
+      "dtwMs": 8640,
+      "p": 0.148739
+    },
+    {
+      "text": ",",
+      "fromMs": 8180,
+      "toMs": 8300,
+      "dtwMs": 8960,
+      "p": 0.616076
+    },
+    {
+      "text": " I",
+      "fromMs": 8300,
+      "toMs": 8360,
+      "dtwMs": 9020,
+      "p": 0.619979
+    },
+    {
+      "text": " don",
+      "fromMs": 8360,
+      "toMs": 8540,
+      "dtwMs": 9100,
+      "p": 0.953484
+    },
+    {
+      "text": "'t",
+      "fromMs": 8540,
+      "toMs": 8660,
+      "dtwMs": 9100,
+      "p": 0.980307
+    },
+    {
+      "text": " know",
+      "fromMs": 8660,
+      "toMs": 8900,
+      "dtwMs": 9180,
+      "p": 0.967346
+    },
+    {
+      "text": " whether",
+      "fromMs": 9070,
+      "toMs": 9320,
+      "dtwMs": 9360,
+      "p": 0.449617
+    },
+    {
+      "text": " it",
+      "fromMs": 9320,
+      "toMs": 9430,
+      "dtwMs": 9420,
+      "p": 0.519268
+    },
+    {
+      "text": "'s",
+      "fromMs": 9430,
+      "toMs": 9560,
+      "dtwMs": 9560,
+      "p": 0.66203
+    },
+    {
+      "text": " English",
+      "fromMs": 9560,
+      "toMs": 10000,
+      "dtwMs": 9820,
+      "p": 0.880723
+    },
+    {
+      "text": ".",
+      "fromMs": 10000,
+      "toMs": 10000,
+      "dtwMs": 10100,
+      "p": 0.658761
+    },
+    {
+      "text": " Oh",
+      "fromMs": 10000,
+      "toMs": 10140,
+      "dtwMs": 10280,
+      "p": 0.901282
+    },
+    {
+      "text": ",",
+      "fromMs": 10140,
+      "toMs": 10280,
+      "dtwMs": 10360,
+      "p": 0.704152
+    },
+    {
+      "text": " but",
+      "fromMs": 10280,
+      "toMs": 10500,
+      "dtwMs": 10440,
+      "p": 0.988312
+    },
+    {
+      "text": " it",
+      "fromMs": 10500,
+      "toMs": 10640,
+      "dtwMs": 10560,
+      "p": 0.985611
+    },
+    {
+      "text": "'s",
+      "fromMs": 10640,
+      "toMs": 10780,
+      "dtwMs": 10640,
+      "p": 0.988976
+    },
+    {
+      "text": " much",
+      "fromMs": 11060,
+      "toMs": 11070,
+      "dtwMs": 10880,
+      "p": 0.995566
+    },
+    {
+      "text": " more",
+      "fromMs": 11080,
+      "toMs": 11360,
+      "dtwMs": 11240,
+      "p": 0.999302
+    },
+    {
+      "text": " than",
+      "fromMs": 11360,
+      "toMs": 11650,
+      "dtwMs": 11460,
+      "p": 0.993599
+    },
+    {
+      "text": " that",
+      "fromMs": 11650,
+      "toMs": 12000,
+      "dtwMs": 11940,
+      "p": 0.998811
+    },
+    {
+      "text": ".",
+      "fromMs": 12000,
+      "toMs": 12000,
+      "dtwMs": 12140,
+      "p": 0.662968
+    },
+    {
+      "text": " Open",
+      "fromMs": 13060,
+      "toMs": 14000,
+      "dtwMs": 13580,
+      "p": 0.943335
+    },
+    {
+      "text": ",",
+      "fromMs": 14000,
+      "toMs": 14330,
+      "dtwMs": 13860,
+      "p": 0.249402
+    },
+    {
+      "text": " I",
+      "fromMs": 14350,
+      "toMs": 14490,
+      "dtwMs": 14100,
+      "p": 0.91816
+    },
+    {
+      "text": " see",
+      "fromMs": 14500,
+      "toMs": 15000,
+      "dtwMs": 14460,
+      "p": 0.997579
+    },
+    {
+      "text": ".",
+      "fromMs": 15000,
+      "toMs": 15000,
+      "dtwMs": 15060,
+      "p": 0.818497
+    },
+    {
+      "text": " Wow",
+      "fromMs": 17000,
+      "toMs": 17000,
+      "dtwMs": 17580,
+      "p": 0.914692
+    },
+    {
+      "text": ",",
+      "fromMs": 17000,
+      "toMs": 17000,
+      "dtwMs": 18420,
+      "p": 0.477241
+    },
+    {
+      "text": " what",
+      "fromMs": 17000,
+      "toMs": 17000,
+      "dtwMs": 18700,
+      "p": 0.988385
+    },
+    {
+      "text": " is",
+      "fromMs": 17000,
+      "toMs": 17420,
+      "dtwMs": 18860,
+      "p": 0.981386
+    },
+    {
+      "text": " that",
+      "fromMs": 18060,
+      "toMs": 18300,
+      "dtwMs": 19180,
+      "p": 0.99612
+    },
+    {
+      "text": "?",
+      "fromMs": 18300,
+      "toMs": 19000,
+      "dtwMs": 19480,
+      "p": 0.990637
+    },
+    {
+      "text": " The",
+      "fromMs": 19000,
+      "toMs": 19400,
+      "dtwMs": 19680,
+      "p": 0.52711
+    },
+    {
+      "text": " book",
+      "fromMs": 19400,
+      "toMs": 19930,
+      "dtwMs": 19860,
+      "p": 0.903039
+    },
+    {
+      "text": " of",
+      "fromMs": 20070,
+      "toMs": 20190,
+      "dtwMs": 20000,
+      "p": 0.998094
+    },
+    {
+      "text": " wishes",
+      "fromMs": 20190,
+      "toMs": 21000,
+      "dtwMs": 20300,
+      "p": 0.978493
+    },
+    {
+      "text": ".",
+      "fromMs": 21000,
+      "toMs": 21000,
+      "dtwMs": 20720,
+      "p": 0.864881
+    },
+    {
+      "text": " It",
+      "fromMs": 21000,
+      "toMs": 21230,
+      "dtwMs": 21120,
+      "p": 0.985712
+    },
+    {
+      "text": " all",
+      "fromMs": 21230,
+      "toMs": 21570,
+      "dtwMs": 21460,
+      "p": 0.996647
+    },
+    {
+      "text": " started",
+      "fromMs": 22060,
+      "toMs": 22370,
+      "dtwMs": 22100,
+      "p": 0.997094
+    },
+    {
+      "text": " in",
+      "fromMs": 22370,
+      "toMs": 22600,
+      "dtwMs": 22580,
+      "p": 0.99131
+    },
+    {
+      "text": " 2006",
+      "fromMs": 22680,
+      "toMs": 24000,
+      "dtwMs": 23700,
+      "p": 0.759478
+    },
+    {
+      "text": ".",
+      "fromMs": 24000,
+      "toMs": 24940,
+      "dtwMs": 24140,
+      "p": 0.917177
+    },
+    {
+      "text": " Good",
+      "fromMs": 25000,
+      "toMs": 25440,
+      "dtwMs": 25920,
+      "p": 0.933246
+    },
+    {
+      "text": " morning",
+      "fromMs": 26060,
+      "toMs": 26210,
+      "dtwMs": 26240,
+      "p": 0.990367
+    },
+    {
+      "text": ",",
+      "fromMs": 26210,
+      "toMs": 26430,
+      "dtwMs": 26440,
+      "p": 0.509583
+    },
+    {
+      "text": " class",
+      "fromMs": 26430,
+      "toMs": 27000,
+      "dtwMs": 26620,
+      "p": 0.917516
+    },
+    {
+      "text": ".",
+      "fromMs": 27000,
+      "toMs": 27000,
+      "dtwMs": 27000,
+      "p": 0.839199
+    },
+    {
+      "text": " Good",
+      "fromMs": 27000,
+      "toMs": 27270,
+      "dtwMs": 27340,
+      "p": 0.801267
+    },
+    {
+      "text": " morning",
+      "fromMs": 27270,
+      "toMs": 27750,
+      "dtwMs": 27780,
+      "p": 0.995927
+    },
+    {
+      "text": ",",
+      "fromMs": 27750,
+      "toMs": 27880,
+      "dtwMs": 27900,
+      "p": 0.928593
+    },
+    {
+      "text": " teacher",
+      "fromMs": 28070,
+      "toMs": 28360,
+      "dtwMs": 28360,
+      "p": 0.815742
+    },
+    {
+      "text": " Marian",
+      "fromMs": 28360,
+      "toMs": 28770,
+      "dtwMs": 28940,
+      "p": 0.290672
+    },
+    {
+      "text": ".",
+      "fromMs": 28770,
+      "toMs": 29000,
+      "dtwMs": 28980,
+      "p": 0.765252
+    },
+    {
+      "text": " Today",
+      "fromMs": 29000,
+      "toMs": 29450,
+      "dtwMs": 30100,
+      "p": 0.914501
+    },
+    {
+      "text": " we",
+      "fromMs": 29450,
+      "toMs": 29630,
+      "dtwMs": 30320,
+      "p": 0.831089
+    },
+    {
+      "text": "'re",
+      "fromMs": 29630,
+      "toMs": 29900,
+      "dtwMs": 30380,
+      "p": 0.788921
+    },
+    {
+      "text": " going",
+      "fromMs": 30070,
+      "toMs": 30350,
+      "dtwMs": 30560,
+      "p": 0.996808
+    },
+    {
+      "text": " to",
+      "fromMs": 30350,
+      "toMs": 30470,
+      "dtwMs": 30780,
+      "p": 0.99811
+    },
+    {
+      "text": " imagine",
+      "fromMs": 30550,
+      "toMs": 31160,
+      "dtwMs": 31160,
+      "p": 0.992263
+    },
+    {
+      "text": " something",
+      "fromMs": 31160,
+      "toMs": 32000,
+      "dtwMs": 31840,
+      "p": 0.99579
+    },
+    {
+      "text": ".",
+      "fromMs": 32000,
+      "toMs": 32000,
+      "dtwMs": 32460,
+      "p": 0.866424
+    },
+    {
+      "text": " What",
+      "fromMs": 32000,
+      "toMs": 32280,
+      "dtwMs": 32580,
+      "p": 0.982602
+    },
+    {
+      "text": " would",
+      "fromMs": 32280,
+      "toMs": 32630,
+      "dtwMs": 33120,
+      "p": 0.96737
+    },
+    {
+      "text": " the",
+      "fromMs": 32630,
+      "toMs": 32840,
+      "dtwMs": 33560,
+      "p": 0.95088
+    },
+    {
+      "text": " best",
+      "fromMs": 33060,
+      "toMs": 33120,
+      "dtwMs": 33820,
+      "p": 0.994674
+    },
+    {
+      "text": " institute",
+      "fromMs": 33120,
+      "toMs": 33760,
+      "dtwMs": 34460,
+      "p": 0.812827
+    },
+    {
+      "text": " in",
+      "fromMs": 33760,
+      "toMs": 33900,
+      "dtwMs": 34720,
+      "p": 0.991718
+    },
+    {
+      "text": " the",
+      "fromMs": 33900,
+      "toMs": 34110,
+      "dtwMs": 34800,
+      "p": 0.997023
+    },
+    {
+      "text": " world",
+      "fromMs": 34110,
+      "toMs": 34430,
+      "dtwMs": 35040,
+      "p": 0.991906
+    },
+    {
+      "text": " have",
+      "fromMs": 34470,
+      "toMs": 34730,
+      "dtwMs": 35320,
+      "p": 0.854303
+    },
+    {
+      "text": "?",
+      "fromMs": 34760,
+      "toMs": 35000,
+      "dtwMs": 35640,
+      "p": 0.990932
+    },
+    {
+      "text": " A",
+      "fromMs": 35000,
+      "toMs": 35140,
+      "dtwMs": 36060,
+      "p": 0.961161
+    },
+    {
+      "text": " Halloween",
+      "fromMs": 36060,
+      "toMs": 36420,
+      "dtwMs": 36660,
+      "p": 0.959415
+    },
+    {
+      "text": " p",
+      "fromMs": 36420,
+      "toMs": 36560,
+      "dtwMs": 36940,
+      "p": 0.312125
+    },
+    {
+      "text": "ij",
+      "fromMs": 36560,
+      "toMs": 36840,
+      "dtwMs": 37100,
+      "p": 0.900335
+    },
+    {
+      "text": "ama",
+      "fromMs": 36840,
+      "toMs": 37260,
+      "dtwMs": 37280,
+      "p": 0.751709
+    },
+    {
+      "text": " party",
+      "fromMs": 37500,
+      "toMs": 38000,
+      "dtwMs": 37980,
+      "p": 0.874217
+    },
+    {
+      "text": ".",
+      "fromMs": 38000,
+      "toMs": 38000,
+      "dtwMs": 38180,
+      "p": 0.879377
+    },
+    {
+      "text": " Here",
+      "fromMs": 38000,
+      "toMs": 38250,
+      "dtwMs": 38460,
+      "p": 0.968422
+    },
+    {
+      "text": ",",
+      "fromMs": 38250,
+      "toMs": 38370,
+      "dtwMs": 38620,
+      "p": 0.921698
+    },
+    {
+      "text": " here",
+      "fromMs": 38370,
+      "toMs": 38620,
+      "dtwMs": 38880,
+      "p": 0.984318
+    },
+    {
+      "text": ",",
+      "fromMs": 38620,
+      "toMs": 38740,
+      "dtwMs": 39080,
+      "p": 0.452564
+    },
+    {
+      "text": " visit",
+      "fromMs": 39050,
+      "toMs": 39050,
+      "dtwMs": 39480,
+      "p": 0.957267
+    },
+    {
+      "text": " to",
+      "fromMs": 39080,
+      "toMs": 39170,
+      "dtwMs": 39760,
+      "p": 0.874221
+    },
+    {
+      "text": " the",
+      "fromMs": 39170,
+      "toMs": 39350,
+      "dtwMs": 39900,
+      "p": 0.754948
+    },
+    {
+      "text": " theater",
+      "fromMs": 39350,
+      "toMs": 39780,
+      "dtwMs": 40340,
+      "p": 0.489776
+    },
+    {
+      "text": ".",
+      "fromMs": 39780,
+      "toMs": 40000,
+      "dtwMs": 40660,
+      "p": 0.93886
+    },
+    {
+      "text": " An",
+      "fromMs": 40000,
+      "toMs": 40220,
+      "dtwMs": 40960,
+      "p": 0.970109
+    },
+    {
+      "text": " English",
+      "fromMs": 40990,
+      "toMs": 40990,
+      "dtwMs": 41280,
+      "p": 0.982701
+    },
+    {
+      "text": " breakfast",
+      "fromMs": 41070,
+      "toMs": 42000,
+      "dtwMs": 41860,
+      "p": 0.98736
+    },
+    {
+      "text": ".",
+      "fromMs": 42000,
+      "toMs": 42000,
+      "dtwMs": 42200,
+      "p": 0.941447
+    },
+    {
+      "text": " A",
+      "fromMs": 42000,
+      "toMs": 42090,
+      "dtwMs": 42320,
+      "p": 0.993568
+    },
+    {
+      "text": " real",
+      "fromMs": 42090,
+      "toMs": 42450,
+      "dtwMs": 42680,
+      "p": 0.987865
+    },
+    {
+      "text": " one",
+      "fromMs": 42450,
+      "toMs": 42720,
+      "dtwMs": 43220,
+      "p": 0.996409
+    },
+    {
+      "text": ".",
+      "fromMs": 43000,
+      "toMs": 43000,
+      "dtwMs": 43620,
+      "p": 0.925558
+    },
+    {
+      "text": " We",
+      "fromMs": 43000,
+      "toMs": 43200,
+      "dtwMs": 43720,
+      "p": 0.994888
+    },
+    {
+      "text": " could",
+      "fromMs": 43200,
+      "toMs": 43700,
+      "dtwMs": 43940,
+      "p": 0.978963
+    },
+    {
+      "text": " go",
+      "fromMs": 43700,
+      "toMs": 43900,
+      "dtwMs": 44180,
+      "p": 0.992286
+    },
+    {
+      "text": " swimming",
+      "fromMs": 44070,
+      "toMs": 44690,
+      "dtwMs": 44720,
+      "p": 0.995429
+    },
+    {
+      "text": ".",
+      "fromMs": 44690,
+      "toMs": 45000,
+      "dtwMs": 45080,
+      "p": 0.980617
+    },
+    {
+      "text": " A",
+      "fromMs": 45000,
+      "toMs": 45060,
+      "dtwMs": 45220,
+      "p": 0.643065
+    },
+    {
+      "text": " treat",
+      "fromMs": 45060,
+      "toMs": 45390,
+      "dtwMs": 45400,
+      "p": 0.781639
+    },
+    {
+      "text": " to",
+      "fromMs": 45390,
+      "toMs": 45520,
+      "dtwMs": 45600,
+      "p": 0.882071
+    },
+    {
+      "text": " England",
+      "fromMs": 46000,
+      "toMs": 46000,
+      "dtwMs": 46020,
+      "p": 0.996575
+    },
+    {
+      "text": ".",
+      "fromMs": 46000,
+      "toMs": 46000,
+      "dtwMs": 46340,
+      "p": 0.729628
+    },
+    {
+      "text": " When",
+      "fromMs": 46000,
+      "toMs": 46330,
+      "dtwMs": 46600,
+      "p": 0.992509
+    },
+    {
+      "text": " we",
+      "fromMs": 46330,
+      "toMs": 46490,
+      "dtwMs": 46820,
+      "p": 0.947404
+    },
+    {
+      "text": " grow",
+      "fromMs": 46490,
+      "toMs": 46820,
+      "dtwMs": 47080,
+      "p": 0.97425
+    },
+    {
+      "text": " up",
+      "fromMs": 47000,
+      "toMs": 47000,
+      "dtwMs": 47480,
+      "p": 0.996554
+    },
+    {
+      "text": ",",
+      "fromMs": 47070,
+      "toMs": 47190,
+      "dtwMs": 47580,
+      "p": 0.465886
+    },
+    {
+      "text": " we",
+      "fromMs": 47190,
+      "toMs": 47390,
+      "dtwMs": 48040,
+      "p": 0.88235
+    },
+    {
+      "text": " could",
+      "fromMs": 47390,
+      "toMs": 47890,
+      "dtwMs": 48360,
+      "p": 0.976004
+    },
+    {
+      "text": " act",
+      "fromMs": 47890,
+      "toMs": 48190,
+      "dtwMs": 48860,
+      "p": 0.903025
+    },
+    {
+      "text": " like",
+      "fromMs": 48190,
+      "toMs": 48590,
+      "dtwMs": 49500,
+      "p": 0.978946
+    },
+    {
+      "text": " Shakespeare",
+      "fromMs": 48590,
+      "toMs": 49680,
+      "dtwMs": 49980,
+      "p": 0.607774
+    },
+    {
+      "text": ".",
+      "fromMs": 49680,
+      "toMs": 49950,
+      "dtwMs": 50540,
+      "p": 0.989361
+    },
+    {
+      "text": " We",
+      "fromMs": 50000,
+      "toMs": 50400,
+      "dtwMs": 50820,
+      "p": 0.962896
+    },
+    {
+      "text": " could",
+      "fromMs": 51060,
+      "toMs": 51390,
+      "dtwMs": 51240,
+      "p": 0.941964
+    },
+    {
+      "text": " go",
+      "fromMs": 51390,
+      "toMs": 51790,
+      "dtwMs": 52000,
+      "p": 0.951257
+    },
+    {
+      "text": " to",
+      "fromMs": 51790,
+      "toMs": 52190,
+      "dtwMs": 52980,
+      "p": 0.887251
+    },
+    {
+      "text": " the",
+      "fromMs": 52190,
+      "toMs": 52790,
+      "dtwMs": 53160,
+      "p": 0.989327
+    },
+    {
+      "text": " zoo",
+      "fromMs": 52900,
+      "toMs": 53390,
+      "dtwMs": 53480,
+      "p": 0.989106
+    },
+    {
+      "text": ".",
+      "fromMs": 53390,
+      "toMs": 53940,
+      "dtwMs": 54400,
+      "p": 0.984005
+    },
+    {
+      "text": " Perfect",
+      "fromMs": 54000,
+      "toMs": 54870,
+      "dtwMs": 55220,
+      "p": 0.981123
+    },
+    {
+      "text": ",",
+      "fromMs": 55060,
+      "toMs": 55110,
+      "dtwMs": 55640,
+      "p": 0.66084
+    },
+    {
+      "text": " done",
+      "fromMs": 55110,
+      "toMs": 55610,
+      "dtwMs": 55900,
+      "p": 0.825942
+    },
+    {
+      "text": ".",
+      "fromMs": 55610,
+      "toMs": 56000,
+      "dtwMs": 55980,
+      "p": 0.886127
+    },
+    {
+      "text": " There",
+      "fromMs": 56000,
+      "toMs": 56330,
+      "dtwMs": 56980,
+      "p": 0.509831
+    },
+    {
+      "text": "'s",
+      "fromMs": 56330,
+      "toMs": 56460,
+      "dtwMs": 56980,
+      "p": 0.960501
+    },
+    {
+      "text": " no",
+      "fromMs": 56460,
+      "toMs": 56590,
+      "dtwMs": 56980,
+      "p": 0.984812
+    },
+    {
+      "text": " way",
+      "fromMs": 56590,
+      "toMs": 56790,
+      "dtwMs": 56980,
+      "p": 0.996175
+    },
+    {
+      "text": ".",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.633828
+    },
+    {
+      "text": " You",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.803539
+    },
+    {
+      "text": "'ll",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.794466
+    },
+    {
+      "text": " be",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.99811
+    },
+    {
+      "text": " surprised",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.992231
+    },
+    {
+      "text": ".",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.983843
+    },
+    {
+      "text": " We",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.417258
+    },
+    {
+      "text": " can",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.722091
+    },
+    {
+      "text": " do",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.99093
+    },
+    {
+      "text": " all",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.995877
+    },
+    {
+      "text": " that",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.990743
+    },
+    {
+      "text": ".",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.485618
+    },
+    {
+      "text": " And",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.874122
+    },
+    {
+      "text": " more",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.978415
+    },
+    {
+      "text": ".",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.863772
+    },
+    {
+      "text": " We",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.969286
+    },
+    {
+      "text": "'re",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.467516
+    },
+    {
+      "text": " just",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.99601
+    },
+    {
+      "text": " getting",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.992311
+    },
+    {
+      "text": " started",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.99576
+    },
+    {
+      "text": ".",
+      "fromMs": 57000,
+      "toMs": 57000,
+      "dtwMs": 56980,
+      "p": 0.993398
+    },
+    {
+      "text": " We",
+      "fromMs": 57000,
+      "toMs": 57070,
+      "dtwMs": 57980,
+      "p": 0.426659
+    },
+    {
+      "text": "'re",
+      "fromMs": 57070,
+      "toMs": 57180,
+      "dtwMs": 57980,
+      "p": 0.407202
+    },
+    {
+      "text": " just",
+      "fromMs": 57180,
+      "toMs": 57330,
+      "dtwMs": 57980,
+      "p": 0.882757
+    },
+    {
+      "text": " getting",
+      "fromMs": 57330,
+      "toMs": 57590,
+      "dtwMs": 57980,
+      "p": 0.961819
+    },
+    {
+      "text": " started",
+      "fromMs": 57590,
+      "toMs": 57850,
+      "dtwMs": 57980,
+      "p": 0.986858
+    },
+    {
+      "text": ".",
+      "fromMs": 58000,
+      "toMs": 58000,
+      "dtwMs": 57980,
+      "p": 0.990645
+    },
+    {
+      "text": " We",
+      "fromMs": 58000,
+      "toMs": 58110,
+      "dtwMs": 58980,
+      "p": 0.165061
+    },
+    {
+      "text": " can",
+      "fromMs": 58110,
+      "toMs": 58280,
+      "dtwMs": 58980,
+      "p": 0.166458
+    },
+    {
+      "text": " do",
+      "fromMs": 58280,
+      "toMs": 58390,
+      "dtwMs": 58980,
+      "p": 0.828949
+    },
+    {
+      "text": " all",
+      "fromMs": 58390,
+      "toMs": 58560,
+      "dtwMs": 58980,
+      "p": 0.875327
+    },
+    {
+      "text": " that",
+      "fromMs": 58560,
+      "toMs": 58790,
+      "dtwMs": 58980,
+      "p": 0.940249
+    },
+    {
+      "text": ".",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.911252
+    },
+    {
+      "text": " We",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.398417
+    },
+    {
+      "text": "'re",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.613963
+    },
+    {
+      "text": " just",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.92515
+    },
+    {
+      "text": " getting",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.979847
+    },
+    {
+      "text": " started",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.98576
+    },
+    {
+      "text": ".",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.99389
+    },
+    {
+      "text": " We",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.231546
+    },
+    {
+      "text": "'re",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.404113
+    },
+    {
+      "text": " just",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.854583
+    },
+    {
+      "text": " getting",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.963445
+    },
+    {
+      "text": " started",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.95901
+    },
+    {
+      "text": ".",
+      "fromMs": 59000,
+      "toMs": 59000,
+      "dtwMs": 58980,
+      "p": 0.982351
+    },
+    {
+      "text": " We",
+      "fromMs": 59000,
+      "toMs": 59070,
+      "dtwMs": 59980,
+      "p": 0.172087
+    },
+    {
+      "text": "'re",
+      "fromMs": 59070,
+      "toMs": 59180,
+      "dtwMs": 59980,
+      "p": 0.52166
+    },
+    {
+      "text": " just",
+      "fromMs": 59180,
+      "toMs": 59330,
+      "dtwMs": 59980,
+      "p": 0.625278
+    },
+    {
+      "text": " getting",
+      "fromMs": 59330,
+      "toMs": 59590,
+      "dtwMs": 59980,
+      "p": 0.94064
+    },
+    {
+      "text": " started",
+      "fromMs": 59590,
+      "toMs": 59850,
+      "dtwMs": 59980,
+      "p": 0.788226
+    },
+    {
+      "text": ".",
+      "fromMs": 60000,
+      "toMs": 60000,
+      "dtwMs": 59980,
+      "p": 0.952301
+    },
+    {
+      "text": " We",
+      "fromMs": 60000,
+      "toMs": 60070,
+      "dtwMs": 60980,
+      "p": 0.317606
+    },
+    {
+      "text": "'re",
+      "fromMs": 60070,
+      "toMs": 60180,
+      "dtwMs": 60980,
+      "p": 0.689268
+    },
+    {
+      "text": " just",
+      "fromMs": 60180,
+      "toMs": 60330,
+      "dtwMs": 60980,
+      "p": 0.720904
+    },
+    {
+      "text": " getting",
+      "fromMs": 60330,
+      "toMs": 60590,
+      "dtwMs": 60980,
+      "p": 0.932327
+    },
+    {
+      "text": " started",
+      "fromMs": 60590,
+      "toMs": 60850,
+      "dtwMs": 60980,
+      "p": 0.767977
+    },
+    {
+      "text": ".",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.938634
+    },
+    {
+      "text": " We",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.41796
+    },
+    {
+      "text": "'re",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.788365
+    },
+    {
+      "text": " just",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.819151
+    },
+    {
+      "text": " getting",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.9496
+    },
+    {
+      "text": " started",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.874589
+    },
+    {
+      "text": ".",
+      "fromMs": 61000,
+      "toMs": 61000,
+      "dtwMs": 60980,
+      "p": 0.938637
+    },
+    {
+      "text": " We",
+      "fromMs": 61000,
+      "toMs": 61070,
+      "dtwMs": 61980,
+      "p": 0.493681
+    },
+    {
+      "text": "'re",
+      "fromMs": 61070,
+      "toMs": 61180,
+      "dtwMs": 61980,
+      "p": 0.892894
+    },
+    {
+      "text": " just",
+      "fromMs": 61180,
+      "toMs": 61330,
+      "dtwMs": 61980,
+      "p": 0.709917
+    },
+    {
+      "text": " getting",
+      "fromMs": 61330,
+      "toMs": 61590,
+      "dtwMs": 61980,
+      "p": 0.933467
+    },
+    {
+      "text": " started",
+      "fromMs": 61590,
+      "toMs": 61850,
+      "dtwMs": 61980,
+      "p": 0.842325
+    },
+    {
+      "text": ".",
+      "fromMs": 62000,
+      "toMs": 62000,
+      "dtwMs": 61980,
+      "p": 0.952701
+    },
+    {
+      "text": " We",
+      "fromMs": 62000,
+      "toMs": 62170,
+      "dtwMs": 74220,
+      "p": 0.639957
+    },
+    {
+      "text": "'re",
+      "fromMs": 62170,
+      "toMs": 62430,
+      "dtwMs": 74620,
+      "p": 0.911052
+    },
+    {
+      "text": " just",
+      "fromMs": 62430,
+      "toMs": 62770,
+      "dtwMs": 76700,
+      "p": 0.633213
+    },
+    {
+      "text": " getting",
+      "fromMs": 63070,
+      "toMs": 63370,
+      "dtwMs": 76700,
+      "p": 0.916159
+    },
+    {
+      "text": " started",
+      "fromMs": 63370,
+      "toMs": 64000,
+      "dtwMs": 76700,
+      "p": 0.841685
+    },
+    {
+      "text": ".",
+      "fromMs": 64090,
+      "toMs": 65000,
+      "dtwMs": 76700,
+      "p": 0.878932
+    },
+    {
+      "text": " We",
+      "fromMs": 65000,
+      "toMs": 65300,
+      "dtwMs": 76700,
+      "p": 0.711738
+    },
+    {
+      "text": "'re",
+      "fromMs": 65300,
+      "toMs": 65760,
+      "dtwMs": 76700,
+      "p": 0.919599
+    },
+    {
+      "text": " just",
+      "fromMs": 66070,
+      "toMs": 66370,
+      "dtwMs": 76720,
+      "p": 0.862902
+    },
+    {
+      "text": " getting",
+      "fromMs": 66370,
+      "toMs": 67440,
+      "dtwMs": 76720,
+      "p": 0.939843
+    },
+    {
+      "text": " started",
+      "fromMs": 67520,
+      "toMs": 68510,
+      "dtwMs": 76720,
+      "p": 0.930702
+    },
+    {
+      "text": ".",
+      "fromMs": 68510,
+      "toMs": 68940,
+      "dtwMs": 76720,
+      "p": 0.899897
+    },
+    {
+      "text": " We",
+      "fromMs": 69000,
+      "toMs": 69610,
+      "dtwMs": 76720,
+      "p": 0.66773
+    },
+    {
+      "text": "'re",
+      "fromMs": 70070,
+      "toMs": 70530,
+      "dtwMs": 76720,
+      "p": 0.932357
+    },
+    {
+      "text": " just",
+      "fromMs": 70550,
+      "toMs": 71760,
+      "dtwMs": 76780,
+      "p": 0.910972
+    },
+    {
+      "text": " getting",
+      "fromMs": 71900,
+      "toMs": 73910,
+      "dtwMs": 76780,
+      "p": 0.952599
+    },
+    {
+      "text": " started",
+      "fromMs": 73910,
+      "toMs": 76010,
+      "dtwMs": 76780,
+      "p": 0.95531
+    },
+    {
+      "text": ".",
+      "fromMs": 76050,
+      "toMs": 76980,
+      "dtwMs": 76820,
+      "p": 0.923719
+    },
+    {
+      "text": " We",
+      "fromMs": 77000,
+      "toMs": 77070,
+      "dtwMs": 77100,
+      "p": 0.930534
+    },
+    {
+      "text": "'re",
+      "fromMs": 77070,
+      "toMs": 77180,
+      "dtwMs": 77220,
+      "p": 0.984331
+    },
+    {
+      "text": " just",
+      "fromMs": 77180,
+      "toMs": 77330,
+      "dtwMs": 77500,
+      "p": 0.963827
+    },
+    {
+      "text": " getting",
+      "fromMs": 77330,
+      "toMs": 77590,
+      "dtwMs": 77800,
+      "p": 0.972896
+    },
+    {
+      "text": " started",
+      "fromMs": 77590,
+      "toMs": 77850,
+      "dtwMs": 78240,
+      "p": 0.963142
+    },
+    {
+      "text": ".",
+      "fromMs": 78000,
+      "toMs": 78000,
+      "dtwMs": 78800,
+      "p": 0.961279
+    },
+    {
+      "text": " We",
+      "fromMs": 79000,
+      "toMs": 79000,
+      "dtwMs": 79720,
+      "p": 0.947398
+    },
+    {
+      "text": "'re",
+      "fromMs": 79080,
+      "toMs": 80490,
+      "dtwMs": 79800,
+      "p": 0.973282
+    },
+    {
+      "text": " just",
+      "fromMs": 80520,
+      "toMs": 82410,
+      "dtwMs": 79860,
+      "p": 0.964469
+    },
+    {
+      "text": " getting",
+      "fromMs": 82670,
+      "toMs": 85980,
+      "dtwMs": 79860,
+      "p": 0.979057
+    },
+    {
+      "text": " started",
+      "fromMs": 85980,
+      "toMs": 89470,
+      "dtwMs": 79860,
+      "p": 0.970369
+    },
+    {
+      "text": ".",
+      "fromMs": 89470,
+      "toMs": 90990,
+      "dtwMs": 79860,
+      "p": 0.956473
+    },
+    {
+      "text": " We",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 80300,
+      "p": 0.843852
+    },
+    {
+      "text": "'re",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 90740,
+      "p": 0.958023
+    },
+    {
+      "text": " just",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 90740,
+      "p": 0.966519
+    },
+    {
+      "text": " getting",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 90740,
+      "p": 0.97879
+    },
+    {
+      "text": " started",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 90740,
+      "p": 0.977079
+    },
+    {
+      "text": ".",
+      "fromMs": 91000,
+      "toMs": 91000,
+      "dtwMs": 90740,
+      "p": 0.982748
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "archivo": "vc_00153.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9024,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1160,
+      "texto": "Ahí está grabando."
+    },
+    {
+      "desdeMs": 1260,
+      "hastaMs": 2540,
+      "texto": "Hoy mueren en la B."
+    },
+    {
+      "desdeMs": 2860,
+      "hastaMs": 4080,
+      "texto": "Hoy se mueren en la B, pecado."
+    },
+    {
+      "desdeMs": 4380,
+      "hastaMs": 5960,
+      "texto": "Hoy con un Dani River también."
+    },
+    {
+      "desdeMs": 6080,
+      "hastaMs": 8000,
+      "texto": "No, no, no."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ahí",
+      "fromMs": 10,
+      "toMs": 230,
+      "dtwMs": 600,
+      "p": 0.27555
+    },
+    {
+      "text": " está",
+      "fromMs": 230,
+      "toMs": 530,
+      "dtwMs": 700,
+      "p": 0.890352
+    },
+    {
+      "text": " grab",
+      "fromMs": 530,
+      "toMs": 830,
+      "dtwMs": 940,
+      "p": 0.986128
+    },
+    {
+      "text": "ando",
+      "fromMs": 830,
+      "toMs": 1160,
+      "dtwMs": 1160,
+      "p": 0.972901
+    },
+    {
+      "text": ".",
+      "fromMs": 1160,
+      "toMs": 1160,
+      "dtwMs": 1240,
+      "p": 0.666028
+    },
+    {
+      "text": " Hoy",
+      "fromMs": 1270,
+      "toMs": 1400,
+      "dtwMs": 1520,
+      "p": 0.976638
+    },
+    {
+      "text": " mu",
+      "fromMs": 1400,
+      "toMs": 1560,
+      "dtwMs": 1780,
+      "p": 0.97661
+    },
+    {
+      "text": "eren",
+      "fromMs": 1560,
+      "toMs": 1880,
+      "dtwMs": 1960,
+      "p": 0.977995
+    },
+    {
+      "text": " en",
+      "fromMs": 1880,
+      "toMs": 2040,
+      "dtwMs": 2140,
+      "p": 0.996354
+    },
+    {
+      "text": " la",
+      "fromMs": 2040,
+      "toMs": 2200,
+      "dtwMs": 2260,
+      "p": 0.961064
+    },
+    {
+      "text": " B",
+      "fromMs": 2200,
+      "toMs": 2280,
+      "dtwMs": 2480,
+      "p": 0.82955
+    },
+    {
+      "text": ".",
+      "fromMs": 2280,
+      "toMs": 2540,
+      "dtwMs": 2680,
+      "p": 0.909963
+    },
+    {
+      "text": " Hoy",
+      "fromMs": 2860,
+      "toMs": 2860,
+      "dtwMs": 3060,
+      "p": 0.999491
+    },
+    {
+      "text": " se",
+      "fromMs": 2860,
+      "toMs": 2860,
+      "dtwMs": 3200,
+      "p": 0.968695
+    },
+    {
+      "text": " mu",
+      "fromMs": 2870,
+      "toMs": 2930,
+      "dtwMs": 3400,
+      "p": 0.998418
+    },
+    {
+      "text": "eren",
+      "fromMs": 2930,
+      "toMs": 3150,
+      "dtwMs": 3500,
+      "p": 0.862644
+    },
+    {
+      "text": " en",
+      "fromMs": 3150,
+      "toMs": 3260,
+      "dtwMs": 3680,
+      "p": 0.852558
+    },
+    {
+      "text": " la",
+      "fromMs": 3260,
+      "toMs": 3370,
+      "dtwMs": 3700,
+      "p": 0.999966
+    },
+    {
+      "text": " B",
+      "fromMs": 3370,
+      "toMs": 3420,
+      "dtwMs": 3880,
+      "p": 0.998599
+    },
+    {
+      "text": ",",
+      "fromMs": 3420,
+      "toMs": 3530,
+      "dtwMs": 3980,
+      "p": 0.57148
+    },
+    {
+      "text": " pe",
+      "fromMs": 3530,
+      "toMs": 3640,
+      "dtwMs": 4180,
+      "p": 0.554969
+    },
+    {
+      "text": "cado",
+      "fromMs": 3640,
+      "toMs": 3860,
+      "dtwMs": 4320,
+      "p": 0.969662
+    },
+    {
+      "text": ".",
+      "fromMs": 3860,
+      "toMs": 4080,
+      "dtwMs": 4680,
+      "p": 0.999504
+    },
+    {
+      "text": " Hoy",
+      "fromMs": 4380,
+      "toMs": 4380,
+      "dtwMs": 4820,
+      "p": 0.997221
+    },
+    {
+      "text": " con",
+      "fromMs": 4390,
+      "toMs": 4480,
+      "dtwMs": 5060,
+      "p": 0.913283
+    },
+    {
+      "text": " un",
+      "fromMs": 4480,
+      "toMs": 4610,
+      "dtwMs": 5180,
+      "p": 0.307725
+    },
+    {
+      "text": " Dani",
+      "fromMs": 4610,
+      "toMs": 4880,
+      "dtwMs": 5360,
+      "p": 0.383914
+    },
+    {
+      "text": " River",
+      "fromMs": 4880,
+      "toMs": 5220,
+      "dtwMs": 5700,
+      "p": 0.427971
+    },
+    {
+      "text": " también",
+      "fromMs": 5220,
+      "toMs": 5700,
+      "dtwMs": 5940,
+      "p": 0.983524
+    },
+    {
+      "text": ".",
+      "fromMs": 5700,
+      "toMs": 5960,
+      "dtwMs": 6100,
+      "p": 0.999863
+    },
+    {
+      "text": " No",
+      "fromMs": 6090,
+      "toMs": 6270,
+      "dtwMs": 6180,
+      "p": 0.314814
+    },
+    {
+      "text": ",",
+      "fromMs": 6270,
+      "toMs": 6580,
+      "dtwMs": 7600,
+      "p": 0.989685
+    },
+    {
+      "text": " no",
+      "fromMs": 6580,
+      "toMs": 6890,
+      "dtwMs": 7720,
+      "p": 0.952061
+    },
+    {
+      "text": ",",
+      "fromMs": 6890,
+      "toMs": 7200,
+      "dtwMs": 7840,
+      "p": 0.982244
+    },
+    {
+      "text": " no",
+      "fromMs": 7200,
+      "toMs": 7510,
+      "dtwMs": 7980,
+      "p": 0.996535
+    },
+    {
+      "text": ".",
+      "fromMs": 7510,
+      "toMs": 8000,
+      "dtwMs": 7980,
+      "p": 0.995592
+    }
+  ]
+}

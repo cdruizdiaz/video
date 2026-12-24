@@ -1,0 +1,144 @@
+{
+  "archivo": "t02.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6866,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 760,
+      "texto": "A los tres"
+    },
+    {
+      "desdeMs": 760,
+      "hastaMs": 3020,
+      "texto": "Una, dos, tres"
+    },
+    {
+      "desdeMs": 3020,
+      "hastaMs": 4940,
+      "texto": "¡Familia, lo creo mucho!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " A",
+      "fromMs": 0,
+      "toMs": 90,
+      "dtwMs": 460,
+      "p": 0.481297
+    },
+    {
+      "text": " los",
+      "fromMs": 90,
+      "toMs": 210,
+      "dtwMs": 560,
+      "p": 0.423094
+    },
+    {
+      "text": " tres",
+      "fromMs": 420,
+      "toMs": 740,
+      "dtwMs": 720,
+      "p": 0.792359
+    },
+    {
+      "text": " Una",
+      "fromMs": 760,
+      "toMs": 2100,
+      "dtwMs": 2060,
+      "p": 0.853689
+    },
+    {
+      "text": ",",
+      "fromMs": 2100,
+      "toMs": 2250,
+      "dtwMs": 2280,
+      "p": 0.943999
+    },
+    {
+      "text": " dos",
+      "fromMs": 2510,
+      "toMs": 2510,
+      "dtwMs": 2500,
+      "p": 0.990745
+    },
+    {
+      "text": ",",
+      "fromMs": 2590,
+      "toMs": 2670,
+      "dtwMs": 2820,
+      "p": 0.9985
+    },
+    {
+      "text": " tres",
+      "fromMs": 2670,
+      "toMs": 2990,
+      "dtwMs": 2960,
+      "p": 0.999075
+    },
+    {
+      "text": " ¡",
+      "fromMs": 3020,
+      "toMs": 3100,
+      "dtwMs": 3140,
+      "p": 0.919517
+    },
+    {
+      "text": "F",
+      "fromMs": 3100,
+      "toMs": 3170,
+      "dtwMs": 3380,
+      "p": 0.990535
+    },
+    {
+      "text": "am",
+      "fromMs": 3170,
+      "toMs": 3280,
+      "dtwMs": 3540,
+      "p": 0.81471
+    },
+    {
+      "text": "ilia",
+      "fromMs": 3440,
+      "toMs": 3630,
+      "dtwMs": 3780,
+      "p": 0.877406
+    },
+    {
+      "text": ",",
+      "fromMs": 3630,
+      "toMs": 3750,
+      "dtwMs": 3920,
+      "p": 0.624291
+    },
+    {
+      "text": " lo",
+      "fromMs": 3780,
+      "toMs": 3810,
+      "dtwMs": 4040,
+      "p": 0.986448
+    },
+    {
+      "text": " creo",
+      "fromMs": 3930,
+      "toMs": 4260,
+      "dtwMs": 4300,
+      "p": 0.804843
+    },
+    {
+      "text": " mucho",
+      "fromMs": 4260,
+      "toMs": 4580,
+      "dtwMs": 4920,
+      "p": 0.995978
+    },
+    {
+      "text": "!",
+      "fromMs": 4850,
+      "toMs": 4940,
+      "dtwMs": 4920,
+      "p": 0.999846
+    }
+  ]
+}

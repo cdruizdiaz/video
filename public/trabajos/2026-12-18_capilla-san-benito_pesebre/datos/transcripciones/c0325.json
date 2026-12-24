@@ -1,0 +1,176 @@
+{
+  "archivo": "c0325.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5280,
+      "texto": "Sonriendo, sonriendo, sonriendo. A ver esa sonrisa, ¡qué lindo!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Son",
+      "fromMs": 10,
+      "toMs": 460,
+      "dtwMs": 1120,
+      "p": 0.754473
+    },
+    {
+      "text": "ri",
+      "fromMs": 460,
+      "toMs": 770,
+      "dtwMs": 1220,
+      "p": 0.998685
+    },
+    {
+      "text": "endo",
+      "fromMs": 790,
+      "toMs": 1400,
+      "dtwMs": 1420,
+      "p": 0.999746
+    },
+    {
+      "text": ",",
+      "fromMs": 1400,
+      "toMs": 1480,
+      "dtwMs": 1500,
+      "p": 0.873412
+    },
+    {
+      "text": " son",
+      "fromMs": 1540,
+      "toMs": 1690,
+      "dtwMs": 1680,
+      "p": 0.985225
+    },
+    {
+      "text": "ri",
+      "fromMs": 1690,
+      "toMs": 1800,
+      "dtwMs": 1820,
+      "p": 0.999529
+    },
+    {
+      "text": "endo",
+      "fromMs": 1800,
+      "toMs": 2060,
+      "dtwMs": 2060,
+      "p": 0.999838
+    },
+    {
+      "text": ",",
+      "fromMs": 2060,
+      "toMs": 2180,
+      "dtwMs": 2080,
+      "p": 0.895809
+    },
+    {
+      "text": " son",
+      "fromMs": 2180,
+      "toMs": 2370,
+      "dtwMs": 2300,
+      "p": 0.985128
+    },
+    {
+      "text": "ri",
+      "fromMs": 2370,
+      "toMs": 2490,
+      "dtwMs": 2420,
+      "p": 0.999342
+    },
+    {
+      "text": "endo",
+      "fromMs": 2490,
+      "toMs": 2760,
+      "dtwMs": 2740,
+      "p": 0.999912
+    },
+    {
+      "text": ".",
+      "fromMs": 2760,
+      "toMs": 3000,
+      "dtwMs": 3040,
+      "p": 0.420346
+    },
+    {
+      "text": " A",
+      "fromMs": 3000,
+      "toMs": 3080,
+      "dtwMs": 3140,
+      "p": 0.562514
+    },
+    {
+      "text": " ver",
+      "fromMs": 3080,
+      "toMs": 3320,
+      "dtwMs": 3340,
+      "p": 0.99887
+    },
+    {
+      "text": " esa",
+      "fromMs": 3320,
+      "toMs": 3560,
+      "dtwMs": 3560,
+      "p": 0.737234
+    },
+    {
+      "text": " son",
+      "fromMs": 3560,
+      "toMs": 3800,
+      "dtwMs": 3860,
+      "p": 0.997392
+    },
+    {
+      "text": "r",
+      "fromMs": 3800,
+      "toMs": 3870,
+      "dtwMs": 3960,
+      "p": 0.9993
+    },
+    {
+      "text": "isa",
+      "fromMs": 3880,
+      "toMs": 4110,
+      "dtwMs": 4180,
+      "p": 0.999918
+    },
+    {
+      "text": ",",
+      "fromMs": 4120,
+      "toMs": 4270,
+      "dtwMs": 4300,
+      "p": 0.498956
+    },
+    {
+      "text": " ¡",
+      "fromMs": 4280,
+      "toMs": 4360,
+      "dtwMs": 4400,
+      "p": 0.140789
+    },
+    {
+      "text": "qué",
+      "fromMs": 4360,
+      "toMs": 4600,
+      "dtwMs": 4400,
+      "p": 0.911238
+    },
+    {
+      "text": " lindo",
+      "fromMs": 4600,
+      "toMs": 5000,
+      "dtwMs": 5260,
+      "p": 0.774054
+    },
+    {
+      "text": "!",
+      "fromMs": 5000,
+      "toMs": 5280,
+      "dtwMs": 5260,
+      "p": 0.998616
+    }
+  ]
+}

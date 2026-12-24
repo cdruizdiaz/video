@@ -92,7 +92,7 @@ export type PistaDocba = {
   saleS?: number; // fundido de salida
 };
 export type SubtituloDocba = { texto: string; inicioS: number; finS: number };
-export type RotuloDocba = { texto: string; inicioS: number; finS: number; x?: number; y?: number; centroY?: number; tam?: number; interlineado?: number; ene?: number }; // ene: grosor extra (px de trazo) solo para la virgulilla de la ñ, que en Gabriella es muy fina. x, y: posición fija (px del centro y de la base del texto); sin ellas sigue la cabeza. centroY: centro vertical fijo del bloque (para frases de 1 y 2 renglones, un salto de línea en el texto separa renglones); tam: tamaño fijo en px
+export type RotuloDocba = { texto: string; inicioS: number; finS: number; x?: number; y?: number; centroY?: number; tam?: number; interlineado?: number; ene?: number; estilo?: "subtitulo" }; // estilo "subtitulo": misma letra que los subtítulos (Plex Condensed blanca con sombra) en la posición del rótulo // ene: grosor extra (px de trazo) solo para la virgulilla de la ñ, que en Gabriella es muy fina. x, y: posición fija (px del centro y de la base del texto); sin ellas sigue la cabeza. centroY: centro vertical fijo del bloque (para frases de 1 y 2 renglones, un salto de línea en el texto separa renglones); tam: tamaño fijo en px
 // Seguimiento de la cabeza (cabeza.py): un valor por cuadro desde inicioS (segundo del reel donde arranca el dato)
 export type CabezaDocba = { inicioS: number; fps: number; x: number[]; top: number[] };
 export type ReelDocbaProps = {
@@ -220,14 +220,12 @@ const Rotulo: React.FC<{ r: RotuloDocba; tam: number; desde: number; cabeza?: Ca
           transform: r.centroY !== undefined ? "translate(-50%, -50%)" : "translate(-50%, -100%)",
           whiteSpace: "pre",
           textAlign: "center",
-          fontFamily: DOCBA_GABRIELLA,
-          fontWeight: 400,
-          fontSize: tam,
-          lineHeight: r.interlineado ?? 1.02,
-          color: DOCBA_NARANJA,
+          ...(r.estilo === "subtitulo"
+            ? { fontFamily: DOCBA_PLEX_COND, fontWeight: SUBT_PESO, fontSize: r.tam ?? SUBT_TAMANO, lineHeight: r.interlineado ?? 1.18, color: "#ffffff", textShadow: SUBT_SOMBRA }
+            : { fontFamily: DOCBA_GABRIELLA, fontWeight: 400, fontSize: tam, lineHeight: r.interlineado ?? 1.02, color: DOCBA_NARANJA }),
         }}
       >
-        {r.ene ? <TextoConEne texto={r.texto} trazo={r.ene} /> : r.texto}
+        {r.ene && r.estilo !== "subtitulo" ? <TextoConEne texto={r.texto} trazo={r.ene} /> : r.texto}
       </div>
     </AbsoluteFill>
   );

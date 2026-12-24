@@ -1,0 +1,60 @@
+{
+ "texto": "¡Acompáñenme a doblar mil cajitas! no mil pero ponele ponele mil",
+ "palabras": [
+  {
+   "palabra": "¡Acompáñenme",
+   "ini": 127.22,
+   "fin": 127.7
+  },
+  {
+   "palabra": "a",
+   "ini": 127.76,
+   "fin": 127.8
+  },
+  {
+   "palabra": "doblar",
+   "ini": 127.84,
+   "fin": 128.14
+  },
+  {
+   "palabra": "mil",
+   "ini": 128.46,
+   "fin": 128.6
+  },
+  {
+   "palabra": "cajitas!",
+   "ini": 128.66,
+   "fin": 129.22
+  },
+  {
+   "palabra": "no",
+   "ini": 132.66,
+   "fin": 132.72
+  },
+  {
+   "palabra": "mil",
+   "ini": 132.86,
+   "fin": 133.06
+  },
+  {
+   "palabra": "pero",
+   "ini": 133.18,
+   "fin": 133.34
+  },
+  {
+   "palabra": "ponele",
+   "ini": 135.36,
+   "fin": 135.72
+  },
+  {
+   "palabra": "ponele",
+   "ini": 137.16,
+   "fin": 137.54
+  },
+  {
+   "palabra": "mil",
+   "ini": 137.62,
+   "fin": 141.48
+  }
+ ]
+}

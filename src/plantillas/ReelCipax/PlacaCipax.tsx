@@ -8,12 +8,23 @@ import {
   CIPAX_EASE,
   CIPAX_MENTA,
   CIPAX_MONTSERRAT,
+  CIPAX_OSCURO,
   CIPAX_SALIDA,
+  CIPAX_TURQUESA,
   CIPAX_VIOLETA,
   LOGO_CIPAX,
 } from "../../marcas/cipax/marca";
 import { FONDO_PLACA } from "./Transiciones";
-import { ALTO_SOBRE_ANCHO, CAJA_LOGO, COLORES_SOBRE_OSCURO, RUTAS_LOGO, SvgLogo } from "./LogoCipax";
+import { ALTO_SOBRE_ANCHO, CAJA_LOGO, COLORES_SOBRE_CLARO, COLORES_SOBRE_OSCURO, RUTAS_LOGO, SvgLogo } from "./LogoCipax";
+
+// Tema: "oscuro" (el del reel: degradado azul→oscuro, logo blanco + azul) o "claro" (fondo blanco, logo oscuro + azul,
+// versión clara del manual). Misma animación en los dos.
+export type TemaPlaca = "oscuro" | "claro";
+const FONDO_CLARO = "linear-gradient(172deg, #FFFFFF 0%, #F6F8FF 45%, #EEF3FF 100%)";
+const TEMAS = {
+  oscuro: { fondo: FONDO_PLACA, manchas: ["#6E9BFF", CIPAX_VIOLETA, CIPAX_MENTA], alfas: [0.55, 0.32, 0.18], trama: "brightness(0) invert(1)", tramaAlfa: 0.07, grilla: "#FFFFFF", grillaAlfa: 0.22, nucleo: "#FFFFFF", logo: COLORES_SOBRE_OSCURO, lema: "#FFFFFF" },
+  claro: { fondo: FONDO_CLARO, manchas: ["#8FB2FF", CIPAX_VIOLETA, CIPAX_TURQUESA], alfas: [0.32, 0.12, 0.14], trama: "brightness(0)", tramaAlfa: 0.045, grilla: CIPAX_AZUL, grillaAlfa: 0.16, nucleo: CIPAX_AZUL, logo: COLORES_SOBRE_CLARO, lema: CIPAX_OSCURO },
+};
 
 // ---------- Constantes de animación (cuadros desde el inicio de la placa) ----------
 const W = 1080;
@@ -36,7 +47,7 @@ const LEMA = [78, 98];
 const ROMBO = LOGO_CIPAX.rombo.caja;
 const p01 = (f: number, r: number[], ease: (x: number) => number = CIPAX_EASE) => ease(interpolate(f, r, [0, 1], clamp));
 
-const Fondo: React.FC<{ frame: number }> = ({ frame }) => {
+const Fondo: React.FC<{ frame: number; t: (typeof TEMAS)[TemaPlaca] }> = ({ frame, t }) => {
   const brillos = interpolate(frame, [0, 14], [0, 1], clamp); // el panel de la transición llega sin brillos: entran suave
   const s = frame / 30;
   const mancha = (color: string, x: number, y: number, r: number, a: number) => (
@@ -55,10 +66,10 @@ const Fondo: React.FC<{ frame: number }> = ({ frame }) => {
     />
   );
   return (
-    <AbsoluteFill style={{ background: FONDO_PLACA, overflow: "hidden" }}>
-      {mancha("#6E9BFF", 260 + 90 * Math.sin(s * 0.9), 260 + 60 * Math.cos(s * 0.7), 360, 0.55)}
-      {mancha(CIPAX_VIOLETA, 880 + 70 * Math.cos(s * 0.8), 1250 + 90 * Math.sin(s * 0.6), 300, 0.32)}
-      {mancha(CIPAX_MENTA, 300 + 80 * Math.sin(s * 0.5 + 1), 1650 + 50 * Math.cos(s * 0.9), 260, 0.18)}
+    <AbsoluteFill style={{ background: t.fondo, overflow: "hidden" }}>
+      {mancha(t.manchas[0], 260 + 90 * Math.sin(s * 0.9), 260 + 60 * Math.cos(s * 0.7), 360, t.alfas[0])}
+      {mancha(t.manchas[1], 880 + 70 * Math.cos(s * 0.8), 1250 + 90 * Math.sin(s * 0.6), 300, t.alfas[1])}
+      {mancha(t.manchas[2], 300 + 80 * Math.sin(s * 0.5 + 1), 1650 + 50 * Math.cos(s * 0.9), 260, t.alfas[2])}
       <Img
         src={staticFile("marcas/cipax/trama.png")}
         style={{
@@ -66,8 +77,8 @@ const Fondo: React.FC<{ frame: number }> = ({ frame }) => {
           width: 2400,
           left: -660 - frame * 0.6,
           top: 1180 - frame * 0.35,
-          opacity: 0.07,
-          filter: "brightness(0) invert(1)",
+          opacity: t.tramaAlfa,
+          filter: t.trama,
           transform: "rotate(-18deg)",
         }}
       />
@@ -75,8 +86,9 @@ const Fondo: React.FC<{ frame: number }> = ({ frame }) => {
   );
 };
 
-export const PlacaCipax: React.FC<{ lema?: string }> = ({ lema = "DIGITAL SOLUTIONS" }) => {
+export const PlacaCipax: React.FC<{ lema?: string; tema?: TemaPlaca }> = ({ lema = "DIGITAL SOLUTIONS", tema = "oscuro" }) => {
   const frame = useCurrentFrame();
+  const t = TEMAS[tema];
   const k = LOGO_ANCHO / (CAJA_LOGO.x1 - CAJA_LOGO.x0);
   const altoLogo = LOGO_ANCHO * ALTO_SOBRE_ANCHO;
   const izq = (W - LOGO_ANCHO) / 2;
@@ -122,16 +134,16 @@ export const PlacaCipax: React.FC<{ lema?: string }> = ({ lema = "DIGITAL SOLUTI
 
   return (
     <AbsoluteFill>
-      <Fondo frame={frame} />
+      <Fondo frame={frame} t={t} />
       {/* grilla fina */}
-      <AbsoluteFill style={{ opacity: 0.22 * grillaSale }}>
+      <AbsoluteFill style={{ opacity: t.grillaAlfa * grillaSale }}>
         <svg width={W} height={H}>
           {Array.from({ length: Math.ceil(W / GRILLA_PASO) + 1 }, (_, i) => (
-            <line key={`v${i}`} x1={i * GRILLA_PASO + 12} x2={i * GRILLA_PASO + 12} y1={LOGO_Y - 380 * grillaEntra} y2={LOGO_Y + 380 * grillaEntra} stroke="#FFFFFF" strokeWidth={1} />
+            <line key={`v${i}`} x1={i * GRILLA_PASO + 12} x2={i * GRILLA_PASO + 12} y1={LOGO_Y - 380 * grillaEntra} y2={LOGO_Y + 380 * grillaEntra} stroke={t.grilla} strokeWidth={1} />
           ))}
           {Array.from({ length: 13 }, (_, j) => {
             const y = LOGO_Y + (j - 6) * GRILLA_PASO;
-            return Math.abs(y - LOGO_Y) <= 380 * grillaEntra ? <line key={`h${j}`} x1={60} x2={W - 60} y1={y} y2={y} stroke="#FFFFFF" strokeWidth={1} /> : null;
+            return Math.abs(y - LOGO_Y) <= 380 * grillaEntra ? <line key={`h${j}`} x1={60} x2={W - 60} y1={y} y2={y} stroke={t.grilla} strokeWidth={1} /> : null;
           })}
         </svg>
       </AbsoluteFill>
@@ -145,7 +157,7 @@ export const PlacaCipax: React.FC<{ lema?: string }> = ({ lema = "DIGITAL SOLUTI
             width: anchoLinea,
             height: altoLinea,
             borderRadius: altoLinea / 2,
-            background: linea > 0.3 ? `linear-gradient(90deg, rgba(16,255,203,0) 0%, ${CIPAX_MENTA} 30%, #FFFFFF 50%, ${CIPAX_MENTA} 70%, rgba(16,255,203,0) 100%)` : "#FFFFFF",
+            background: linea > 0.3 ? `linear-gradient(90deg, rgba(16,255,203,0) 0%, ${tema === "claro" ? CIPAX_TURQUESA : CIPAX_MENTA} 30%, ${t.nucleo} 50%, ${tema === "claro" ? CIPAX_TURQUESA : CIPAX_MENTA} 70%, rgba(16,255,203,0) 100%)` : t.nucleo,
             boxShadow: linea > 0.3 ? `0 0 26px ${CIPAX_MENTA}` : `0 0 24px ${CIPAX_AZUL}, 0 0 8px #FFFFFF`,
             transform: linea < 0.3 ? "rotate(45deg)" : undefined,
             opacity: finLinea,
@@ -156,7 +168,7 @@ export const PlacaCipax: React.FC<{ lema?: string }> = ({ lema = "DIGITAL SOLUTI
       <div style={{ position: "absolute", left: izq, top: arriba }}>
         <SvgLogo
           ancho={LOGO_ANCHO}
-          colores={COLORES_SOBRE_OSCURO}
+          colores={t.logo}
           idUnico="placa"
           mascaraLetras
           iso={(i) => (frame < ISO_ENTRA[0] + i * 3 ? null : iso(i))}
@@ -219,7 +231,7 @@ export const PlacaCipax: React.FC<{ lema?: string }> = ({ lema = "DIGITAL SOLUTI
           fontWeight: 500,
           fontSize: 34,
           letterSpacing: `${0.62 - 0.2 * lemaE}em`,
-          color: "#FFFFFF",
+          color: t.lema,
           opacity: 0.88 * lemaE,
           transform: `translateY(${(1 - lemaE) * 24}px)`,
         }}

@@ -1,0 +1,120 @@
+{
+  "archivo": "IMG_0250.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3517,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3520,
+      "texto": "no teníamos que hacerlo, hicimos más con las otras, creo."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " no",
+      "fromMs": 0,
+      "toMs": 200,
+      "dtwMs": 1180,
+      "p": 0.0384073
+    },
+    {
+      "text": " ten",
+      "fromMs": 200,
+      "toMs": 500,
+      "dtwMs": 1380,
+      "p": 0.873365
+    },
+    {
+      "text": "íamos",
+      "fromMs": 500,
+      "toMs": 960,
+      "dtwMs": 1540,
+      "p": 0.866503
+    },
+    {
+      "text": " que",
+      "fromMs": 980,
+      "toMs": 1290,
+      "dtwMs": 1680,
+      "p": 0.895184
+    },
+    {
+      "text": " hacerlo",
+      "fromMs": 1290,
+      "toMs": 2000,
+      "dtwMs": 2000,
+      "p": 0.351665
+    },
+    {
+      "text": ",",
+      "fromMs": 2020,
+      "toMs": 2130,
+      "dtwMs": 2160,
+      "p": 0.551134
+    },
+    {
+      "text": " hic",
+      "fromMs": 2140,
+      "toMs": 2320,
+      "dtwMs": 2200,
+      "p": 0.541382
+    },
+    {
+      "text": "imos",
+      "fromMs": 2320,
+      "toMs": 2460,
+      "dtwMs": 2300,
+      "p": 0.998852
+    },
+    {
+      "text": " más",
+      "fromMs": 2570,
+      "toMs": 2760,
+      "dtwMs": 2480,
+      "p": 0.86231
+    },
+    {
+      "text": " con",
+      "fromMs": 2760,
+      "toMs": 2960,
+      "dtwMs": 2640,
+      "p": 0.973282
+    },
+    {
+      "text": " las",
+      "fromMs": 2960,
+      "toMs": 3150,
+      "dtwMs": 2760,
+      "p": 0.94799
+    },
+    {
+      "text": " otras",
+      "fromMs": 3150,
+      "toMs": 3460,
+      "dtwMs": 2980,
+      "p": 0.964014
+    },
+    {
+      "text": ",",
+      "fromMs": 3510,
+      "toMs": 3510,
+      "dtwMs": 3120,
+      "p": 0.436617
+    },
+    {
+      "text": " creo",
+      "fromMs": 3510,
+      "toMs": 3510,
+      "dtwMs": 3340,
+      "p": 0.740959
+    },
+    {
+      "text": ".",
+      "fromMs": 3510,
+      "toMs": 3510,
+      "dtwMs": 3480,
+      "p": 0.662328
+    }
+  ]
+}

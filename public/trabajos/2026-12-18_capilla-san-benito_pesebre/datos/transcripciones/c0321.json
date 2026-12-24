@@ -1,0 +1,388 @@
+{
+  "archivo": "c0321.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13015,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1420,
+      "texto": "Yo traje oro."
+    },
+    {
+      "desdeMs": 1560,
+      "hastaMs": 2920,
+      "texto": "Más fuerte porque hay mucho ruido."
+    },
+    {
+      "desdeMs": 3180,
+      "hastaMs": 4280,
+      "texto": "Yo traje oro."
+    },
+    {
+      "desdeMs": 4280,
+      "hastaMs": 5980,
+      "texto": "No, para mí, no me grito, dale."
+    },
+    {
+      "desdeMs": 6440,
+      "hastaMs": 7520,
+      "texto": "Yo traje oro."
+    },
+    {
+      "desdeMs": 8520,
+      "hastaMs": 10020,
+      "texto": "Yo traje ancillo."
+    },
+    {
+      "desdeMs": 10620,
+      "hastaMs": 11660,
+      "texto": "Yo traje tira."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Yo",
+      "fromMs": 10,
+      "toMs": 210,
+      "dtwMs": 620,
+      "p": 0.560618
+    },
+    {
+      "text": " tra",
+      "fromMs": 210,
+      "toMs": 530,
+      "dtwMs": 820,
+      "p": 0.99795
+    },
+    {
+      "text": "je",
+      "fromMs": 530,
+      "toMs": 740,
+      "dtwMs": 1040,
+      "p": 0.996109
+    },
+    {
+      "text": " oro",
+      "fromMs": 740,
+      "toMs": 1060,
+      "dtwMs": 1420,
+      "p": 0.991497
+    },
+    {
+      "text": ".",
+      "fromMs": 1060,
+      "toMs": 1420,
+      "dtwMs": 1520,
+      "p": 0.767272
+    },
+    {
+      "text": " M",
+      "fromMs": 1560,
+      "toMs": 1560,
+      "dtwMs": 1740,
+      "p": 0.993794
+    },
+    {
+      "text": "ás",
+      "fromMs": 1560,
+      "toMs": 1560,
+      "dtwMs": 1800,
+      "p": 0.999371
+    },
+    {
+      "text": " fuerte",
+      "fromMs": 1570,
+      "toMs": 1840,
+      "dtwMs": 2060,
+      "p": 0.999504
+    },
+    {
+      "text": " porque",
+      "fromMs": 1840,
+      "toMs": 2130,
+      "dtwMs": 2200,
+      "p": 0.987602
+    },
+    {
+      "text": " hay",
+      "fromMs": 2130,
+      "toMs": 2270,
+      "dtwMs": 2320,
+      "p": 0.98901
+    },
+    {
+      "text": " mucho",
+      "fromMs": 2270,
+      "toMs": 2510,
+      "dtwMs": 2540,
+      "p": 0.966542
+    },
+    {
+      "text": " ru",
+      "fromMs": 2510,
+      "toMs": 2600,
+      "dtwMs": 2760,
+      "p": 0.99955
+    },
+    {
+      "text": "ido",
+      "fromMs": 2600,
+      "toMs": 2740,
+      "dtwMs": 2900,
+      "p": 0.998746
+    },
+    {
+      "text": ".",
+      "fromMs": 2740,
+      "toMs": 2920,
+      "dtwMs": 3260,
+      "p": 0.991408
+    },
+    {
+      "text": " Yo",
+      "fromMs": 3180,
+      "toMs": 3180,
+      "dtwMs": 3660,
+      "p": 0.750254
+    },
+    {
+      "text": " tra",
+      "fromMs": 3190,
+      "toMs": 3430,
+      "dtwMs": 3920,
+      "p": 0.999811
+    },
+    {
+      "text": "je",
+      "fromMs": 3430,
+      "toMs": 3630,
+      "dtwMs": 4140,
+      "p": 0.999908
+    },
+    {
+      "text": " oro",
+      "fromMs": 3630,
+      "toMs": 3940,
+      "dtwMs": 4300,
+      "p": 0.999834
+    },
+    {
+      "text": ".",
+      "fromMs": 3940,
+      "toMs": 4280,
+      "dtwMs": 4300,
+      "p": 0.995879
+    },
+    {
+      "text": " No",
+      "fromMs": 4290,
+      "toMs": 4390,
+      "dtwMs": 4440,
+      "p": 0.861222
+    },
+    {
+      "text": ",",
+      "fromMs": 4390,
+      "toMs": 4500,
+      "dtwMs": 4640,
+      "p": 0.977077
+    },
+    {
+      "text": " para",
+      "fromMs": 4500,
+      "toMs": 4710,
+      "dtwMs": 4740,
+      "p": 0.338336
+    },
+    {
+      "text": " mí",
+      "fromMs": 4720,
+      "toMs": 4830,
+      "dtwMs": 5060,
+      "p": 0.288204
+    },
+    {
+      "text": ",",
+      "fromMs": 4830,
+      "toMs": 4930,
+      "dtwMs": 5200,
+      "p": 0.650479
+    },
+    {
+      "text": " no",
+      "fromMs": 4950,
+      "toMs": 5050,
+      "dtwMs": 5260,
+      "p": 0.963972
+    },
+    {
+      "text": " me",
+      "fromMs": 5050,
+      "toMs": 5160,
+      "dtwMs": 5380,
+      "p": 0.950481
+    },
+    {
+      "text": " gr",
+      "fromMs": 5160,
+      "toMs": 5270,
+      "dtwMs": 5560,
+      "p": 0.477467
+    },
+    {
+      "text": "ito",
+      "fromMs": 5270,
+      "toMs": 5430,
+      "dtwMs": 5640,
+      "p": 0.652834
+    },
+    {
+      "text": ",",
+      "fromMs": 5430,
+      "toMs": 5540,
+      "dtwMs": 5780,
+      "p": 0.294817
+    },
+    {
+      "text": " dale",
+      "fromMs": 5540,
+      "toMs": 5760,
+      "dtwMs": 5960,
+      "p": 0.991828
+    },
+    {
+      "text": ".",
+      "fromMs": 5760,
+      "toMs": 5980,
+      "dtwMs": 6380,
+      "p": 0.999979
+    },
+    {
+      "text": " Yo",
+      "fromMs": 6440,
+      "toMs": 6440,
+      "dtwMs": 6640,
+      "p": 0.999878
+    },
+    {
+      "text": " tra",
+      "fromMs": 6450,
+      "toMs": 6560,
+      "dtwMs": 6900,
+      "p": 0.999973
+    },
+    {
+      "text": "je",
+      "fromMs": 6560,
+      "toMs": 6790,
+      "dtwMs": 7120,
+      "p": 0.999901
+    },
+    {
+      "text": " oro",
+      "fromMs": 6790,
+      "toMs": 7140,
+      "dtwMs": 7520,
+      "p": 0.999922
+    },
+    {
+      "text": ".",
+      "fromMs": 7140,
+      "toMs": 7520,
+      "dtwMs": 8280,
+      "p": 0.998609
+    },
+    {
+      "text": " Yo",
+      "fromMs": 8520,
+      "toMs": 8520,
+      "dtwMs": 8820,
+      "p": 0.927914
+    },
+    {
+      "text": " tra",
+      "fromMs": 8520,
+      "toMs": 8520,
+      "dtwMs": 8940,
+      "p": 0.999823
+    },
+    {
+      "text": "je",
+      "fromMs": 8530,
+      "toMs": 8540,
+      "dtwMs": 9100,
+      "p": 0.999497
+    },
+    {
+      "text": " an",
+      "fromMs": 8540,
+      "toMs": 8830,
+      "dtwMs": 9400,
+      "p": 0.103961
+    },
+    {
+      "text": "cill",
+      "fromMs": 8830,
+      "toMs": 9410,
+      "dtwMs": 9660,
+      "p": 0.418396
+    },
+    {
+      "text": "o",
+      "fromMs": 9410,
+      "toMs": 9550,
+      "dtwMs": 10040,
+      "p": 0.905293
+    },
+    {
+      "text": ".",
+      "fromMs": 9550,
+      "toMs": 10020,
+      "dtwMs": 10360,
+      "p": 0.99979
+    },
+    {
+      "text": " Yo",
+      "fromMs": 10620,
+      "toMs": 10620,
+      "dtwMs": 10820,
+      "p": 0.999554
+    },
+    {
+      "text": " tra",
+      "fromMs": 10620,
+      "toMs": 10620,
+      "dtwMs": 11040,
+      "p": 0.999912
+    },
+    {
+      "text": "je",
+      "fromMs": 10630,
+      "toMs": 10830,
+      "dtwMs": 11240,
+      "p": 0.999937
+    },
+    {
+      "text": " t",
+      "fromMs": 10830,
+      "toMs": 10940,
+      "dtwMs": 11440,
+      "p": 0.313603
+    },
+    {
+      "text": "ira",
+      "fromMs": 10940,
+      "toMs": 11290,
+      "dtwMs": 11640,
+      "p": 0.391824
+    },
+    {
+      "text": ".",
+      "fromMs": 11290,
+      "toMs": 11660,
+      "dtwMs": 11640,
+      "p": 0.933107
+    }
+  ]
+}

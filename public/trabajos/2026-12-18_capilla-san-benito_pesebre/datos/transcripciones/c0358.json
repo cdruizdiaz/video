@@ -1,0 +1,380 @@
+{
+  "archivo": "c0358.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 43045,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 20000,
+      "texto": "¡Todo bien me empecé yo, entre los astros que estás en su luz!"
+    },
+    {
+      "desdeMs": 20000,
+      "hastaMs": 29900,
+      "texto": "¡Viva tu sangre, dignito Jesús!"
+    },
+    {
+      "desdeMs": 29900,
+      "hastaMs": 40000,
+      "texto": "¡Viva tu sangre, dignito Jesús!"
+    },
+    {
+      "desdeMs": 40000,
+      "hastaMs": 43000,
+      "texto": "¡Viva tu sangre, dignito Jesús!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 470,
+      "dtwMs": 200,
+      "p": 0.0433429
+    },
+    {
+      "text": "T",
+      "fromMs": 470,
+      "toMs": 930,
+      "dtwMs": 2500,
+      "p": 0.593807
+    },
+    {
+      "text": "odo",
+      "fromMs": 930,
+      "toMs": 2330,
+      "dtwMs": 2980,
+      "p": 0.63941
+    },
+    {
+      "text": " bien",
+      "fromMs": 2330,
+      "toMs": 4210,
+      "dtwMs": 4980,
+      "p": 0.367646
+    },
+    {
+      "text": " me",
+      "fromMs": 4210,
+      "toMs": 5150,
+      "dtwMs": 6460,
+      "p": 0.313708
+    },
+    {
+      "text": " em",
+      "fromMs": 5150,
+      "toMs": 6080,
+      "dtwMs": 6460,
+      "p": 0.231419
+    },
+    {
+      "text": "pe",
+      "fromMs": 6090,
+      "toMs": 7020,
+      "dtwMs": 7100,
+      "p": 0.881135
+    },
+    {
+      "text": "cé",
+      "fromMs": 7020,
+      "toMs": 8000,
+      "dtwMs": 7800,
+      "p": 0.201865
+    },
+    {
+      "text": " yo",
+      "fromMs": 8000,
+      "toMs": 10000,
+      "dtwMs": 9220,
+      "p": 0.19258
+    },
+    {
+      "text": ",",
+      "fromMs": 10000,
+      "toMs": 10640,
+      "dtwMs": 10360,
+      "p": 0.13587
+    },
+    {
+      "text": " entre",
+      "fromMs": 10640,
+      "toMs": 12250,
+      "dtwMs": 11780,
+      "p": 0.733925
+    },
+    {
+      "text": " los",
+      "fromMs": 12250,
+      "toMs": 13210,
+      "dtwMs": 13640,
+      "p": 0.996531
+    },
+    {
+      "text": " ast",
+      "fromMs": 13210,
+      "toMs": 14170,
+      "dtwMs": 14160,
+      "p": 0.947827
+    },
+    {
+      "text": "ros",
+      "fromMs": 14170,
+      "toMs": 15130,
+      "dtwMs": 15160,
+      "p": 0.995478
+    },
+    {
+      "text": " que",
+      "fromMs": 15130,
+      "toMs": 16090,
+      "dtwMs": 15700,
+      "p": 0.994433
+    },
+    {
+      "text": " estás",
+      "fromMs": 16090,
+      "toMs": 17700,
+      "dtwMs": 17100,
+      "p": 0.700854
+    },
+    {
+      "text": " en",
+      "fromMs": 17700,
+      "toMs": 18340,
+      "dtwMs": 17800,
+      "p": 0.98163
+    },
+    {
+      "text": " su",
+      "fromMs": 18340,
+      "toMs": 18980,
+      "dtwMs": 18180,
+      "p": 0.936727
+    },
+    {
+      "text": " luz",
+      "fromMs": 18980,
+      "toMs": 20000,
+      "dtwMs": 19360,
+      "p": 0.671067
+    },
+    {
+      "text": "!",
+      "fromMs": 20000,
+      "toMs": 20000,
+      "dtwMs": 19980,
+      "p": 0.876075
+    },
+    {
+      "text": " ¡",
+      "fromMs": 20000,
+      "toMs": 20330,
+      "dtwMs": 21760,
+      "p": 0.472039
+    },
+    {
+      "text": "V",
+      "fromMs": 20330,
+      "toMs": 20650,
+      "dtwMs": 21880,
+      "p": 0.146112
+    },
+    {
+      "text": "iva",
+      "fromMs": 20650,
+      "toMs": 21630,
+      "dtwMs": 22520,
+      "p": 0.439999
+    },
+    {
+      "text": " tu",
+      "fromMs": 21630,
+      "toMs": 22290,
+      "dtwMs": 23300,
+      "p": 0.217712
+    },
+    {
+      "text": " sangre",
+      "fromMs": 22290,
+      "toMs": 24270,
+      "dtwMs": 24800,
+      "p": 0.558737
+    },
+    {
+      "text": ",",
+      "fromMs": 24270,
+      "toMs": 24920,
+      "dtwMs": 25620,
+      "p": 0.637688
+    },
+    {
+      "text": " dign",
+      "fromMs": 24920,
+      "toMs": 26240,
+      "dtwMs": 26320,
+      "p": 0.0734663
+    },
+    {
+      "text": "ito",
+      "fromMs": 26240,
+      "toMs": 27220,
+      "dtwMs": 27540,
+      "p": 0.608589
+    },
+    {
+      "text": " Jesús",
+      "fromMs": 27220,
+      "toMs": 28870,
+      "dtwMs": 28960,
+      "p": 0.974507
+    },
+    {
+      "text": "!",
+      "fromMs": 28870,
+      "toMs": 29900,
+      "dtwMs": 30820,
+      "p": 0.959721
+    },
+    {
+      "text": " ¡",
+      "fromMs": 29900,
+      "toMs": 30230,
+      "dtwMs": 30880,
+      "p": 0.959823
+    },
+    {
+      "text": "V",
+      "fromMs": 30230,
+      "toMs": 30560,
+      "dtwMs": 31500,
+      "p": 0.936343
+    },
+    {
+      "text": "iva",
+      "fromMs": 30560,
+      "toMs": 31560,
+      "dtwMs": 32700,
+      "p": 0.967913
+    },
+    {
+      "text": " tu",
+      "fromMs": 31560,
+      "toMs": 32230,
+      "dtwMs": 34140,
+      "p": 0.835609
+    },
+    {
+      "text": " sangre",
+      "fromMs": 32230,
+      "toMs": 34250,
+      "dtwMs": 34400,
+      "p": 0.965851
+    },
+    {
+      "text": ",",
+      "fromMs": 34250,
+      "toMs": 34920,
+      "dtwMs": 34400,
+      "p": 0.734689
+    },
+    {
+      "text": " dign",
+      "fromMs": 34920,
+      "toMs": 36260,
+      "dtwMs": 34400,
+      "p": 0.343135
+    },
+    {
+      "text": "ito",
+      "fromMs": 36260,
+      "toMs": 37260,
+      "dtwMs": 34420,
+      "p": 0.951786
+    },
+    {
+      "text": " Jesús",
+      "fromMs": 37260,
+      "toMs": 38940,
+      "dtwMs": 34420,
+      "p": 0.995596
+    },
+    {
+      "text": "!",
+      "fromMs": 38940,
+      "toMs": 40000,
+      "dtwMs": 34420,
+      "p": 0.973716
+    },
+    {
+      "text": " ¡",
+      "fromMs": 40010,
+      "toMs": 40100,
+      "dtwMs": 34440,
+      "p": 0.95614
+    },
+    {
+      "text": "V",
+      "fromMs": 40100,
+      "toMs": 40190,
+      "dtwMs": 34480,
+      "p": 0.948801
+    },
+    {
+      "text": "iva",
+      "fromMs": 40190,
+      "toMs": 40480,
+      "dtwMs": 34480,
+      "p": 0.99376
+    },
+    {
+      "text": " tu",
+      "fromMs": 40480,
+      "toMs": 40680,
+      "dtwMs": 34480,
+      "p": 0.973039
+    },
+    {
+      "text": " sangre",
+      "fromMs": 40680,
+      "toMs": 41280,
+      "dtwMs": 34560,
+      "p": 0.981455
+    },
+    {
+      "text": ",",
+      "fromMs": 41280,
+      "toMs": 41470,
+      "dtwMs": 36300,
+      "p": 0.847766
+    },
+    {
+      "text": " dign",
+      "fromMs": 41470,
+      "toMs": 41870,
+      "dtwMs": 36740,
+      "p": 0.758379
+    },
+    {
+      "text": "ito",
+      "fromMs": 41870,
+      "toMs": 42160,
+      "dtwMs": 36740,
+      "p": 0.949311
+    },
+    {
+      "text": " Jesús",
+      "fromMs": 42160,
+      "toMs": 42660,
+      "dtwMs": 40680,
+      "p": 0.993744
+    },
+    {
+      "text": "!",
+      "fromMs": 42660,
+      "toMs": 43000,
+      "dtwMs": 40900,
+      "p": 0.989395
+    }
+  ]
+}

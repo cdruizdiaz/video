@@ -1,0 +1,79 @@
+# Criterios de Animaná
+
+Leer **de entrada** en cada trabajo nuevo de Animaná y aplicar todo desde el primer borrador. Cada corrección nueva del cliente se suma acá, con fecha.
+
+## Lista de control de arranque
+- **Marca:**
+  - "**Animaná**" con mayúscula en subtítulos, rótulos y textos: es nombre propio. El logo sí va en minúscula, tal como es.
+  - Gotham Book para textos y subtítulos; Didot cursiva para destacar.
+  - Colores: taupe #8c8070, marrón #3d2b12 y hueso #efe9dc (`src/marcas/animana/marca.ts`).
+- **Subtítulos:**
+  - Gotham Book en tamaño sutil (40 px en 1080 de ancho), look de moda de lujo, sin cajas.
+  - Frases escritas a mano y sincronizadas con `scripts/alinear.py`.
+  - **A 460 px del borde inferior** o más (márgenes de seguridad de Instagram), con sombra marcada si el fondo es claro.
+- **Rótulos** ("| Nombre, cargo" y nombres de producto: "| Chal Amathilde"): abajo y por encima de los subtítulos, **sin placa de fondo** (la placa oscura se rechazó, 2026-11-17).
+- **Ortografía:** que el subtítulo diga lo que dice la persona. Whisper oye "tejería" donde se dice "**tejeduría**"; revisar las palabras de oficio (hilar, tejer, telares, tejeduría).
+- **Entrevistas horizontales:** **no agrandarlas a 9:16** (se pixelan).
+  - Van en su formato original, centradas, con dos fotos de producto de la misma estética (fondo crema) arriba y abajo (`marco` en `ReelAdriana`).
+  - Borrar el logo que traiga el video (`borrar_logo.py` del R1 de noviembre).
+  - El material de Adriana Marina tiene mucho contraste: bajarlo (`contrast(0.84) brightness(1.04)`).
+- **Zócalos y nombres:** **sin fondo de color**, con sombra. El de la persona va **dentro del video horizontal, en su margen inferior izquierdo con un poco de aire** (2026-11-17).
+- **Inserts:**
+  - **Variar.** Los de `Clientes/Animaná/Contenido` (paisajes nevados, vicuñas, artesanas con fibra, tejido a mano, telar manual) ya se usaron en muchos reels: preferir el material nuevo de `Videos documental` (JASIMANA*), `Tintes naturales` y `Chales`. Anotar en el `TRABAJO.md` cuáles se usaron.
+  - **Nada de cámara en mano movida** (hombre caminando con una llama: rechazado); preferir planos fijos.
+  - Cuando arrancan los productos, **solo fotos de producto** hasta el final (no intercalar inserts).
+  - El documental trae bandas negras: recortarlas en el proxy.
+  - Siempre sin sonido.
+  - Las cámaras Canon y Nikon vienen en rango completo (pasarlas a estándar); los iPhone, en HDR (pasarlos a SDR).
+- **Imagen de calidad (2026-11-17, R1):** el cliente rechazó el v1 porque "las imágenes la bajan".
+  - Entrevista a cámara solo lo justo para leer el zócalo (~3 s).
+  - Inserts del video `Noviembre/R1/pad_fatou_en_mode_argentine…` (tienda, productos de cerca, Adriana, paisajes y artesanos de Catamarca), **nunca la conductora**. Adriana se puede mostrar hablando aunque no coincida la boca.
+  - Fotos editoriales de Adriana (`Noviembre/R1/Adriana`).
+  - Inserts **que se entiendan**: artesanas trabajando, tintes, productos. Nada de personas sueltas a cámara (campesino, hombre de buzo) ni texturas sueltas muy de cerca (2026-11-17).
+  - La entrevista de Adriana en el perchero: ninguna corrección de color convenció (se seguía viendo verde). Va con su color original, sin filtro (R1 v2, 2026-11-17).
+  - Cortes secos entre tomas, sin barridos ni fundidos (los barridos se rechazaron, 2026-11-17).
+- **Música:** suave, tranquila y a la moda, por debajo de la voz (~17 dB), que sube en la placa. Usadas: Mixkit 351 "Slow Pop" (R1 noviembre), 371 "Cat Walk" (R3 borrador-a, rechazada); "Peaceful Biome" de thatlofishow (Pixabay, la eligió el cliente para el R3).
+- **Reels de fotos de producto (collage):** estilo de la referencia `Noviembre/R3/R4 Final Chal amathilde.mp4`: cortes secos al pulso, la foto nueva entra en franjas horizontales, foto entera en recuadro sobre un detalle; textos a máquina si el guion lo pide (`CollageChaguar` del R3 de noviembre), **sin sonido de máquina de escribir** (se probó en el R3 v1 y el cliente lo sacó). Las fotos del iPhone llegan en HEIC: ffmpeg las convierte.
+  - **Ritmo claro y elegante** ("cool pero elegante"): cortes secos parejos al golpe de la música (p. ej. cada 2 pulsos); nada de cortes muy rápidos ni de composiciones "dinámicas" (R3 noviembre, 2026-11-18).
+  - **Fotos siempre tal cual son:** nunca fondo liso ni foto desenfocada detrás.
+  - **Sí, divisiones en rectángulos** (el collage es eso; solo fotos fijas no alcanza): alternar foto entera con divisiones en 2, en 3 franjas, trío o trío invertido; **cada foto ocupa por completo su parte de la pantalla**, nada de "cuadrados al aire" (recuadros o cajas sueltas sobre otra foto: rechazados en el R3 borrador-d). Uniones lejos del texto (R3 borrador-e, 2026-11-18).
+  - **Imágenes en seco:** sin barridos ni fundidos. Las **franjas sí gustan, en algunas entradas** (no en todas): la foto siguiente asoma en recortes horizontales en un pulso y se completa entera en el golpe siguiente (R3 borrador-f, 2026-11-18). Las franjas no dejan tiras finitas de lo de abajo (el cliente marcó una "línea muy fina y rara"): bordes sobre las uniones. No todo como collage: alternar foto entera, división y franjas.
+  - **Primer texto sin entrada:** la primera palabra ya está en pantalla en el cuadro 0.
+  - **Música desde que cae el beat:** si el tema tiene intro, arrancar donde entra la batería.
+  - **Textos en el centro** de la pantalla, con las fotos acomodadas arriba y abajo dejando libre la banda central (R3 noviembre, 2026-11-18).
+  - **R2 noviembre (2026-11-20, v3): montaje con recortes como la referencia `R4 Final Chal amathilde`.** Cada foto entra **en seco**, entera o en **franjas horizontales** sobre la anterior; a veces se completa y a veces la tapa otra. Un cambio cada medio pulso: rápido, que no aburra (10 s si no se pide otra cosa). **Las imágenes no se animan** (ni barridos de entrada, ni zoom) y **nada de collages fijos de tres fotos**. Plantilla: `src/trabajos/2026-11-20_animana_r2-noviembre/MontajeRecortes.tsx`.
+  - **Variar los recortes** (R4 v2): no solo franjas arriba/abajo; también columnas, bloques, mitades y recuadros chicos con su propia foto, de distintos tamaños. Con voz en off y música lenta, un cambio por pulso (no cada medio pulso). El primer texto queda solo un momento antes de que entre la voz.
+  - **Primera imagen:** el sujeto mirando a cámara, natural y estético.
+  - **Textos en Gotham Book chico** (40 px), mayúsculas espaciadas, centrados, **blancos y lisos** (sin sombra ni velo); todos con entrada (fundido cerrando el espaciado), también el primero. Encuadrar para que no pisen caras ni caigan sobre blanco, y, si el texto no se despega, darle a la foto un poco más de profundidad **sin saturar** (cerca del original: la saturación extra se rechazó, R2 v5; `colorear.py` del R2 de noviembre). Con productos claros (manta crema, R4): en los tramos con texto, encuadrar para que la banda del texto caiga sobre una zona oscura (bosque, troncos) y que el producto entre en las franjas de arriba y abajo.
+  - **Lucir el producto al final** (v4): el último tramo, más largo, con el producto en fotos enteras sin recortes ni texto encima. Las franjas nunca ponen la cabeza de una foto sobre el cuerpo de otra.
+  - **Fotos oscuras: retocarlas** (subir sombras y medios sin quemar el cielo: `src/trabajos/2026-11-20_animana_r2-noviembre/retocar.py`).
+- **Placa final:** fondo hueso con el logo completo en taupe. **Solo el logo**, salvo que se pida otra cosa. **Entra por corte seco**, sin transición (2026-11-18).
+- **Cierre del texto:** respetar el tramo pedido, pero cortar en un final de frase. Si el cliente marca dónde termina ("hasta que dice…"), se corta ahí.
+
+## Historial
+- **2026-11-20 · r4-noviembre (Manta Dukallpa):** primera versión con el montaje de recortes del R2, voz en off de la entrevista (sin 00:48–01:43), subtítulos, Adriana solo al final, textos sobre zonas oscuras.
+- **2026-11-20 · r2-noviembre (Chaleco Tulipán):** (v2) collages que se forman con recortes, Gotham chico en mayúsculas, fotos oscuras aclaradas; (v3) sin animar las fotos ni collages de tres: recortes en seco como la referencia Chal Amathilde, 10 s, textos blancos lisos con entrada, primera foto mirando a cámara; (v4) 13 s con el producto solo al final, la foto a contraluz más clara.
+- **2026-10-27 · manta-dalma (Barcelona Design Week):**
+  - textos en Gotham chicos y centrados, con velo suave; "Barcelona Design Week" en Didot cursiva;
+  - más luz en las imágenes (gamma 0,78, sin sepia);
+  - placa en una línea;
+  - cortes al pulso de la música.
+- **2026-11-17 · r1-noviembre (entrevista a Adriana Marina):**
+  - Adriana centrada y con menos contraste;
+  - rótulo abajo con placa;
+  - "Animaná" con mayúscula;
+  - subtítulos más arriba por los márgenes de Instagram;
+  - "tejeduría";
+  - final en "nuestro cuerpo";
+  - más variedad de inserts;
+  - entrevista en su formato original entre dos fotos, sin logo;
+  - zócalo sin fondo;
+  - planos fijos;
+  - solo fotos de producto desde que arrancan los productos;
+  - (v1 rechazado) entrevista de 3 s e inserts del video de Fatou, sin la conductora; fotos de Adriana; cortes secos.
+- **2026-11-18 · r3-noviembre (collage chaguar):**
+  - más recortes y composición de rectángulos más dinámica;
+  - textos centrados en el medio de la pantalla, con las fotos acompañando;
+  - música elegida por el cliente ("Peaceful Biome", lofi suave);
+  - placa final sin transición;
+  - (borrador-c) ritmo parejo, fotos siempre tal cual (sin fondos lisos ni desenfocados), imágenes en seco, primera palabra sin entrada, música desde el beat.

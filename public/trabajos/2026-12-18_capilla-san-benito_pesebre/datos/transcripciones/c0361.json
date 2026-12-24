@@ -1,0 +1,95 @@
+{
+  "archivo": "c0361.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4505,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2900,
+      "texto": "que lindo cuando Jesús"
+    },
+    {
+      "desdeMs": 2900,
+      "hastaMs": 3540,
+      "texto": "y daño"
+    },
+    {
+      "desdeMs": 3540,
+      "hastaMs": 4380,
+      "texto": "matar a Él"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " que",
+      "fromMs": 10,
+      "toMs": 740,
+      "dtwMs": 1700,
+      "p": 0.381101
+    },
+    {
+      "text": " lindo",
+      "fromMs": 740,
+      "toMs": 1980,
+      "dtwMs": 1960,
+      "p": 0.994643
+    },
+    {
+      "text": " cuando",
+      "fromMs": 1980,
+      "toMs": 2260,
+      "dtwMs": 2220,
+      "p": 0.897297
+    },
+    {
+      "text": " Jesús",
+      "fromMs": 2260,
+      "toMs": 2900,
+      "dtwMs": 2760,
+      "p": 0.875358
+    },
+    {
+      "text": " y",
+      "fromMs": 2910,
+      "toMs": 3020,
+      "dtwMs": 3220,
+      "p": 0.350882
+    },
+    {
+      "text": " da",
+      "fromMs": 3020,
+      "toMs": 3270,
+      "dtwMs": 3320,
+      "p": 0.711056
+    },
+    {
+      "text": "ño",
+      "fromMs": 3270,
+      "toMs": 3540,
+      "dtwMs": 3520,
+      "p": 0.977178
+    },
+    {
+      "text": " matar",
+      "fromMs": 3550,
+      "toMs": 4020,
+      "dtwMs": 3900,
+      "p": 0.332546
+    },
+    {
+      "text": " a",
+      "fromMs": 4020,
+      "toMs": 4140,
+      "dtwMs": 4220,
+      "p": 0.630202
+    },
+    {
+      "text": " Él",
+      "fromMs": 4140,
+      "toMs": 4380,
+      "dtwMs": 4360,
+      "p": 0.430423
+    }
+  ]
+}

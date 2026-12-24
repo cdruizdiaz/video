@@ -1,0 +1,128 @@
+{
+  "archivo": "IMG_0236.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4783,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        761,
+        1959
+      ],
+      [
+        2710,
+        4783
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 761,
+      "hastaMs": 4783,
+      "texto": "hacemos un cuchar o una cucharadita, por ejemplo,"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " hacemos",
+      "fromMs": 1001,
+      "toMs": 1591,
+      "dtwMs": 1261,
+      "p": 0.99963
+    },
+    {
+      "text": " un",
+      "fromMs": 1591,
+      "toMs": 1811,
+      "dtwMs": 1959,
+      "p": 0.993849
+    },
+    {
+      "text": " c",
+      "fromMs": 1811,
+      "toMs": 1941,
+      "dtwMs": 2772,
+      "p": 0.889826
+    },
+    {
+      "text": "uchar",
+      "fromMs": 1941,
+      "toMs": 2982,
+      "dtwMs": 3092,
+      "p": 0.920003
+    },
+    {
+      "text": " o",
+      "fromMs": 2982,
+      "toMs": 3102,
+      "dtwMs": 3252,
+      "p": 0.854022
+    },
+    {
+      "text": " una",
+      "fromMs": 3102,
+      "toMs": 3442,
+      "dtwMs": 3412,
+      "p": 0.967918
+    },
+    {
+      "text": " c",
+      "fromMs": 3442,
+      "toMs": 3572,
+      "dtwMs": 3552,
+      "p": 0.978707
+    },
+    {
+      "text": "uchar",
+      "fromMs": 3572,
+      "toMs": 4162,
+      "dtwMs": 3712,
+      "p": 1
+    },
+    {
+      "text": "ad",
+      "fromMs": 4162,
+      "toMs": 4392,
+      "dtwMs": 3972,
+      "p": 0.764784
+    },
+    {
+      "text": "ita",
+      "fromMs": 4392,
+      "toMs": 4782,
+      "dtwMs": 4112,
+      "p": 0.999981
+    },
+    {
+      "text": ",",
+      "fromMs": 4783,
+      "toMs": 4783,
+      "dtwMs": 4112,
+      "p": 0.922629
+    },
+    {
+      "text": " por",
+      "fromMs": 4783,
+      "toMs": 4783,
+      "dtwMs": 4392,
+      "p": 0.770765
+    },
+    {
+      "text": " ejemplo",
+      "fromMs": 4783,
+      "toMs": 4783,
+      "dtwMs": 4392,
+      "p": 0.410826
+    },
+    {
+      "text": ",",
+      "fromMs": 4783,
+      "toMs": 4783,
+      "dtwMs": 4772,
+      "p": 0.539416
+    }
+  ]
+}

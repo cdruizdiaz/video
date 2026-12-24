@@ -1,0 +1,85 @@
+{
+  "archivo": "vc_00157.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5536,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5160,
+      "texto": "No, no, no, no, no."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " No",
+      "fromMs": 310,
+      "toMs": 4280,
+      "dtwMs": 4220,
+      "p": 0.126507
+    },
+    {
+      "text": ",",
+      "fromMs": 4280,
+      "toMs": 4450,
+      "dtwMs": 4340,
+      "p": 0.384766
+    },
+    {
+      "text": " no",
+      "fromMs": 4450,
+      "toMs": 4640,
+      "dtwMs": 4560,
+      "p": 0.807672
+    },
+    {
+      "text": ",",
+      "fromMs": 4640,
+      "toMs": 4700,
+      "dtwMs": 4840,
+      "p": 0.80445
+    },
+    {
+      "text": " no",
+      "fromMs": 4700,
+      "toMs": 4760,
+      "dtwMs": 4880,
+      "p": 0.986719
+    },
+    {
+      "text": ",",
+      "fromMs": 4760,
+      "toMs": 4820,
+      "dtwMs": 4880,
+      "p": 0.667938
+    },
+    {
+      "text": " no",
+      "fromMs": 4820,
+      "toMs": 4880,
+      "dtwMs": 5120,
+      "p": 0.982977
+    },
+    {
+      "text": ",",
+      "fromMs": 4880,
+      "toMs": 4940,
+      "dtwMs": 5120,
+      "p": 0.522993
+    },
+    {
+      "text": " no",
+      "fromMs": 4940,
+      "toMs": 5000,
+      "dtwMs": 5120,
+      "p": 0.974521
+    },
+    {
+      "text": ".",
+      "fromMs": 5000,
+      "toMs": 5160,
+      "dtwMs": 5120,
+      "p": 0.175941
+    }
+  ]
+}

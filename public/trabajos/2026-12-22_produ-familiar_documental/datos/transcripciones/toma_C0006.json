@@ -1,0 +1,2721 @@
+{
+  "archivo": "toma_C0006.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 127630,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 580,
+      "texto": "Dale, Cere."
+    },
+    {
+      "desdeMs": 1880,
+      "hastaMs": 3740,
+      "texto": "Ahora vamos a tomar tres."
+    },
+    {
+      "desdeMs": 3980,
+      "hastaMs": 6160,
+      "texto": "Hay que hacer todo de nuevo desde el principio."
+    },
+    {
+      "desdeMs": 6620,
+      "hastaMs": 8420,
+      "texto": "La tercera vencida, Raúl."
+    },
+    {
+      "desdeMs": 8760,
+      "hastaMs": 9480,
+      "texto": "Vamos, Raúl."
+    },
+    {
+      "desdeMs": 10280,
+      "hastaMs": 11560,
+      "texto": "Vamos, la lucha."
+    },
+    {
+      "desdeMs": 11760,
+      "hastaMs": 16680,
+      "texto": "Vamos, Lélida."
+    },
+    {
+      "desdeMs": 18720,
+      "hastaMs": 19400,
+      "texto": "Vamos, Chichi."
+    },
+    {
+      "desdeMs": 21240,
+      "hastaMs": 22560,
+      "texto": "Vamos, Daniela."
+    },
+    {
+      "desdeMs": 25800,
+      "hastaMs": 26780,
+      "texto": "Vamos, Gabriel."
+    },
+    {
+      "desdeMs": 28380,
+      "hastaMs": 31360,
+      "texto": "Vamos todos al lado, va bien, vamos, seguimos al lado."
+    },
+    {
+      "desdeMs": 31680,
+      "hastaMs": 32660,
+      "texto": "Vamos, Marcelo."
+    },
+    {
+      "desdeMs": 35180,
+      "hastaMs": 36260,
+      "texto": "Vamos, Carlos."
+    },
+    {
+      "desdeMs": 39640,
+      "hastaMs": 40160,
+      "texto": "Leticia."
+    },
+    {
+      "desdeMs": 41980,
+      "hastaMs": 42360,
+      "texto": "Dale."
+    },
+    {
+      "desdeMs": 44340,
+      "hastaMs": 46600,
+      "texto": "Listo, después de Leticia, para este costado."
+    },
+    {
+      "desdeMs": 47700,
+      "hastaMs": 48080,
+      "texto": "Bien, bien."
+    },
+    {
+      "desdeMs": 48260,
+      "hastaMs": 49220,
+      "texto": "Sigan para este costado."
+    },
+    {
+      "desdeMs": 51320,
+      "hastaMs": 54580,
+      "texto": "Al costado, bien al lado."
+    },
+    {
+      "desdeMs": 54580,
+      "hastaMs": 55680,
+      "texto": "Bien, perfecto."
+    },
+    {
+      "desdeMs": 56800,
+      "hastaMs": 57660,
+      "texto": "Ahí al lado, bien al lado."
+    },
+    {
+      "desdeMs": 58080,
+      "hastaMs": 58480,
+      "texto": "Belén."
+    },
+    {
+      "desdeMs": 60060,
+      "hastaMs": 60600,
+      "texto": "Adelante de Madrid."
+    },
+    {
+      "desdeMs": 60620,
+      "hastaMs": 62100,
+      "texto": "No, no, al lado, al lado, dije."
+    },
+    {
+      "desdeMs": 64240,
+      "hastaMs": 64680,
+      "texto": "Nicolás."
+    },
+    {
+      "desdeMs": 68100,
+      "hastaMs": 70640,
+      "texto": "Ahí en el medio está bien, perfecta, perfecta, perfecta."
+    },
+    {
+      "desdeMs": 72020,
+      "hastaMs": 73760,
+      "texto": "Al lado de ella, perfecta."
+    },
+    {
+      "desdeMs": 76100,
+      "hastaMs": 76500,
+      "texto": "Sofía."
+    },
+    {
+      "desdeMs": 77700,
+      "hastaMs": 79260,
+      "texto": "Abajo, abajo como el de azul."
+    },
+    {
+      "desdeMs": 82580,
+      "hastaMs": 82980,
+      "texto": "Agostina."
+    },
+    {
+      "desdeMs": 83520,
+      "hastaMs": 85540,
+      "texto": "Abajo, abajo como ellos, al lado."
+    },
+    {
+      "desdeMs": 87220,
+      "hastaMs": 87700,
+      "texto": "Perfecto."
+    },
+    {
+      "desdeMs": 88420,
+      "hastaMs": 89240,
+      "texto": "Abajo, abajo como Agos."
+    },
+    {
+      "desdeMs": 89260,
+      "hastaMs": 90400,
+      "texto": "Al lado de Agos, bien."
+    },
+    {
+      "desdeMs": 91040,
+      "hastaMs": 91980,
+      "texto": "A Tomás."
+    },
+    {
+      "desdeMs": 92840,
+      "hastaMs": 93060,
+      "texto": "Allá."
+    },
+    {
+      "desdeMs": 93740,
+      "hastaMs": 94880,
+      "texto": "Al lado del doy blanco."
+    },
+    {
+      "desdeMs": 95000,
+      "hastaMs": 96000,
+      "texto": "No, no importa, seguí ahí."
+    },
+    {
+      "desdeMs": 96240,
+      "hastaMs": 96480,
+      "texto": "Quédate."
+    },
+    {
+      "desdeMs": 98680,
+      "hastaMs": 99200,
+      "texto": "Emiliano."
+    },
+    {
+      "desdeMs": 100200,
+      "hastaMs": 101960,
+      "texto": "Al lado de aquel, perfecto."
+    },
+    {
+      "desdeMs": 102960,
+      "hastaMs": 105300,
+      "texto": "Vamos, los que quedan, de a poquito."
+    },
+    {
+      "desdeMs": 106880,
+      "hastaMs": 108980,
+      "texto": "Algunos llenen ese espacio, perfecto."
+    },
+    {
+      "desdeMs": 109060,
+      "hastaMs": 112140,
+      "texto": "Y abajo de todo, nos sentamos, hacemos lugar ahí."
+    },
+    {
+      "desdeMs": 113400,
+      "hastaMs": 115020,
+      "texto": "Bien, más adentro, bien."
+    },
+    {
+      "desdeMs": 115440,
+      "hastaMs": 116520,
+      "texto": "Perfecto, el bebé."
+    },
+    {
+      "desdeMs": 117960,
+      "hastaMs": 118480,
+      "texto": "¡Genial!"
+    },
+    {
+      "desdeMs": 120000,
+      "hastaMs": 120240,
+      "texto": "Saluden."
+    },
+    {
+      "desdeMs": 120240,
+      "hastaMs": 121120,
+      "texto": "Saludos."
+    },
+    {
+      "desdeMs": 121900,
+      "hastaMs": 122600,
+      "texto": "Hola, mamá."
+    },
+    {
+      "desdeMs": 123320,
+      "hastaMs": 124100,
+      "texto": "Muy bien."
+    },
+    {
+      "desdeMs": 124960,
+      "hastaMs": 125160,
+      "texto": "Gracias."
+    },
+    {
+      "desdeMs": 125960,
+      "hastaMs": 126280,
+      "texto": "Gracias."
+    },
+    {
+      "desdeMs": 126280,
+      "hastaMs": 126360,
+      "texto": "Gracias."
+    },
+    {
+      "desdeMs": 126360,
+      "hastaMs": 126460,
+      "texto": "Gracias."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Dale",
+      "fromMs": 10,
+      "toMs": 230,
+      "dtwMs": 240,
+      "p": 0.880433
+    },
+    {
+      "text": ",",
+      "fromMs": 230,
+      "toMs": 340,
+      "dtwMs": 360,
+      "p": 0.566173
+    },
+    {
+      "text": " C",
+      "fromMs": 340,
+      "toMs": 390,
+      "dtwMs": 460,
+      "p": 0.609284
+    },
+    {
+      "text": "ere",
+      "fromMs": 390,
+      "toMs": 580,
+      "dtwMs": 580,
+      "p": 0.803954
+    },
+    {
+      "text": ".",
+      "fromMs": 580,
+      "toMs": 580,
+      "dtwMs": 1780,
+      "p": 0.863152
+    },
+    {
+      "text": " Ahora",
+      "fromMs": 1880,
+      "toMs": 1880,
+      "dtwMs": 2500,
+      "p": 0.949543
+    },
+    {
+      "text": " vamos",
+      "fromMs": 1920,
+      "toMs": 1940,
+      "dtwMs": 2820,
+      "p": 0.992797
+    },
+    {
+      "text": " a",
+      "fromMs": 1940,
+      "toMs": 2070,
+      "dtwMs": 2940,
+      "p": 0.366548
+    },
+    {
+      "text": " tomar",
+      "fromMs": 2070,
+      "toMs": 2750,
+      "dtwMs": 3260,
+      "p": 0.608208
+    },
+    {
+      "text": " tres",
+      "fromMs": 2750,
+      "toMs": 3290,
+      "dtwMs": 3700,
+      "p": 0.872018
+    },
+    {
+      "text": ".",
+      "fromMs": 3290,
+      "toMs": 3740,
+      "dtwMs": 3900,
+      "p": 0.997198
+    },
+    {
+      "text": " Hay",
+      "fromMs": 3980,
+      "toMs": 3980,
+      "dtwMs": 4840,
+      "p": 0.625448
+    },
+    {
+      "text": " que",
+      "fromMs": 3990,
+      "toMs": 4080,
+      "dtwMs": 4940,
+      "p": 0.999979
+    },
+    {
+      "text": " hacer",
+      "fromMs": 4080,
+      "toMs": 4370,
+      "dtwMs": 5100,
+      "p": 0.999601
+    },
+    {
+      "text": " todo",
+      "fromMs": 4370,
+      "toMs": 4600,
+      "dtwMs": 5300,
+      "p": 0.919888
+    },
+    {
+      "text": " de",
+      "fromMs": 4600,
+      "toMs": 4710,
+      "dtwMs": 5420,
+      "p": 0.831809
+    },
+    {
+      "text": " nuevo",
+      "fromMs": 4710,
+      "toMs": 5000,
+      "dtwMs": 5620,
+      "p": 0.990981
+    },
+    {
+      "text": " desde",
+      "fromMs": 5000,
+      "toMs": 5290,
+      "dtwMs": 5780,
+      "p": 0.633675
+    },
+    {
+      "text": " el",
+      "fromMs": 5290,
+      "toMs": 5400,
+      "dtwMs": 5840,
+      "p": 0.909211
+    },
+    {
+      "text": " principio",
+      "fromMs": 5400,
+      "toMs": 5930,
+      "dtwMs": 6140,
+      "p": 0.99927
+    },
+    {
+      "text": ".",
+      "fromMs": 5930,
+      "toMs": 6030,
+      "dtwMs": 6600,
+      "p": 0.999529
+    },
+    {
+      "text": " La",
+      "fromMs": 6620,
+      "toMs": 6620,
+      "dtwMs": 6780,
+      "p": 0.941172
+    },
+    {
+      "text": " ter",
+      "fromMs": 6620,
+      "toMs": 6620,
+      "dtwMs": 7060,
+      "p": 0.0989008
+    },
+    {
+      "text": "cera",
+      "fromMs": 6660,
+      "toMs": 6960,
+      "dtwMs": 7380,
+      "p": 0.996643
+    },
+    {
+      "text": " ven",
+      "fromMs": 6960,
+      "toMs": 7240,
+      "dtwMs": 7680,
+      "p": 0.945971
+    },
+    {
+      "text": "cida",
+      "fromMs": 7240,
+      "toMs": 7600,
+      "dtwMs": 7920,
+      "p": 0.997455
+    },
+    {
+      "text": ",",
+      "fromMs": 7600,
+      "toMs": 7780,
+      "dtwMs": 8020,
+      "p": 0.991535
+    },
+    {
+      "text": " Ra",
+      "fromMs": 7780,
+      "toMs": 7960,
+      "dtwMs": 8160,
+      "p": 0.991013
+    },
+    {
+      "text": "ú",
+      "fromMs": 7960,
+      "toMs": 8050,
+      "dtwMs": 8280,
+      "p": 0.983502
+    },
+    {
+      "text": "l",
+      "fromMs": 8050,
+      "toMs": 8140,
+      "dtwMs": 8280,
+      "p": 0.999966
+    },
+    {
+      "text": ".",
+      "fromMs": 8140,
+      "toMs": 8420,
+      "dtwMs": 8660,
+      "p": 0.999928
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 8770,
+      "toMs": 8770,
+      "dtwMs": 9020,
+      "p": 0.639722
+    },
+    {
+      "text": ",",
+      "fromMs": 8800,
+      "toMs": 8940,
+      "dtwMs": 9140,
+      "p": 0.960349
+    },
+    {
+      "text": " Ra",
+      "fromMs": 8940,
+      "toMs": 9090,
+      "dtwMs": 9200,
+      "p": 0.999859
+    },
+    {
+      "text": "ú",
+      "fromMs": 9090,
+      "toMs": 9160,
+      "dtwMs": 9340,
+      "p": 0.99959
+    },
+    {
+      "text": "l",
+      "fromMs": 9160,
+      "toMs": 9230,
+      "dtwMs": 9440,
+      "p": 0.999969
+    },
+    {
+      "text": ".",
+      "fromMs": 9230,
+      "toMs": 9480,
+      "dtwMs": 9940,
+      "p": 0.999783
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 10280,
+      "toMs": 10280,
+      "dtwMs": 10900,
+      "p": 0.681983
+    },
+    {
+      "text": ",",
+      "fromMs": 10320,
+      "toMs": 10330,
+      "dtwMs": 10900,
+      "p": 0.972789
+    },
+    {
+      "text": " la",
+      "fromMs": 10330,
+      "toMs": 10570,
+      "dtwMs": 11160,
+      "p": 0.214511
+    },
+    {
+      "text": " l",
+      "fromMs": 10570,
+      "toMs": 10690,
+      "dtwMs": 11380,
+      "p": 0.90113
+    },
+    {
+      "text": "ucha",
+      "fromMs": 10690,
+      "toMs": 11160,
+      "dtwMs": 11520,
+      "p": 0.994036
+    },
+    {
+      "text": ".",
+      "fromMs": 11170,
+      "toMs": 11560,
+      "dtwMs": 11920,
+      "p": 0.656733
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 11770,
+      "toMs": 13160,
+      "dtwMs": 12320,
+      "p": 0.419401
+    },
+    {
+      "text": ",",
+      "fromMs": 13160,
+      "toMs": 13790,
+      "dtwMs": 16240,
+      "p": 0.770352
+    },
+    {
+      "text": " L",
+      "fromMs": 13790,
+      "toMs": 14110,
+      "dtwMs": 16340,
+      "p": 0.201674
+    },
+    {
+      "text": "él",
+      "fromMs": 14110,
+      "toMs": 14700,
+      "dtwMs": 16480,
+      "p": 0.459186
+    },
+    {
+      "text": "ida",
+      "fromMs": 14740,
+      "toMs": 15690,
+      "dtwMs": 16700,
+      "p": 0.915807
+    },
+    {
+      "text": ".",
+      "fromMs": 15690,
+      "toMs": 16680,
+      "dtwMs": 18560,
+      "p": 0.999996
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 18720,
+      "toMs": 18720,
+      "dtwMs": 18960,
+      "p": 0.991995
+    },
+    {
+      "text": ",",
+      "fromMs": 18720,
+      "toMs": 18720,
+      "dtwMs": 19160,
+      "p": 0.995228
+    },
+    {
+      "text": " Ch",
+      "fromMs": 18720,
+      "toMs": 18720,
+      "dtwMs": 19220,
+      "p": 0.684169
+    },
+    {
+      "text": "ichi",
+      "fromMs": 18760,
+      "toMs": 18870,
+      "dtwMs": 19380,
+      "p": 0.58074
+    },
+    {
+      "text": ".",
+      "fromMs": 18870,
+      "toMs": 19400,
+      "dtwMs": 19660,
+      "p": 0.996801
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 21240,
+      "toMs": 21240,
+      "dtwMs": 20700,
+      "p": 0.998759
+    },
+    {
+      "text": ",",
+      "fromMs": 21240,
+      "toMs": 21240,
+      "dtwMs": 21940,
+      "p": 0.997563
+    },
+    {
+      "text": " Daniel",
+      "fromMs": 21250,
+      "toMs": 21810,
+      "dtwMs": 22140,
+      "p": 0.897665
+    },
+    {
+      "text": "a",
+      "fromMs": 21810,
+      "toMs": 21990,
+      "dtwMs": 22500,
+      "p": 0.985622
+    },
+    {
+      "text": ".",
+      "fromMs": 21990,
+      "toMs": 22560,
+      "dtwMs": 23160,
+      "p": 0.999981
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 25800,
+      "toMs": 25800,
+      "dtwMs": 24380,
+      "p": 0.99605
+    },
+    {
+      "text": ",",
+      "fromMs": 25800,
+      "toMs": 25800,
+      "dtwMs": 26500,
+      "p": 0.999832
+    },
+    {
+      "text": " Gabriel",
+      "fromMs": 25810,
+      "toMs": 26020,
+      "dtwMs": 26720,
+      "p": 0.967044
+    },
+    {
+      "text": ".",
+      "fromMs": 26020,
+      "toMs": 26780,
+      "dtwMs": 28360,
+      "p": 0.999996
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 28390,
+      "toMs": 28670,
+      "dtwMs": 28960,
+      "p": 0.959985
+    },
+    {
+      "text": " todos",
+      "fromMs": 28670,
+      "toMs": 28960,
+      "dtwMs": 29200,
+      "p": 0.981982
+    },
+    {
+      "text": " al",
+      "fromMs": 28960,
+      "toMs": 29070,
+      "dtwMs": 29480,
+      "p": 0.998374
+    },
+    {
+      "text": " lado",
+      "fromMs": 29070,
+      "toMs": 29290,
+      "dtwMs": 29740,
+      "p": 0.999981
+    },
+    {
+      "text": ",",
+      "fromMs": 29300,
+      "toMs": 29410,
+      "dtwMs": 29820,
+      "p": 0.238655
+    },
+    {
+      "text": " va",
+      "fromMs": 29410,
+      "toMs": 29520,
+      "dtwMs": 29940,
+      "p": 0.594354
+    },
+    {
+      "text": " bien",
+      "fromMs": 29520,
+      "toMs": 29750,
+      "dtwMs": 30160,
+      "p": 0.99855
+    },
+    {
+      "text": ",",
+      "fromMs": 29750,
+      "toMs": 29860,
+      "dtwMs": 30320,
+      "p": 0.636475
+    },
+    {
+      "text": " vamos",
+      "fromMs": 29860,
+      "toMs": 30150,
+      "dtwMs": 30480,
+      "p": 0.798379
+    },
+    {
+      "text": ",",
+      "fromMs": 30150,
+      "toMs": 30260,
+      "dtwMs": 30620,
+      "p": 0.452549
+    },
+    {
+      "text": " segu",
+      "fromMs": 30260,
+      "toMs": 30420,
+      "dtwMs": 30740,
+      "p": 0.992025
+    },
+    {
+      "text": "imos",
+      "fromMs": 30560,
+      "toMs": 30720,
+      "dtwMs": 30900,
+      "p": 0.999826
+    },
+    {
+      "text": " al",
+      "fromMs": 30720,
+      "toMs": 30830,
+      "dtwMs": 31100,
+      "p": 0.99959
+    },
+    {
+      "text": " lado",
+      "fromMs": 30830,
+      "toMs": 31060,
+      "dtwMs": 31360,
+      "p": 0.999971
+    },
+    {
+      "text": ".",
+      "fromMs": 31060,
+      "toMs": 31350,
+      "dtwMs": 31480,
+      "p": 0.999971
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 31720,
+      "toMs": 31740,
+      "dtwMs": 31860,
+      "p": 0.995099
+    },
+    {
+      "text": ",",
+      "fromMs": 31740,
+      "toMs": 31890,
+      "dtwMs": 32220,
+      "p": 0.992456
+    },
+    {
+      "text": " Marcel",
+      "fromMs": 31890,
+      "toMs": 32340,
+      "dtwMs": 32320,
+      "p": 0.994861
+    },
+    {
+      "text": "o",
+      "fromMs": 32340,
+      "toMs": 32410,
+      "dtwMs": 32600,
+      "p": 0.999939
+    },
+    {
+      "text": ".",
+      "fromMs": 32410,
+      "toMs": 32660,
+      "dtwMs": 33900,
+      "p": 0.999763
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 35180,
+      "toMs": 35180,
+      "dtwMs": 34100,
+      "p": 0.993273
+    },
+    {
+      "text": ",",
+      "fromMs": 35180,
+      "toMs": 35180,
+      "dtwMs": 35300,
+      "p": 0.998986
+    },
+    {
+      "text": " Carlos",
+      "fromMs": 35190,
+      "toMs": 35570,
+      "dtwMs": 36200,
+      "p": 0.99815
+    },
+    {
+      "text": ".",
+      "fromMs": 35570,
+      "toMs": 36260,
+      "dtwMs": 39620,
+      "p": 0.999996
+    },
+    {
+      "text": " Let",
+      "fromMs": 39640,
+      "toMs": 39640,
+      "dtwMs": 39860,
+      "p": 0.990464
+    },
+    {
+      "text": "icia",
+      "fromMs": 39640,
+      "toMs": 39640,
+      "dtwMs": 40160,
+      "p": 0.984534
+    },
+    {
+      "text": ".",
+      "fromMs": 39650,
+      "toMs": 40160,
+      "dtwMs": 41680,
+      "p": 0.998904
+    },
+    {
+      "text": " Dale",
+      "fromMs": 41980,
+      "toMs": 41980,
+      "dtwMs": 41680,
+      "p": 0.94004
+    },
+    {
+      "text": ".",
+      "fromMs": 41990,
+      "toMs": 42360,
+      "dtwMs": 43900,
+      "p": 0.999887
+    },
+    {
+      "text": " L",
+      "fromMs": 44340,
+      "toMs": 44340,
+      "dtwMs": 44520,
+      "p": 0.984288
+    },
+    {
+      "text": "isto",
+      "fromMs": 44340,
+      "toMs": 44340,
+      "dtwMs": 44640,
+      "p": 0.999136
+    },
+    {
+      "text": ",",
+      "fromMs": 44340,
+      "toMs": 44340,
+      "dtwMs": 44720,
+      "p": 0.964538
+    },
+    {
+      "text": " después",
+      "fromMs": 44340,
+      "toMs": 44340,
+      "dtwMs": 44900,
+      "p": 0.983965
+    },
+    {
+      "text": " de",
+      "fromMs": 44350,
+      "toMs": 44350,
+      "dtwMs": 45040,
+      "p": 0.76642
+    },
+    {
+      "text": " Let",
+      "fromMs": 44380,
+      "toMs": 44730,
+      "dtwMs": 45200,
+      "p": 0.996444
+    },
+    {
+      "text": "icia",
+      "fromMs": 44730,
+      "toMs": 45220,
+      "dtwMs": 45520,
+      "p": 0.999866
+    },
+    {
+      "text": ",",
+      "fromMs": 45230,
+      "toMs": 45520,
+      "dtwMs": 45700,
+      "p": 0.849552
+    },
+    {
+      "text": " para",
+      "fromMs": 45520,
+      "toMs": 45760,
+      "dtwMs": 45900,
+      "p": 0.950438
+    },
+    {
+      "text": " este",
+      "fromMs": 45760,
+      "toMs": 45980,
+      "dtwMs": 46160,
+      "p": 0.999087
+    },
+    {
+      "text": " cost",
+      "fromMs": 46000,
+      "toMs": 46240,
+      "dtwMs": 46400,
+      "p": 0.992542
+    },
+    {
+      "text": "ado",
+      "fromMs": 46240,
+      "toMs": 46380,
+      "dtwMs": 46620,
+      "p": 0.999655
+    },
+    {
+      "text": ".",
+      "fromMs": 46460,
+      "toMs": 46590,
+      "dtwMs": 47600,
+      "p": 0.999992
+    },
+    {
+      "text": " Bien",
+      "fromMs": 47700,
+      "toMs": 47700,
+      "dtwMs": 47840,
+      "p": 0.993701
+    },
+    {
+      "text": ",",
+      "fromMs": 47700,
+      "toMs": 47700,
+      "dtwMs": 47920,
+      "p": 0.999878
+    },
+    {
+      "text": " bien",
+      "fromMs": 47710,
+      "toMs": 47710,
+      "dtwMs": 48020,
+      "p": 0.999571
+    },
+    {
+      "text": ".",
+      "fromMs": 47740,
+      "toMs": 48080,
+      "dtwMs": 48200,
+      "p": 0.603908
+    },
+    {
+      "text": " S",
+      "fromMs": 48260,
+      "toMs": 48260,
+      "dtwMs": 48320,
+      "p": 0.943998
+    },
+    {
+      "text": "igan",
+      "fromMs": 48300,
+      "toMs": 48310,
+      "dtwMs": 48440,
+      "p": 0.998677
+    },
+    {
+      "text": " para",
+      "fromMs": 48310,
+      "toMs": 48500,
+      "dtwMs": 48600,
+      "p": 0.999073
+    },
+    {
+      "text": " este",
+      "fromMs": 48500,
+      "toMs": 48690,
+      "dtwMs": 48740,
+      "p": 0.999489
+    },
+    {
+      "text": " cost",
+      "fromMs": 48690,
+      "toMs": 48880,
+      "dtwMs": 48980,
+      "p": 0.99867
+    },
+    {
+      "text": "ado",
+      "fromMs": 48880,
+      "toMs": 49020,
+      "dtwMs": 49200,
+      "p": 0.999985
+    },
+    {
+      "text": ".",
+      "fromMs": 49020,
+      "toMs": 49220,
+      "dtwMs": 51200,
+      "p": 0.999954
+    },
+    {
+      "text": " Al",
+      "fromMs": 51320,
+      "toMs": 51320,
+      "dtwMs": 53460,
+      "p": 0.340257
+    },
+    {
+      "text": " cost",
+      "fromMs": 51320,
+      "toMs": 51320,
+      "dtwMs": 53700,
+      "p": 0.997818
+    },
+    {
+      "text": "ado",
+      "fromMs": 51320,
+      "toMs": 51320,
+      "dtwMs": 53880,
+      "p": 0.99983
+    },
+    {
+      "text": ",",
+      "fromMs": 51330,
+      "toMs": 51650,
+      "dtwMs": 54000,
+      "p": 0.980529
+    },
+    {
+      "text": " bien",
+      "fromMs": 51650,
+      "toMs": 52540,
+      "dtwMs": 54140,
+      "p": 0.996824
+    },
+    {
+      "text": " al",
+      "fromMs": 52540,
+      "toMs": 52960,
+      "dtwMs": 54340,
+      "p": 0.780889
+    },
+    {
+      "text": " lado",
+      "fromMs": 52980,
+      "toMs": 53870,
+      "dtwMs": 54540,
+      "p": 0.999903
+    },
+    {
+      "text": ".",
+      "fromMs": 53870,
+      "toMs": 54580,
+      "dtwMs": 54840,
+      "p": 0.893082
+    },
+    {
+      "text": " Bien",
+      "fromMs": 54590,
+      "toMs": 54830,
+      "dtwMs": 54980,
+      "p": 0.989221
+    },
+    {
+      "text": ",",
+      "fromMs": 54830,
+      "toMs": 54940,
+      "dtwMs": 55120,
+      "p": 0.997765
+    },
+    {
+      "text": " perfect",
+      "fromMs": 54950,
+      "toMs": 55400,
+      "dtwMs": 55300,
+      "p": 0.956399
+    },
+    {
+      "text": "o",
+      "fromMs": 55400,
+      "toMs": 55460,
+      "dtwMs": 55580,
+      "p": 0.999752
+    },
+    {
+      "text": ".",
+      "fromMs": 55460,
+      "toMs": 55680,
+      "dtwMs": 56660,
+      "p": 0.999992
+    },
+    {
+      "text": " Ahí",
+      "fromMs": 56810,
+      "toMs": 56900,
+      "dtwMs": 56940,
+      "p": 0.929046
+    },
+    {
+      "text": " al",
+      "fromMs": 56900,
+      "toMs": 56970,
+      "dtwMs": 57080,
+      "p": 0.966302
+    },
+    {
+      "text": " lado",
+      "fromMs": 56970,
+      "toMs": 57110,
+      "dtwMs": 57180,
+      "p": 0.999802
+    },
+    {
+      "text": ",",
+      "fromMs": 57110,
+      "toMs": 57180,
+      "dtwMs": 57240,
+      "p": 0.976436
+    },
+    {
+      "text": " bien",
+      "fromMs": 57180,
+      "toMs": 57320,
+      "dtwMs": 57360,
+      "p": 0.994251
+    },
+    {
+      "text": " al",
+      "fromMs": 57320,
+      "toMs": 57390,
+      "dtwMs": 57520,
+      "p": 0.970367
+    },
+    {
+      "text": " lado",
+      "fromMs": 57390,
+      "toMs": 57530,
+      "dtwMs": 57720,
+      "p": 0.999384
+    },
+    {
+      "text": ".",
+      "fromMs": 57530,
+      "toMs": 57660,
+      "dtwMs": 57840,
+      "p": 0.999786
+    },
+    {
+      "text": " Bel",
+      "fromMs": 58080,
+      "toMs": 58080,
+      "dtwMs": 58200,
+      "p": 0.980078
+    },
+    {
+      "text": "én",
+      "fromMs": 58090,
+      "toMs": 58160,
+      "dtwMs": 58460,
+      "p": 0.952659
+    },
+    {
+      "text": ".",
+      "fromMs": 58160,
+      "toMs": 58480,
+      "dtwMs": 59260,
+      "p": 0.996983
+    },
+    {
+      "text": " Ad",
+      "fromMs": 60060,
+      "toMs": 60060,
+      "dtwMs": 60160,
+      "p": 0.967409
+    },
+    {
+      "text": "el",
+      "fromMs": 60060,
+      "toMs": 60060,
+      "dtwMs": 60280,
+      "p": 0.999676
+    },
+    {
+      "text": "ante",
+      "fromMs": 60060,
+      "toMs": 60060,
+      "dtwMs": 60440,
+      "p": 0.999916
+    },
+    {
+      "text": " de",
+      "fromMs": 60060,
+      "toMs": 60060,
+      "dtwMs": 60540,
+      "p": 0.647222
+    },
+    {
+      "text": " Madrid",
+      "fromMs": 60070,
+      "toMs": 60240,
+      "dtwMs": 60580,
+      "p": 0.121274
+    },
+    {
+      "text": ".",
+      "fromMs": 60240,
+      "toMs": 60600,
+      "dtwMs": 60660,
+      "p": 0.999733
+    },
+    {
+      "text": " No",
+      "fromMs": 60660,
+      "toMs": 60690,
+      "dtwMs": 60740,
+      "p": 0.999291
+    },
+    {
+      "text": ",",
+      "fromMs": 60690,
+      "toMs": 60780,
+      "dtwMs": 60860,
+      "p": 0.999996
+    },
+    {
+      "text": " no",
+      "fromMs": 60780,
+      "toMs": 60870,
+      "dtwMs": 60900,
+      "p": 0.999865
+    },
+    {
+      "text": ",",
+      "fromMs": 60870,
+      "toMs": 60960,
+      "dtwMs": 60940,
+      "p": 0.975535
+    },
+    {
+      "text": " al",
+      "fromMs": 60960,
+      "toMs": 61050,
+      "dtwMs": 61040,
+      "p": 0.999907
+    },
+    {
+      "text": " lado",
+      "fromMs": 61050,
+      "toMs": 61240,
+      "dtwMs": 61240,
+      "p": 0.99996
+    },
+    {
+      "text": ",",
+      "fromMs": 61240,
+      "toMs": 61330,
+      "dtwMs": 61280,
+      "p": 0.994668
+    },
+    {
+      "text": " al",
+      "fromMs": 61330,
+      "toMs": 61420,
+      "dtwMs": 61420,
+      "p": 0.999941
+    },
+    {
+      "text": " lado",
+      "fromMs": 61420,
+      "toMs": 61610,
+      "dtwMs": 61720,
+      "p": 0.999714
+    },
+    {
+      "text": ",",
+      "fromMs": 61610,
+      "toMs": 61700,
+      "dtwMs": 61880,
+      "p": 0.715146
+    },
+    {
+      "text": " dije",
+      "fromMs": 61700,
+      "toMs": 61890,
+      "dtwMs": 62040,
+      "p": 0.984872
+    },
+    {
+      "text": ".",
+      "fromMs": 61890,
+      "toMs": 62100,
+      "dtwMs": 63360,
+      "p": 0.996312
+    },
+    {
+      "text": " Nic",
+      "fromMs": 64240,
+      "toMs": 64240,
+      "dtwMs": 64160,
+      "p": 0.885455
+    },
+    {
+      "text": "ol",
+      "fromMs": 64240,
+      "toMs": 64240,
+      "dtwMs": 64400,
+      "p": 0.995361
+    },
+    {
+      "text": "ás",
+      "fromMs": 64240,
+      "toMs": 64240,
+      "dtwMs": 64660,
+      "p": 0.999497
+    },
+    {
+      "text": ".",
+      "fromMs": 64280,
+      "toMs": 64680,
+      "dtwMs": 66520,
+      "p": 0.999954
+    },
+    {
+      "text": " Ahí",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 68500,
+      "p": 0.991125
+    },
+    {
+      "text": " en",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 68660,
+      "p": 0.986368
+    },
+    {
+      "text": " el",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 68760,
+      "p": 0.994397
+    },
+    {
+      "text": " medio",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 68900,
+      "p": 0.998771
+    },
+    {
+      "text": " está",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 69040,
+      "p": 0.819844
+    },
+    {
+      "text": " bien",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 69180,
+      "p": 0.999615
+    },
+    {
+      "text": ",",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 69300,
+      "p": 0.849465
+    },
+    {
+      "text": " perfect",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 69420,
+      "p": 0.999336
+    },
+    {
+      "text": "a",
+      "fromMs": 68100,
+      "toMs": 68100,
+      "dtwMs": 69600,
+      "p": 0.727572
+    },
+    {
+      "text": ",",
+      "fromMs": 68110,
+      "toMs": 68240,
+      "dtwMs": 69660,
+      "p": 0.956605
+    },
+    {
+      "text": " perfect",
+      "fromMs": 68240,
+      "toMs": 69010,
+      "dtwMs": 69860,
+      "p": 0.999662
+    },
+    {
+      "text": "a",
+      "fromMs": 69020,
+      "toMs": 69130,
+      "dtwMs": 70080,
+      "p": 0.990458
+    },
+    {
+      "text": ",",
+      "fromMs": 69130,
+      "toMs": 69350,
+      "dtwMs": 70160,
+      "p": 0.771718
+    },
+    {
+      "text": " perfect",
+      "fromMs": 69350,
+      "toMs": 70130,
+      "dtwMs": 70380,
+      "p": 0.99903
+    },
+    {
+      "text": "a",
+      "fromMs": 70130,
+      "toMs": 70150,
+      "dtwMs": 70600,
+      "p": 0.983941
+    },
+    {
+      "text": ".",
+      "fromMs": 70330,
+      "toMs": 70640,
+      "dtwMs": 71660,
+      "p": 0.999886
+    },
+    {
+      "text": " Al",
+      "fromMs": 72020,
+      "toMs": 72020,
+      "dtwMs": 72460,
+      "p": 0.963392
+    },
+    {
+      "text": " lado",
+      "fromMs": 72020,
+      "toMs": 72020,
+      "dtwMs": 72720,
+      "p": 0.999918
+    },
+    {
+      "text": " de",
+      "fromMs": 72020,
+      "toMs": 72020,
+      "dtwMs": 72920,
+      "p": 0.996069
+    },
+    {
+      "text": " ella",
+      "fromMs": 72030,
+      "toMs": 72120,
+      "dtwMs": 73100,
+      "p": 0.998778
+    },
+    {
+      "text": ",",
+      "fromMs": 72120,
+      "toMs": 72360,
+      "dtwMs": 73260,
+      "p": 0.997208
+    },
+    {
+      "text": " perfect",
+      "fromMs": 72360,
+      "toMs": 73230,
+      "dtwMs": 73420,
+      "p": 0.999253
+    },
+    {
+      "text": "a",
+      "fromMs": 73230,
+      "toMs": 73350,
+      "dtwMs": 73720,
+      "p": 0.872656
+    },
+    {
+      "text": ".",
+      "fromMs": 73350,
+      "toMs": 73700,
+      "dtwMs": 75760,
+      "p": 0.999998
+    },
+    {
+      "text": " So",
+      "fromMs": 76100,
+      "toMs": 76100,
+      "dtwMs": 76100,
+      "p": 0.775657
+    },
+    {
+      "text": "f",
+      "fromMs": 76100,
+      "toMs": 76100,
+      "dtwMs": 76380,
+      "p": 0.996457
+    },
+    {
+      "text": "ía",
+      "fromMs": 76100,
+      "toMs": 76100,
+      "dtwMs": 76480,
+      "p": 0.999047
+    },
+    {
+      "text": ".",
+      "fromMs": 76110,
+      "toMs": 76500,
+      "dtwMs": 77620,
+      "p": 0.999975
+    },
+    {
+      "text": " Ab",
+      "fromMs": 77710,
+      "toMs": 77810,
+      "dtwMs": 77880,
+      "p": 0.949835
+    },
+    {
+      "text": "ajo",
+      "fromMs": 77810,
+      "toMs": 77980,
+      "dtwMs": 78080,
+      "p": 0.990754
+    },
+    {
+      "text": ",",
+      "fromMs": 77980,
+      "toMs": 78090,
+      "dtwMs": 78380,
+      "p": 0.344665
+    },
+    {
+      "text": " abajo",
+      "fromMs": 78090,
+      "toMs": 78370,
+      "dtwMs": 78380,
+      "p": 0.399836
+    },
+    {
+      "text": " como",
+      "fromMs": 78370,
+      "toMs": 78600,
+      "dtwMs": 78420,
+      "p": 0.630805
+    },
+    {
+      "text": " el",
+      "fromMs": 78600,
+      "toMs": 78710,
+      "dtwMs": 78940,
+      "p": 0.971224
+    },
+    {
+      "text": " de",
+      "fromMs": 78710,
+      "toMs": 78820,
+      "dtwMs": 79040,
+      "p": 0.79723
+    },
+    {
+      "text": " azul",
+      "fromMs": 78820,
+      "toMs": 79050,
+      "dtwMs": 79240,
+      "p": 0.917125
+    },
+    {
+      "text": ".",
+      "fromMs": 79050,
+      "toMs": 79260,
+      "dtwMs": 79420,
+      "p": 0.992737
+    },
+    {
+      "text": " Ag",
+      "fromMs": 82580,
+      "toMs": 82580,
+      "dtwMs": 82540,
+      "p": 0.954363
+    },
+    {
+      "text": "ost",
+      "fromMs": 82580,
+      "toMs": 82580,
+      "dtwMs": 82740,
+      "p": 0.514957
+    },
+    {
+      "text": "ina",
+      "fromMs": 82580,
+      "toMs": 82580,
+      "dtwMs": 83020,
+      "p": 0.977239
+    },
+    {
+      "text": ".",
+      "fromMs": 82590,
+      "toMs": 82980,
+      "dtwMs": 83440,
+      "p": 0.99713
+    },
+    {
+      "text": " Ab",
+      "fromMs": 83520,
+      "toMs": 83520,
+      "dtwMs": 83740,
+      "p": 0.645265
+    },
+    {
+      "text": "ajo",
+      "fromMs": 83520,
+      "toMs": 83520,
+      "dtwMs": 84140,
+      "p": 0.931248
+    },
+    {
+      "text": ",",
+      "fromMs": 83520,
+      "toMs": 83520,
+      "dtwMs": 84200,
+      "p": 0.768857
+    },
+    {
+      "text": " abajo",
+      "fromMs": 83530,
+      "toMs": 83920,
+      "dtwMs": 84200,
+      "p": 0.937256
+    },
+    {
+      "text": " como",
+      "fromMs": 83920,
+      "toMs": 84240,
+      "dtwMs": 84400,
+      "p": 0.885312
+    },
+    {
+      "text": " ellos",
+      "fromMs": 84240,
+      "toMs": 84640,
+      "dtwMs": 84680,
+      "p": 0.999072
+    },
+    {
+      "text": ",",
+      "fromMs": 84640,
+      "toMs": 84790,
+      "dtwMs": 85020,
+      "p": 0.64026
+    },
+    {
+      "text": " al",
+      "fromMs": 84790,
+      "toMs": 84950,
+      "dtwMs": 85280,
+      "p": 0.999157
+    },
+    {
+      "text": " lado",
+      "fromMs": 84950,
+      "toMs": 85270,
+      "dtwMs": 85520,
+      "p": 0.999939
+    },
+    {
+      "text": ".",
+      "fromMs": 85270,
+      "toMs": 85530,
+      "dtwMs": 86500,
+      "p": 0.990898
+    },
+    {
+      "text": " Perfect",
+      "fromMs": 87220,
+      "toMs": 87220,
+      "dtwMs": 87380,
+      "p": 0.993382
+    },
+    {
+      "text": "o",
+      "fromMs": 87220,
+      "toMs": 87220,
+      "dtwMs": 87660,
+      "p": 0.99931
+    },
+    {
+      "text": ".",
+      "fromMs": 87230,
+      "toMs": 87700,
+      "dtwMs": 87960,
+      "p": 0.999844
+    },
+    {
+      "text": " Ab",
+      "fromMs": 88420,
+      "toMs": 88420,
+      "dtwMs": 88140,
+      "p": 0.811074
+    },
+    {
+      "text": "ajo",
+      "fromMs": 88420,
+      "toMs": 88420,
+      "dtwMs": 88420,
+      "p": 0.998885
+    },
+    {
+      "text": ",",
+      "fromMs": 88420,
+      "toMs": 88420,
+      "dtwMs": 88900,
+      "p": 0.41511
+    },
+    {
+      "text": " abajo",
+      "fromMs": 88460,
+      "toMs": 88490,
+      "dtwMs": 88900,
+      "p": 0.789615
+    },
+    {
+      "text": " como",
+      "fromMs": 88490,
+      "toMs": 88750,
+      "dtwMs": 89020,
+      "p": 0.958179
+    },
+    {
+      "text": " Ag",
+      "fromMs": 88750,
+      "toMs": 88880,
+      "dtwMs": 89200,
+      "p": 0.50464
+    },
+    {
+      "text": "os",
+      "fromMs": 88880,
+      "toMs": 89010,
+      "dtwMs": 89200,
+      "p": 0.943216
+    },
+    {
+      "text": ".",
+      "fromMs": 89010,
+      "toMs": 89240,
+      "dtwMs": 89280,
+      "p": 0.99783
+    },
+    {
+      "text": " Al",
+      "fromMs": 89270,
+      "toMs": 89350,
+      "dtwMs": 89640,
+      "p": 0.645205
+    },
+    {
+      "text": " lado",
+      "fromMs": 89350,
+      "toMs": 89570,
+      "dtwMs": 89800,
+      "p": 0.999905
+    },
+    {
+      "text": " de",
+      "fromMs": 89570,
+      "toMs": 89680,
+      "dtwMs": 89920,
+      "p": 0.998399
+    },
+    {
+      "text": " Ag",
+      "fromMs": 89680,
+      "toMs": 89790,
+      "dtwMs": 90080,
+      "p": 0.986656
+    },
+    {
+      "text": "os",
+      "fromMs": 89790,
+      "toMs": 89900,
+      "dtwMs": 90160,
+      "p": 0.999611
+    },
+    {
+      "text": ",",
+      "fromMs": 89900,
+      "toMs": 90010,
+      "dtwMs": 90220,
+      "p": 0.942437
+    },
+    {
+      "text": " bien",
+      "fromMs": 90010,
+      "toMs": 90230,
+      "dtwMs": 90360,
+      "p": 0.999743
+    },
+    {
+      "text": ".",
+      "fromMs": 90230,
+      "toMs": 90400,
+      "dtwMs": 90820,
+      "p": 0.999994
+    },
+    {
+      "text": " A",
+      "fromMs": 91040,
+      "toMs": 91040,
+      "dtwMs": 91460,
+      "p": 0.330739
+    },
+    {
+      "text": " Tom",
+      "fromMs": 91080,
+      "toMs": 91090,
+      "dtwMs": 91660,
+      "p": 0.989306
+    },
+    {
+      "text": "ás",
+      "fromMs": 91090,
+      "toMs": 91440,
+      "dtwMs": 92460,
+      "p": 0.981858
+    },
+    {
+      "text": ".",
+      "fromMs": 91440,
+      "toMs": 91980,
+      "dtwMs": 92920,
+      "p": 0.985329
+    },
+    {
+      "text": " All",
+      "fromMs": 92840,
+      "toMs": 92840,
+      "dtwMs": 92920,
+      "p": 0.108255
+    },
+    {
+      "text": "á",
+      "fromMs": 92840,
+      "toMs": 92840,
+      "dtwMs": 93060,
+      "p": 0.994824
+    },
+    {
+      "text": ".",
+      "fromMs": 92850,
+      "toMs": 93060,
+      "dtwMs": 93620,
+      "p": 0.986474
+    },
+    {
+      "text": " Al",
+      "fromMs": 93740,
+      "toMs": 93740,
+      "dtwMs": 94180,
+      "p": 0.901342
+    },
+    {
+      "text": " lado",
+      "fromMs": 93740,
+      "toMs": 93740,
+      "dtwMs": 94360,
+      "p": 0.999912
+    },
+    {
+      "text": " del",
+      "fromMs": 93750,
+      "toMs": 93830,
+      "dtwMs": 94480,
+      "p": 0.973379
+    },
+    {
+      "text": " do",
+      "fromMs": 93830,
+      "toMs": 94000,
+      "dtwMs": 94580,
+      "p": 0.216695
+    },
+    {
+      "text": "y",
+      "fromMs": 94000,
+      "toMs": 94080,
+      "dtwMs": 94660,
+      "p": 0.426645
+    },
+    {
+      "text": " bl",
+      "fromMs": 94080,
+      "toMs": 94250,
+      "dtwMs": 94760,
+      "p": 0.98898
+    },
+    {
+      "text": "anco",
+      "fromMs": 94250,
+      "toMs": 94590,
+      "dtwMs": 94880,
+      "p": 0.999929
+    },
+    {
+      "text": ".",
+      "fromMs": 94590,
+      "toMs": 94880,
+      "dtwMs": 94980,
+      "p": 0.994683
+    },
+    {
+      "text": " No",
+      "fromMs": 95000,
+      "toMs": 95000,
+      "dtwMs": 95080,
+      "p": 0.994285
+    },
+    {
+      "text": ",",
+      "fromMs": 95040,
+      "toMs": 95040,
+      "dtwMs": 95120,
+      "p": 0.998597
+    },
+    {
+      "text": " no",
+      "fromMs": 95040,
+      "toMs": 95120,
+      "dtwMs": 95220,
+      "p": 0.999289
+    },
+    {
+      "text": " importa",
+      "fromMs": 95120,
+      "toMs": 95420,
+      "dtwMs": 95520,
+      "p": 0.997957
+    },
+    {
+      "text": ",",
+      "fromMs": 95420,
+      "toMs": 95500,
+      "dtwMs": 95680,
+      "p": 0.992619
+    },
+    {
+      "text": " segu",
+      "fromMs": 95500,
+      "toMs": 95670,
+      "dtwMs": 95800,
+      "p": 0.982173
+    },
+    {
+      "text": "í",
+      "fromMs": 95670,
+      "toMs": 95710,
+      "dtwMs": 95860,
+      "p": 0.978819
+    },
+    {
+      "text": " ahí",
+      "fromMs": 95710,
+      "toMs": 95830,
+      "dtwMs": 96000,
+      "p": 0.999201
+    },
+    {
+      "text": ".",
+      "fromMs": 95830,
+      "toMs": 96000,
+      "dtwMs": 96220,
+      "p": 0.816869
+    },
+    {
+      "text": " Qu",
+      "fromMs": 96240,
+      "toMs": 96240,
+      "dtwMs": 96300,
+      "p": 0.997739
+    },
+    {
+      "text": "éd",
+      "fromMs": 96240,
+      "toMs": 96240,
+      "dtwMs": 96380,
+      "p": 0.820725
+    },
+    {
+      "text": "ate",
+      "fromMs": 96250,
+      "toMs": 96320,
+      "dtwMs": 96500,
+      "p": 0.999905
+    },
+    {
+      "text": ".",
+      "fromMs": 96320,
+      "toMs": 96480,
+      "dtwMs": 97040,
+      "p": 0.628666
+    },
+    {
+      "text": " Emil",
+      "fromMs": 98680,
+      "toMs": 98680,
+      "dtwMs": 98780,
+      "p": 0.989492
+    },
+    {
+      "text": "iano",
+      "fromMs": 98680,
+      "toMs": 98680,
+      "dtwMs": 99200,
+      "p": 0.999754
+    },
+    {
+      "text": ".",
+      "fromMs": 98690,
+      "toMs": 99200,
+      "dtwMs": 99920,
+      "p": 0.99903
+    },
+    {
+      "text": " Al",
+      "fromMs": 100200,
+      "toMs": 100200,
+      "dtwMs": 100520,
+      "p": 0.958722
+    },
+    {
+      "text": " lado",
+      "fromMs": 100200,
+      "toMs": 100200,
+      "dtwMs": 100760,
+      "p": 0.999899
+    },
+    {
+      "text": " de",
+      "fromMs": 100200,
+      "toMs": 100200,
+      "dtwMs": 100940,
+      "p": 0.994715
+    },
+    {
+      "text": " aqu",
+      "fromMs": 100240,
+      "toMs": 100350,
+      "dtwMs": 101120,
+      "p": 0.996907
+    },
+    {
+      "text": "el",
+      "fromMs": 100350,
+      "toMs": 100560,
+      "dtwMs": 101260,
+      "p": 0.994603
+    },
+    {
+      "text": ",",
+      "fromMs": 100560,
+      "toMs": 100770,
+      "dtwMs": 101400,
+      "p": 0.932319
+    },
+    {
+      "text": " perfect",
+      "fromMs": 100770,
+      "toMs": 101510,
+      "dtwMs": 101660,
+      "p": 0.999548
+    },
+    {
+      "text": "o",
+      "fromMs": 101510,
+      "toMs": 101610,
+      "dtwMs": 101900,
+      "p": 0.959933
+    },
+    {
+      "text": ".",
+      "fromMs": 101610,
+      "toMs": 101960,
+      "dtwMs": 102700,
+      "p": 0.999994
+    },
+    {
+      "text": " Vamos",
+      "fromMs": 102970,
+      "toMs": 103300,
+      "dtwMs": 103920,
+      "p": 0.766908
+    },
+    {
+      "text": ",",
+      "fromMs": 103300,
+      "toMs": 103430,
+      "dtwMs": 104160,
+      "p": 0.476942
+    },
+    {
+      "text": " los",
+      "fromMs": 103430,
+      "toMs": 103630,
+      "dtwMs": 104160,
+      "p": 0.993006
+    },
+    {
+      "text": " que",
+      "fromMs": 103630,
+      "toMs": 103830,
+      "dtwMs": 104320,
+      "p": 0.999895
+    },
+    {
+      "text": " qued",
+      "fromMs": 103830,
+      "toMs": 104100,
+      "dtwMs": 104640,
+      "p": 0.999024
+    },
+    {
+      "text": "an",
+      "fromMs": 104100,
+      "toMs": 104230,
+      "dtwMs": 104780,
+      "p": 0.999868
+    },
+    {
+      "text": ",",
+      "fromMs": 104230,
+      "toMs": 104360,
+      "dtwMs": 104900,
+      "p": 0.562295
+    },
+    {
+      "text": " de",
+      "fromMs": 104360,
+      "toMs": 104490,
+      "dtwMs": 104960,
+      "p": 0.992097
+    },
+    {
+      "text": " a",
+      "fromMs": 104490,
+      "toMs": 104550,
+      "dtwMs": 105160,
+      "p": 0.902772
+    },
+    {
+      "text": " poquito",
+      "fromMs": 104550,
+      "toMs": 105000,
+      "dtwMs": 105340,
+      "p": 0.789954
+    },
+    {
+      "text": ".",
+      "fromMs": 105140,
+      "toMs": 105300,
+      "dtwMs": 105840,
+      "p": 0.99987
+    },
+    {
+      "text": " Algun",
+      "fromMs": 106880,
+      "toMs": 106880,
+      "dtwMs": 107060,
+      "p": 0.963483
+    },
+    {
+      "text": "os",
+      "fromMs": 106880,
+      "toMs": 106880,
+      "dtwMs": 107220,
+      "p": 0.952305
+    },
+    {
+      "text": " ll",
+      "fromMs": 106880,
+      "toMs": 106880,
+      "dtwMs": 107380,
+      "p": 0.959743
+    },
+    {
+      "text": "enen",
+      "fromMs": 106880,
+      "toMs": 106880,
+      "dtwMs": 107480,
+      "p": 0.975307
+    },
+    {
+      "text": " ese",
+      "fromMs": 106890,
+      "toMs": 106890,
+      "dtwMs": 107700,
+      "p": 0.979722
+    },
+    {
+      "text": " espacio",
+      "fromMs": 106910,
+      "toMs": 107620,
+      "dtwMs": 108160,
+      "p": 0.999918
+    },
+    {
+      "text": ",",
+      "fromMs": 107620,
+      "toMs": 107820,
+      "dtwMs": 108400,
+      "p": 0.420055
+    },
+    {
+      "text": " perfect",
+      "fromMs": 107820,
+      "toMs": 108520,
+      "dtwMs": 108720,
+      "p": 0.9967
+    },
+    {
+      "text": "o",
+      "fromMs": 108540,
+      "toMs": 108630,
+      "dtwMs": 108960,
+      "p": 0.999866
+    },
+    {
+      "text": ".",
+      "fromMs": 108630,
+      "toMs": 108920,
+      "dtwMs": 109040,
+      "p": 0.989989
+    },
+    {
+      "text": " Y",
+      "fromMs": 109060,
+      "toMs": 109060,
+      "dtwMs": 109100,
+      "p": 0.998264
+    },
+    {
+      "text": " abajo",
+      "fromMs": 109070,
+      "toMs": 109400,
+      "dtwMs": 109420,
+      "p": 0.998317
+    },
+    {
+      "text": " de",
+      "fromMs": 109400,
+      "toMs": 109540,
+      "dtwMs": 109600,
+      "p": 0.989023
+    },
+    {
+      "text": " todo",
+      "fromMs": 109540,
+      "toMs": 109820,
+      "dtwMs": 109860,
+      "p": 0.92487
+    },
+    {
+      "text": ",",
+      "fromMs": 109820,
+      "toMs": 109960,
+      "dtwMs": 110160,
+      "p": 0.619607
+    },
+    {
+      "text": " nos",
+      "fromMs": 109960,
+      "toMs": 110170,
+      "dtwMs": 110480,
+      "p": 0.991454
+    },
+    {
+      "text": " sent",
+      "fromMs": 110170,
+      "toMs": 110450,
+      "dtwMs": 110700,
+      "p": 0.999752
+    },
+    {
+      "text": "amos",
+      "fromMs": 110450,
+      "toMs": 110730,
+      "dtwMs": 110920,
+      "p": 0.999971
+    },
+    {
+      "text": ",",
+      "fromMs": 110730,
+      "toMs": 110920,
+      "dtwMs": 111000,
+      "p": 0.978678
+    },
+    {
+      "text": " hacemos",
+      "fromMs": 110920,
+      "toMs": 111390,
+      "dtwMs": 111220,
+      "p": 0.93851
+    },
+    {
+      "text": " lugar",
+      "fromMs": 111390,
+      "toMs": 111720,
+      "dtwMs": 111600,
+      "p": 0.992214
+    },
+    {
+      "text": " ahí",
+      "fromMs": 111720,
+      "toMs": 111920,
+      "dtwMs": 112040,
+      "p": 0.765588
+    },
+    {
+      "text": ".",
+      "fromMs": 111920,
+      "toMs": 112140,
+      "dtwMs": 112820,
+      "p": 0.999678
+    },
+    {
+      "text": " Bien",
+      "fromMs": 113400,
+      "toMs": 113400,
+      "dtwMs": 113520,
+      "p": 0.804565
+    },
+    {
+      "text": ",",
+      "fromMs": 113400,
+      "toMs": 113400,
+      "dtwMs": 113620,
+      "p": 0.972227
+    },
+    {
+      "text": " más",
+      "fromMs": 113400,
+      "toMs": 113400,
+      "dtwMs": 114120,
+      "p": 0.885748
+    },
+    {
+      "text": " ad",
+      "fromMs": 113400,
+      "toMs": 113400,
+      "dtwMs": 114340,
+      "p": 0.999722
+    },
+    {
+      "text": "ent",
+      "fromMs": 113410,
+      "toMs": 113740,
+      "dtwMs": 114500,
+      "p": 0.999947
+    },
+    {
+      "text": "ro",
+      "fromMs": 113740,
+      "toMs": 113970,
+      "dtwMs": 114620,
+      "p": 0.999996
+    },
+    {
+      "text": ",",
+      "fromMs": 113970,
+      "toMs": 114200,
+      "dtwMs": 114780,
+      "p": 0.962509
+    },
+    {
+      "text": " bien",
+      "fromMs": 114200,
+      "toMs": 114660,
+      "dtwMs": 114920,
+      "p": 0.999186
+    },
+    {
+      "text": ".",
+      "fromMs": 114660,
+      "toMs": 115020,
+      "dtwMs": 115200,
+      "p": 0.982219
+    },
+    {
+      "text": " Perfect",
+      "fromMs": 115450,
+      "toMs": 115570,
+      "dtwMs": 115600,
+      "p": 0.999115
+    },
+    {
+      "text": "o",
+      "fromMs": 115570,
+      "toMs": 115640,
+      "dtwMs": 115860,
+      "p": 0.999985
+    },
+    {
+      "text": ",",
+      "fromMs": 115640,
+      "toMs": 115780,
+      "dtwMs": 115920,
+      "p": 0.84215
+    },
+    {
+      "text": " el",
+      "fromMs": 115790,
+      "toMs": 115940,
+      "dtwMs": 116020,
+      "p": 0.998961
+    },
+    {
+      "text": " be",
+      "fromMs": 115940,
+      "toMs": 116090,
+      "dtwMs": 116220,
+      "p": 0.999363
+    },
+    {
+      "text": "bé",
+      "fromMs": 116090,
+      "toMs": 116240,
+      "dtwMs": 116440,
+      "p": 0.999763
+    },
+    {
+      "text": ".",
+      "fromMs": 116240,
+      "toMs": 116520,
+      "dtwMs": 117800,
+      "p": 0.999853
+    },
+    {
+      "text": " ¡",
+      "fromMs": 117960,
+      "toMs": 117960,
+      "dtwMs": 117860,
+      "p": 0.323558
+    },
+    {
+      "text": "Gen",
+      "fromMs": 117960,
+      "toMs": 117960,
+      "dtwMs": 118160,
+      "p": 0.355081
+    },
+    {
+      "text": "ial",
+      "fromMs": 117960,
+      "toMs": 117960,
+      "dtwMs": 118500,
+      "p": 0.985253
+    },
+    {
+      "text": "!",
+      "fromMs": 117970,
+      "toMs": 118480,
+      "dtwMs": 119080,
+      "p": 0.999582
+    },
+    {
+      "text": " Sal",
+      "fromMs": 120000,
+      "toMs": 120000,
+      "dtwMs": 119960,
+      "p": 0.991251
+    },
+    {
+      "text": "uden",
+      "fromMs": 120000,
+      "toMs": 120000,
+      "dtwMs": 120240,
+      "p": 0.949577
+    },
+    {
+      "text": ".",
+      "fromMs": 120010,
+      "toMs": 120240,
+      "dtwMs": 120520,
+      "p": 0.999962
+    },
+    {
+      "text": " Sal",
+      "fromMs": 120250,
+      "toMs": 120500,
+      "dtwMs": 120680,
+      "p": 0.944136
+    },
+    {
+      "text": "udos",
+      "fromMs": 120500,
+      "toMs": 120850,
+      "dtwMs": 120940,
+      "p": 0.769732
+    },
+    {
+      "text": ".",
+      "fromMs": 120850,
+      "toMs": 121120,
+      "dtwMs": 121800,
+      "p": 0.99895
+    },
+    {
+      "text": " Hola",
+      "fromMs": 121900,
+      "toMs": 121900,
+      "dtwMs": 122060,
+      "p": 0.712504
+    },
+    {
+      "text": ",",
+      "fromMs": 121900,
+      "toMs": 121900,
+      "dtwMs": 122140,
+      "p": 0.916403
+    },
+    {
+      "text": " mam",
+      "fromMs": 121910,
+      "toMs": 122130,
+      "dtwMs": 122340,
+      "p": 0.901213
+    },
+    {
+      "text": "á",
+      "fromMs": 122130,
+      "toMs": 122240,
+      "dtwMs": 122480,
+      "p": 0.995178
+    },
+    {
+      "text": ".",
+      "fromMs": 122240,
+      "toMs": 122600,
+      "dtwMs": 123180,
+      "p": 0.999905
+    },
+    {
+      "text": " Muy",
+      "fromMs": 123320,
+      "toMs": 123320,
+      "dtwMs": 123560,
+      "p": 0.974529
+    },
+    {
+      "text": " bien",
+      "fromMs": 123330,
+      "toMs": 123650,
+      "dtwMs": 123980,
+      "p": 0.999878
+    },
+    {
+      "text": ".",
+      "fromMs": 123650,
+      "toMs": 124100,
+      "dtwMs": 124940,
+      "p": 0.996841
+    },
+    {
+      "text": " Gracias",
+      "fromMs": 124960,
+      "toMs": 124960,
+      "dtwMs": 125140,
+      "p": 0.52357
+    },
+    {
+      "text": ".",
+      "fromMs": 124970,
+      "toMs": 125160,
+      "dtwMs": 125660,
+      "p": 0.754916
+    },
+    {
+      "text": " Gracias",
+      "fromMs": 125960,
+      "toMs": 125960,
+      "dtwMs": 126280,
+      "p": 0.870905
+    },
+    {
+      "text": ".",
+      "fromMs": 125970,
+      "toMs": 126280,
+      "dtwMs": 126440,
+      "p": 0.984412
+    },
+    {
+      "text": " Gracias",
+      "fromMs": 126320,
+      "toMs": 126330,
+      "dtwMs": 126440,
+      "p": 0.874147
+    },
+    {
+      "text": ".",
+      "fromMs": 126330,
+      "toMs": 126360,
+      "dtwMs": 126440,
+      "p": 0.975197
+    },
+    {
+      "text": " Gracias",
+      "fromMs": 126400,
+      "toMs": 126430,
+      "dtwMs": 126440,
+      "p": 0.901549
+    },
+    {
+      "text": ".",
+      "fromMs": 126430,
+      "toMs": 126460,
+      "dtwMs": 126440,
+      "p": 0.974397
+    }
+  ]
+}

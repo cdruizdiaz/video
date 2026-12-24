@@ -1,0 +1,99 @@
+{
+  "archivo": "vc_00162.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13536,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6320,
+      "texto": "¡Muestranme la popó de dinosaurio!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 190,
+      "dtwMs": 800,
+      "p": 0.177773
+    },
+    {
+      "text": "M",
+      "fromMs": 190,
+      "toMs": 370,
+      "dtwMs": 4540,
+      "p": 0.479285
+    },
+    {
+      "text": "uest",
+      "fromMs": 370,
+      "toMs": 1160,
+      "dtwMs": 4720,
+      "p": 0.27003
+    },
+    {
+      "text": "ran",
+      "fromMs": 1160,
+      "toMs": 1750,
+      "dtwMs": 4920,
+      "p": 0.736617
+    },
+    {
+      "text": "me",
+      "fromMs": 1750,
+      "toMs": 2140,
+      "dtwMs": 5080,
+      "p": 0.998599
+    },
+    {
+      "text": " la",
+      "fromMs": 2140,
+      "toMs": 2530,
+      "dtwMs": 5220,
+      "p": 0.928937
+    },
+    {
+      "text": " pop",
+      "fromMs": 2530,
+      "toMs": 3120,
+      "dtwMs": 5540,
+      "p": 0.409154
+    },
+    {
+      "text": "ó",
+      "fromMs": 3120,
+      "toMs": 3310,
+      "dtwMs": 5640,
+      "p": 0.490806
+    },
+    {
+      "text": " de",
+      "fromMs": 3310,
+      "toMs": 3690,
+      "dtwMs": 5740,
+      "p": 0.94243
+    },
+    {
+      "text": " dinosaur",
+      "fromMs": 3700,
+      "toMs": 5250,
+      "dtwMs": 6140,
+      "p": 0.960185
+    },
+    {
+      "text": "io",
+      "fromMs": 5360,
+      "toMs": 5660,
+      "dtwMs": 6300,
+      "p": 0.776066
+    },
+    {
+      "text": "!",
+      "fromMs": 5660,
+      "toMs": 6320,
+      "dtwMs": 6300,
+      "p": 0.997352
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "archivo": "IMG_0120.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13588,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 12420,
+      "texto": "¿Vamos? Sí. Pero solo el archivo digital que contiene la documentación firmada digitalmente tiene valor jurídico de original. La copia impresa, no. ¿De nuevo la copia? La copia impresa, no."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 0,
+      "toMs": 110,
+      "dtwMs": 280,
+      "p": 0.332108
+    },
+    {
+      "text": "V",
+      "fromMs": 110,
+      "toMs": 220,
+      "dtwMs": 440,
+      "p": 0.518639
+    },
+    {
+      "text": "amos",
+      "fromMs": 320,
+      "toMs": 660,
+      "dtwMs": 580,
+      "p": 0.973611
+    },
+    {
+      "text": "?",
+      "fromMs": 660,
+      "toMs": 970,
+      "dtwMs": 880,
+      "p": 0.985199
+    },
+    {
+      "text": " Sí",
+      "fromMs": 1090,
+      "toMs": 2310,
+      "dtwMs": 1240,
+      "p": 0.375875
+    },
+    {
+      "text": ".",
+      "fromMs": 2310,
+      "toMs": 2500,
+      "dtwMs": 2340,
+      "p": 0.346696
+    },
+    {
+      "text": " Pero",
+      "fromMs": 2500,
+      "toMs": 2740,
+      "dtwMs": 2840,
+      "p": 0.694604
+    },
+    {
+      "text": " solo",
+      "fromMs": 2740,
+      "toMs": 2920,
+      "dtwMs": 3100,
+      "p": 0.367309
+    },
+    {
+      "text": " el",
+      "fromMs": 3000,
+      "toMs": 3100,
+      "dtwMs": 3240,
+      "p": 0.992006
+    },
+    {
+      "text": " arch",
+      "fromMs": 3100,
+      "toMs": 3340,
+      "dtwMs": 3420,
+      "p": 0.957067
+    },
+    {
+      "text": "ivo",
+      "fromMs": 3340,
+      "toMs": 3560,
+      "dtwMs": 3540,
+      "p": 0.999136
+    },
+    {
+      "text": " digital",
+      "fromMs": 3560,
+      "toMs": 3900,
+      "dtwMs": 3880,
+      "p": 0.982069
+    },
+    {
+      "text": " que",
+      "fromMs": 3900,
+      "toMs": 4110,
+      "dtwMs": 4100,
+      "p": 0.845479
+    },
+    {
+      "text": " cont",
+      "fromMs": 4150,
+      "toMs": 4280,
+      "dtwMs": 4320,
+      "p": 0.98413
+    },
+    {
+      "text": "iene",
+      "fromMs": 4280,
+      "toMs": 4440,
+      "dtwMs": 4440,
+      "p": 0.993403
+    },
+    {
+      "text": " la",
+      "fromMs": 4440,
+      "toMs": 4560,
+      "dtwMs": 4560,
+      "p": 0.941208
+    },
+    {
+      "text": " document",
+      "fromMs": 4560,
+      "toMs": 4830,
+      "dtwMs": 4840,
+      "p": 0.927377
+    },
+    {
+      "text": "ación",
+      "fromMs": 4830,
+      "toMs": 4990,
+      "dtwMs": 5160,
+      "p": 0.998281
+    },
+    {
+      "text": " firm",
+      "fromMs": 5010,
+      "toMs": 5320,
+      "dtwMs": 5420,
+      "p": 0.775255
+    },
+    {
+      "text": "ada",
+      "fromMs": 5320,
+      "toMs": 5560,
+      "dtwMs": 5540,
+      "p": 0.997459
+    },
+    {
+      "text": " digital",
+      "fromMs": 5560,
+      "toMs": 5950,
+      "dtwMs": 5820,
+      "p": 0.804545
+    },
+    {
+      "text": "mente",
+      "fromMs": 5950,
+      "toMs": 6240,
+      "dtwMs": 6200,
+      "p": 0.998997
+    },
+    {
+      "text": " tiene",
+      "fromMs": 6240,
+      "toMs": 6560,
+      "dtwMs": 6520,
+      "p": 0.714751
+    },
+    {
+      "text": " valor",
+      "fromMs": 6560,
+      "toMs": 6820,
+      "dtwMs": 6800,
+      "p": 0.890856
+    },
+    {
+      "text": " jur",
+      "fromMs": 6820,
+      "toMs": 6990,
+      "dtwMs": 7040,
+      "p": 0.857873
+    },
+    {
+      "text": "íd",
+      "fromMs": 6990,
+      "toMs": 7100,
+      "dtwMs": 7160,
+      "p": 0.999018
+    },
+    {
+      "text": "ico",
+      "fromMs": 7100,
+      "toMs": 7280,
+      "dtwMs": 7280,
+      "p": 0.999199
+    },
+    {
+      "text": " de",
+      "fromMs": 7280,
+      "toMs": 7400,
+      "dtwMs": 7380,
+      "p": 0.89735
+    },
+    {
+      "text": " original",
+      "fromMs": 7400,
+      "toMs": 7760,
+      "dtwMs": 7720,
+      "p": 0.865907
+    },
+    {
+      "text": ".",
+      "fromMs": 7760,
+      "toMs": 8000,
+      "dtwMs": 8200,
+      "p": 0.833515
+    },
+    {
+      "text": " La",
+      "fromMs": 8000,
+      "toMs": 8230,
+      "dtwMs": 8580,
+      "p": 0.39153
+    },
+    {
+      "text": " cop",
+      "fromMs": 8230,
+      "toMs": 8580,
+      "dtwMs": 8740,
+      "p": 0.982307
+    },
+    {
+      "text": "ia",
+      "fromMs": 8580,
+      "toMs": 8820,
+      "dtwMs": 8780,
+      "p": 0.997598
+    },
+    {
+      "text": " impres",
+      "fromMs": 8820,
+      "toMs": 9150,
+      "dtwMs": 8920,
+      "p": 0.961736
+    },
+    {
+      "text": "a",
+      "fromMs": 9150,
+      "toMs": 9200,
+      "dtwMs": 9140,
+      "p": 0.999586
+    },
+    {
+      "text": ",",
+      "fromMs": 9200,
+      "toMs": 9310,
+      "dtwMs": 9240,
+      "p": 0.550154
+    },
+    {
+      "text": " no",
+      "fromMs": 9310,
+      "toMs": 9440,
+      "dtwMs": 9440,
+      "p": 0.950456
+    },
+    {
+      "text": ".",
+      "fromMs": 9440,
+      "toMs": 9510,
+      "dtwMs": 10120,
+      "p": 0.900064
+    },
+    {
+      "text": " ¿",
+      "fromMs": 9660,
+      "toMs": 9750,
+      "dtwMs": 10480,
+      "p": 0.405398
+    },
+    {
+      "text": "De",
+      "fromMs": 9750,
+      "toMs": 9900,
+      "dtwMs": 10560,
+      "p": 0.987866
+    },
+    {
+      "text": " nuevo",
+      "fromMs": 9900,
+      "toMs": 10300,
+      "dtwMs": 10700,
+      "p": 0.959633
+    },
+    {
+      "text": " la",
+      "fromMs": 10340,
+      "toMs": 10460,
+      "dtwMs": 10840,
+      "p": 0.964154
+    },
+    {
+      "text": " cop",
+      "fromMs": 10460,
+      "toMs": 10700,
+      "dtwMs": 11040,
+      "p": 0.996263
+    },
+    {
+      "text": "ia",
+      "fromMs": 10700,
+      "toMs": 10850,
+      "dtwMs": 11120,
+      "p": 0.997978
+    },
+    {
+      "text": "?",
+      "fromMs": 10850,
+      "toMs": 11110,
+      "dtwMs": 11260,
+      "p": 0.996749
+    },
+    {
+      "text": " La",
+      "fromMs": 11110,
+      "toMs": 11230,
+      "dtwMs": 11560,
+      "p": 0.940527
+    },
+    {
+      "text": " cop",
+      "fromMs": 11240,
+      "toMs": 11420,
+      "dtwMs": 11760,
+      "p": 0.99815
+    },
+    {
+      "text": "ia",
+      "fromMs": 11420,
+      "toMs": 11540,
+      "dtwMs": 11800,
+      "p": 0.999323
+    },
+    {
+      "text": " impres",
+      "fromMs": 11540,
+      "toMs": 11910,
+      "dtwMs": 11960,
+      "p": 0.996744
+    },
+    {
+      "text": "a",
+      "fromMs": 11910,
+      "toMs": 11970,
+      "dtwMs": 12140,
+      "p": 0.999838
+    },
+    {
+      "text": ",",
+      "fromMs": 11970,
+      "toMs": 12080,
+      "dtwMs": 12320,
+      "p": 0.982834
+    },
+    {
+      "text": " no",
+      "fromMs": 12080,
+      "toMs": 12190,
+      "dtwMs": 12400,
+      "p": 0.996902
+    },
+    {
+      "text": ".",
+      "fromMs": 12250,
+      "toMs": 12420,
+      "dtwMs": 12400,
+      "p": 0.978923
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "archivo": "c0320.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2460,
+      "texto": "A ver, ¿qué trajeron?"
+    },
+    {
+      "desdeMs": 2940,
+      "hastaMs": 4180,
+      "texto": "Yo compré mucho oro."
+    },
+    {
+      "desdeMs": 4540,
+      "hastaMs": 5400,
+      "texto": "¿Mucho oro vos?"
+    },
+    {
+      "desdeMs": 7460,
+      "hastaMs": 8300,
+      "texto": "¿Y vos?"
+    },
+    {
+      "desdeMs": 10460,
+      "hastaMs": 11480,
+      "texto": "Pero como..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " A",
+      "fromMs": 30,
+      "toMs": 410,
+      "dtwMs": 1380,
+      "p": 0.303981
+    },
+    {
+      "text": " ver",
+      "fromMs": 410,
+      "toMs": 1640,
+      "dtwMs": 1600,
+      "p": 0.99882
+    },
+    {
+      "text": ",",
+      "fromMs": 1640,
+      "toMs": 1720,
+      "dtwMs": 1760,
+      "p": 0.770494
+    },
+    {
+      "text": " ¿",
+      "fromMs": 1740,
+      "toMs": 1770,
+      "dtwMs": 1780,
+      "p": 0.917898
+    },
+    {
+      "text": "qué",
+      "fromMs": 1770,
+      "toMs": 1910,
+      "dtwMs": 1800,
+      "p": 0.985372
+    },
+    {
+      "text": " tra",
+      "fromMs": 1910,
+      "toMs": 2050,
+      "dtwMs": 1960,
+      "p": 0.999613
+    },
+    {
+      "text": "jer",
+      "fromMs": 2050,
+      "toMs": 2190,
+      "dtwMs": 2180,
+      "p": 0.999115
+    },
+    {
+      "text": "on",
+      "fromMs": 2190,
+      "toMs": 2280,
+      "dtwMs": 2420,
+      "p": 0.907603
+    },
+    {
+      "text": "?",
+      "fromMs": 2280,
+      "toMs": 2460,
+      "dtwMs": 2900,
+      "p": 0.998032
+    },
+    {
+      "text": " Yo",
+      "fromMs": 2940,
+      "toMs": 2940,
+      "dtwMs": 3260,
+      "p": 0.830066
+    },
+    {
+      "text": " comp",
+      "fromMs": 2950,
+      "toMs": 3000,
+      "dtwMs": 3500,
+      "p": 0.988996
+    },
+    {
+      "text": "ré",
+      "fromMs": 3000,
+      "toMs": 3180,
+      "dtwMs": 3600,
+      "p": 0.984643
+    },
+    {
+      "text": " mucho",
+      "fromMs": 3180,
+      "toMs": 3630,
+      "dtwMs": 3920,
+      "p": 0.83175
+    },
+    {
+      "text": " oro",
+      "fromMs": 3630,
+      "toMs": 3900,
+      "dtwMs": 4180,
+      "p": 0.999213
+    },
+    {
+      "text": ".",
+      "fromMs": 3900,
+      "toMs": 4180,
+      "dtwMs": 4540,
+      "p": 0.530214
+    },
+    {
+      "text": " ¿",
+      "fromMs": 4540,
+      "toMs": 4540,
+      "dtwMs": 4560,
+      "p": 0.989313
+    },
+    {
+      "text": "M",
+      "fromMs": 4540,
+      "toMs": 4540,
+      "dtwMs": 4680,
+      "p": 0.988708
+    },
+    {
+      "text": "uch",
+      "fromMs": 4550,
+      "toMs": 4580,
+      "dtwMs": 4820,
+      "p": 0.999316
+    },
+    {
+      "text": "o",
+      "fromMs": 4580,
+      "toMs": 4660,
+      "dtwMs": 4860,
+      "p": 0.999945
+    },
+    {
+      "text": " oro",
+      "fromMs": 4660,
+      "toMs": 4900,
+      "dtwMs": 5080,
+      "p": 0.999958
+    },
+    {
+      "text": " vos",
+      "fromMs": 4900,
+      "toMs": 5140,
+      "dtwMs": 5340,
+      "p": 0.793857
+    },
+    {
+      "text": "?",
+      "fromMs": 5140,
+      "toMs": 5400,
+      "dtwMs": 5540,
+      "p": 0.999935
+    },
+    {
+      "text": " ¿",
+      "fromMs": 7460,
+      "toMs": 7460,
+      "dtwMs": 6740,
+      "p": 0.962671
+    },
+    {
+      "text": "Y",
+      "fromMs": 7460,
+      "toMs": 7460,
+      "dtwMs": 8040,
+      "p": 0.999163
+    },
+    {
+      "text": " vos",
+      "fromMs": 7460,
+      "toMs": 7460,
+      "dtwMs": 8260,
+      "p": 0.999865
+    },
+    {
+      "text": "?",
+      "fromMs": 7490,
+      "toMs": 8300,
+      "dtwMs": 9160,
+      "p": 0.999855
+    },
+    {
+      "text": " Pero",
+      "fromMs": 10460,
+      "toMs": 10460,
+      "dtwMs": 11120,
+      "p": 0.923881
+    },
+    {
+      "text": " como",
+      "fromMs": 10460,
+      "toMs": 10460,
+      "dtwMs": 11340,
+      "p": 0.979518
+    },
+    {
+      "text": "...",
+      "fromMs": 10490,
+      "toMs": 11480,
+      "dtwMs": 11460,
+      "p": 0.95344
+    }
+  ]
+}

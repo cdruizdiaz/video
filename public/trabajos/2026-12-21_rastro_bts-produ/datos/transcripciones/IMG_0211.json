@@ -1,0 +1,155 @@
+{
+  "archivo": "IMG_0211.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6300,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6300,
+      "texto": "cạm, cạm, cạm, cạm, cạm."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 0,
+      "toMs": 2110,
+      "dtwMs": 3280,
+      "p": 0.17301
+    },
+    {
+      "text": "ạ",
+      "fromMs": 2110,
+      "toMs": 4190,
+      "dtwMs": 6240,
+      "p": 0.000941392
+    },
+    {
+      "text": "m",
+      "fromMs": 4190,
+      "toMs": 6290,
+      "dtwMs": 6240,
+      "p": 0.454339
+    },
+    {
+      "text": ",",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6240,
+      "p": 0.144537
+    },
+    {
+      "text": " c",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6240,
+      "p": 0.375169
+    },
+    {
+      "text": "ạ",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6240,
+      "p": 0.696934
+    },
+    {
+      "text": "m",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6240,
+      "p": 0.62568
+    },
+    {
+      "text": ",",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.643237
+    },
+    {
+      "text": " c",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.524178
+    },
+    {
+      "text": "ạ",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.941163
+    },
+    {
+      "text": "m",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.924399
+    },
+    {
+      "text": ",",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.639424
+    },
+    {
+      "text": " c",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.7595
+    },
+    {
+      "text": "ạ",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.964254
+    },
+    {
+      "text": "m",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.982095
+    },
+    {
+      "text": ",",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.664832
+    },
+    {
+      "text": " c",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.849811
+    },
+    {
+      "text": "ạ",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.973295
+    },
+    {
+      "text": "m",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.991278
+    },
+    {
+      "text": ".",
+      "fromMs": 6290,
+      "toMs": 6290,
+      "dtwMs": 6260,
+      "p": 0.159393
+    }
+  ]
+}

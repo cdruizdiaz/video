@@ -271,3 +271,18 @@ const reelEd6: ReelDocbaProps = {
   placa: { ...reelEd.placa, inicioS: PLACA6, durS: r(FIN6 - PLACA6) },
 };
 composiciones.push({ id: "docba-r2-nov-editado6", component: ReelDocba, durationInFrames: duracionReelDocba(reelEd6), defaultProps: reelEd6, salida: "r2-nov-editado_9x16" });
+
+// ---------- R2 editado v9 (2026-11-26) ----------
+// Igual a la v8, pero los textos del primer plano ("¿Necesitás un espacio para cerrar el año con tu equipo?") pasan de Gabriella Heavy
+// naranja a la letra de los subtítulos (IBM Plex Sans Condensed Medium blanca, mismo tamaño y sombra), en el mismo lugar (centro a 590 px) y con los mismos tiempos.
+const reelEd9: ReelDocbaProps = {
+  ...reelEd6,
+  // "para cerrar el año" y "con tu equipo?" en una sola línea cada uno (pedido de la usuaria, 2026-11-26)
+  rotulos: [
+    rot("¿Necesitás", 0.16, 0.68),
+    rot("un espacio", 0.68, 1.18),
+    rot("para cerrar el año", 1.18, 1.96),
+    rot("con tu equipo?", 1.96, 2.63),
+  ].map(({ texto, inicioS, finS, centroY }) => ({ texto, inicioS, finS, centroY, estilo: "subtitulo" as const })),
+};
+composiciones.push({ id: "docba-r2-nov-editado9", component: ReelDocba, durationInFrames: duracionReelDocba(reelEd9), defaultProps: reelEd9, salida: "r2-nov-editado_9x16" });

@@ -1,0 +1,191 @@
+{
+  "archivo": "IMG_0270.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5865,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        3810
+      ],
+      [
+        4555,
+        5865
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5865,
+      "texto": "acompáñame a buscar el micro que perdimos en el medio de la producción, donde estará?"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ac",
+      "fromMs": 0,
+      "toMs": 130,
+      "dtwMs": 380,
+      "p": 0.202632
+    },
+    {
+      "text": "omp",
+      "fromMs": 250,
+      "toMs": 330,
+      "dtwMs": 580,
+      "p": 0.872082
+    },
+    {
+      "text": "á",
+      "fromMs": 380,
+      "toMs": 390,
+      "dtwMs": 660,
+      "p": 0.950222
+    },
+    {
+      "text": "ñ",
+      "fromMs": 390,
+      "toMs": 450,
+      "dtwMs": 740,
+      "p": 0.997621
+    },
+    {
+      "text": "ame",
+      "fromMs": 450,
+      "toMs": 650,
+      "dtwMs": 880,
+      "p": 0.891659
+    },
+    {
+      "text": " a",
+      "fromMs": 650,
+      "toMs": 710,
+      "dtwMs": 980,
+      "p": 0.976915
+    },
+    {
+      "text": " buscar",
+      "fromMs": 710,
+      "toMs": 1040,
+      "dtwMs": 1240,
+      "p": 0.982338
+    },
+    {
+      "text": " el",
+      "fromMs": 1140,
+      "toMs": 1240,
+      "dtwMs": 1380,
+      "p": 0.972663
+    },
+    {
+      "text": " micro",
+      "fromMs": 1240,
+      "toMs": 1640,
+      "dtwMs": 1600,
+      "p": 0.945472
+    },
+    {
+      "text": " que",
+      "fromMs": 1640,
+      "toMs": 1790,
+      "dtwMs": 1780,
+      "p": 0.960048
+    },
+    {
+      "text": " perd",
+      "fromMs": 1790,
+      "toMs": 1990,
+      "dtwMs": 2040,
+      "p": 0.991002
+    },
+    {
+      "text": "imos",
+      "fromMs": 1990,
+      "toMs": 2200,
+      "dtwMs": 2300,
+      "p": 0.988814
+    },
+    {
+      "text": " en",
+      "fromMs": 2200,
+      "toMs": 2280,
+      "dtwMs": 2580,
+      "p": 0.940464
+    },
+    {
+      "text": " el",
+      "fromMs": 2470,
+      "toMs": 2500,
+      "dtwMs": 2680,
+      "p": 0.950193
+    },
+    {
+      "text": " medio",
+      "fromMs": 2500,
+      "toMs": 2890,
+      "dtwMs": 2820,
+      "p": 0.962065
+    },
+    {
+      "text": " de",
+      "fromMs": 2890,
+      "toMs": 3030,
+      "dtwMs": 2940,
+      "p": 0.980355
+    },
+    {
+      "text": " la",
+      "fromMs": 3080,
+      "toMs": 3190,
+      "dtwMs": 3020,
+      "p": 0.990424
+    },
+    {
+      "text": " producción",
+      "fromMs": 3190,
+      "toMs": 3600,
+      "dtwMs": 3440,
+      "p": 0.976222
+    },
+    {
+      "text": ",",
+      "fromMs": 4565,
+      "toMs": 4705,
+      "dtwMs": 3740,
+      "p": 0.190964
+    },
+    {
+      "text": " donde",
+      "fromMs": 4775,
+      "toMs": 5215,
+      "dtwMs": 4945,
+      "p": 0.262388
+    },
+    {
+      "text": " estar",
+      "fromMs": 5215,
+      "toMs": 5695,
+      "dtwMs": 5125,
+      "p": 0.925969
+    },
+    {
+      "text": "á",
+      "fromMs": 5695,
+      "toMs": 5865,
+      "dtwMs": 5345,
+      "p": 0.998485
+    },
+    {
+      "text": "?",
+      "fromMs": 5865,
+      "toMs": 5865,
+      "dtwMs": 5485,
+      "p": 0.761817
+    }
+  ]
+}

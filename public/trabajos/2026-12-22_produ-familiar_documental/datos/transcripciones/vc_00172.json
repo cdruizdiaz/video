@@ -1,0 +1,118 @@
+{
+  "archivo": "vc_00172.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8032,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1540,
+      "texto": "Unas palabras a la cámara."
+    },
+    {
+      "desdeMs": 2640,
+      "hastaMs": 4080,
+      "texto": "Agradezco la atención."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Un",
+      "fromMs": 10,
+      "toMs": 120,
+      "dtwMs": 400,
+      "p": 0.631706
+    },
+    {
+      "text": "as",
+      "fromMs": 120,
+      "toMs": 240,
+      "dtwMs": 500,
+      "p": 0.998677
+    },
+    {
+      "text": " palabras",
+      "fromMs": 240,
+      "toMs": 750,
+      "dtwMs": 840,
+      "p": 0.998881
+    },
+    {
+      "text": " a",
+      "fromMs": 750,
+      "toMs": 810,
+      "dtwMs": 1120,
+      "p": 0.993894
+    },
+    {
+      "text": " la",
+      "fromMs": 810,
+      "toMs": 930,
+      "dtwMs": 1220,
+      "p": 0.998934
+    },
+    {
+      "text": " cámara",
+      "fromMs": 930,
+      "toMs": 1310,
+      "dtwMs": 1540,
+      "p": 0.899492
+    },
+    {
+      "text": ".",
+      "fromMs": 1310,
+      "toMs": 1540,
+      "dtwMs": 2000,
+      "p": 0.610116
+    },
+    {
+      "text": " A",
+      "fromMs": 2640,
+      "toMs": 2640,
+      "dtwMs": 2680,
+      "p": 0.98572
+    },
+    {
+      "text": "grade",
+      "fromMs": 2640,
+      "toMs": 2640,
+      "dtwMs": 3020,
+      "p": 0.999563
+    },
+    {
+      "text": "z",
+      "fromMs": 2640,
+      "toMs": 2640,
+      "dtwMs": 3240,
+      "p": 0.999849
+    },
+    {
+      "text": "co",
+      "fromMs": 2650,
+      "toMs": 2720,
+      "dtwMs": 3300,
+      "p": 0.999949
+    },
+    {
+      "text": " la",
+      "fromMs": 2720,
+      "toMs": 2980,
+      "dtwMs": 3460,
+      "p": 0.998527
+    },
+    {
+      "text": " atención",
+      "fromMs": 2980,
+      "toMs": 4070,
+      "dtwMs": 4060,
+      "p": 0.997891
+    },
+    {
+      "text": ".",
+      "fromMs": 4070,
+      "toMs": 4080,
+      "dtwMs": 4060,
+      "p": 0.933772
+    }
+  ]
+}

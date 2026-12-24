@@ -1,0 +1,35 @@
+{
+ "texto": "Y nosotras estamos acá para contarlo.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "ini": 54.12,
+   "fin": 54.14
+  },
+  {
+   "palabra": "nosotras",
+   "ini": 54.18,
+   "fin": 54.6
+  },
+  {
+   "palabra": "estamos",
+   "ini": 54.74,
+   "fin": 54.98
+  },
+  {
+   "palabra": "acá",
+   "ini": 55.04,
+   "fin": 55.2
+  },
+  {
+   "palabra": "para",
+   "ini": 55.34,
+   "fin": 55.48
+  },
+  {
+   "palabra": "contarlo.",
+   "ini": 55.58,
+   "fin": 55.98
+  }
+ ]
+}

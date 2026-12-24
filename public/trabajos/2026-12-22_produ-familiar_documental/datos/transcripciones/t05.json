@@ -1,0 +1,568 @@
+{
+  "archivo": "t05.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 21266,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 19600,
+      "texto": "Bueno, a los abuelos obviamente decirles que los quiero mucho, que si bien generalmente pasa mucho tiempo que no nos vemos, saber que siempre están y que hemos pasado cosas muy lindas y que han formado una familia hermosa, así que decirles que los quiero mucho y es muy lindo tener una familia que siempre está atrás y saber que podemos contar con ellos."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Bueno",
+      "fromMs": 140,
+      "toMs": 360,
+      "dtwMs": 600,
+      "p": 0.549567
+    },
+    {
+      "text": ",",
+      "fromMs": 360,
+      "toMs": 500,
+      "dtwMs": 780,
+      "p": 0.758961
+    },
+    {
+      "text": " a",
+      "fromMs": 500,
+      "toMs": 570,
+      "dtwMs": 840,
+      "p": 0.985488
+    },
+    {
+      "text": " los",
+      "fromMs": 570,
+      "toMs": 790,
+      "dtwMs": 960,
+      "p": 0.994547
+    },
+    {
+      "text": " ab",
+      "fromMs": 790,
+      "toMs": 930,
+      "dtwMs": 1120,
+      "p": 0.990361
+    },
+    {
+      "text": "uel",
+      "fromMs": 930,
+      "toMs": 1140,
+      "dtwMs": 1240,
+      "p": 0.999788
+    },
+    {
+      "text": "os",
+      "fromMs": 1140,
+      "toMs": 1320,
+      "dtwMs": 1320,
+      "p": 0.996071
+    },
+    {
+      "text": " obviamente",
+      "fromMs": 1320,
+      "toMs": 1990,
+      "dtwMs": 1680,
+      "p": 0.648721
+    },
+    {
+      "text": " decir",
+      "fromMs": 1990,
+      "toMs": 2310,
+      "dtwMs": 2820,
+      "p": 0.904008
+    },
+    {
+      "text": "les",
+      "fromMs": 2310,
+      "toMs": 2400,
+      "dtwMs": 2920,
+      "p": 0.922671
+    },
+    {
+      "text": " que",
+      "fromMs": 2620,
+      "toMs": 2670,
+      "dtwMs": 3040,
+      "p": 0.990956
+    },
+    {
+      "text": " los",
+      "fromMs": 2670,
+      "toMs": 2850,
+      "dtwMs": 3100,
+      "p": 0.961506
+    },
+    {
+      "text": " quiero",
+      "fromMs": 2850,
+      "toMs": 3220,
+      "dtwMs": 3260,
+      "p": 0.995151
+    },
+    {
+      "text": " mucho",
+      "fromMs": 3220,
+      "toMs": 3580,
+      "dtwMs": 3520,
+      "p": 0.998068
+    },
+    {
+      "text": ",",
+      "fromMs": 3580,
+      "toMs": 3740,
+      "dtwMs": 4260,
+      "p": 0.540186
+    },
+    {
+      "text": " que",
+      "fromMs": 3740,
+      "toMs": 4100,
+      "dtwMs": 4340,
+      "p": 0.727233
+    },
+    {
+      "text": " si",
+      "fromMs": 4260,
+      "toMs": 4350,
+      "dtwMs": 4600,
+      "p": 0.971161
+    },
+    {
+      "text": " bien",
+      "fromMs": 4350,
+      "toMs": 4800,
+      "dtwMs": 4860,
+      "p": 0.985618
+    },
+    {
+      "text": " general",
+      "fromMs": 4800,
+      "toMs": 5280,
+      "dtwMs": 5840,
+      "p": 0.535454
+    },
+    {
+      "text": "mente",
+      "fromMs": 5720,
+      "toMs": 6080,
+      "dtwMs": 6060,
+      "p": 0.999685
+    },
+    {
+      "text": " pasa",
+      "fromMs": 6080,
+      "toMs": 6320,
+      "dtwMs": 6280,
+      "p": 0.856373
+    },
+    {
+      "text": " mucho",
+      "fromMs": 6320,
+      "toMs": 6530,
+      "dtwMs": 6500,
+      "p": 0.951796
+    },
+    {
+      "text": " tiempo",
+      "fromMs": 6540,
+      "toMs": 6760,
+      "dtwMs": 6720,
+      "p": 0.943988
+    },
+    {
+      "text": " que",
+      "fromMs": 6760,
+      "toMs": 6870,
+      "dtwMs": 6880,
+      "p": 0.847141
+    },
+    {
+      "text": " no",
+      "fromMs": 6870,
+      "toMs": 7000,
+      "dtwMs": 6980,
+      "p": 0.985199
+    },
+    {
+      "text": " nos",
+      "fromMs": 7000,
+      "toMs": 7140,
+      "dtwMs": 7100,
+      "p": 0.98413
+    },
+    {
+      "text": " vemos",
+      "fromMs": 7140,
+      "toMs": 7380,
+      "dtwMs": 7360,
+      "p": 0.991198
+    },
+    {
+      "text": ",",
+      "fromMs": 7380,
+      "toMs": 7470,
+      "dtwMs": 8240,
+      "p": 0.861686
+    },
+    {
+      "text": " saber",
+      "fromMs": 7470,
+      "toMs": 7830,
+      "dtwMs": 8520,
+      "p": 0.555708
+    },
+    {
+      "text": " que",
+      "fromMs": 7940,
+      "toMs": 8190,
+      "dtwMs": 8660,
+      "p": 0.99602
+    },
+    {
+      "text": " siempre",
+      "fromMs": 8390,
+      "toMs": 8730,
+      "dtwMs": 8880,
+      "p": 0.998313
+    },
+    {
+      "text": " están",
+      "fromMs": 8760,
+      "toMs": 9200,
+      "dtwMs": 9120,
+      "p": 0.991018
+    },
+    {
+      "text": " y",
+      "fromMs": 9200,
+      "toMs": 9280,
+      "dtwMs": 9960,
+      "p": 0.954707
+    },
+    {
+      "text": " que",
+      "fromMs": 9280,
+      "toMs": 9480,
+      "dtwMs": 10360,
+      "p": 0.979429
+    },
+    {
+      "text": " hemos",
+      "fromMs": 9490,
+      "toMs": 9630,
+      "dtwMs": 10480,
+      "p": 0.996493
+    },
+    {
+      "text": " pasado",
+      "fromMs": 10230,
+      "toMs": 10420,
+      "dtwMs": 10740,
+      "p": 0.998502
+    },
+    {
+      "text": " cosas",
+      "fromMs": 10420,
+      "toMs": 10830,
+      "dtwMs": 11020,
+      "p": 0.997666
+    },
+    {
+      "text": " muy",
+      "fromMs": 10830,
+      "toMs": 11070,
+      "dtwMs": 11240,
+      "p": 0.999125
+    },
+    {
+      "text": " l",
+      "fromMs": 11070,
+      "toMs": 11140,
+      "dtwMs": 11340,
+      "p": 0.997054
+    },
+    {
+      "text": "ind",
+      "fromMs": 11150,
+      "toMs": 11390,
+      "dtwMs": 11440,
+      "p": 0.999926
+    },
+    {
+      "text": "as",
+      "fromMs": 11390,
+      "toMs": 11570,
+      "dtwMs": 11560,
+      "p": 0.999931
+    },
+    {
+      "text": " y",
+      "fromMs": 11590,
+      "toMs": 11640,
+      "dtwMs": 11740,
+      "p": 0.94833
+    },
+    {
+      "text": " que",
+      "fromMs": 11640,
+      "toMs": 11750,
+      "dtwMs": 11820,
+      "p": 0.996795
+    },
+    {
+      "text": " han",
+      "fromMs": 11760,
+      "toMs": 11880,
+      "dtwMs": 11880,
+      "p": 0.982658
+    },
+    {
+      "text": " form",
+      "fromMs": 11880,
+      "toMs": 12040,
+      "dtwMs": 12060,
+      "p": 0.999155
+    },
+    {
+      "text": "ado",
+      "fromMs": 12040,
+      "toMs": 12150,
+      "dtwMs": 12140,
+      "p": 0.99983
+    },
+    {
+      "text": " una",
+      "fromMs": 12150,
+      "toMs": 12260,
+      "dtwMs": 12260,
+      "p": 0.97691
+    },
+    {
+      "text": " familia",
+      "fromMs": 12330,
+      "toMs": 12540,
+      "dtwMs": 12520,
+      "p": 0.998769
+    },
+    {
+      "text": " her",
+      "fromMs": 12540,
+      "toMs": 12660,
+      "dtwMs": 12680,
+      "p": 0.999308
+    },
+    {
+      "text": "mos",
+      "fromMs": 12660,
+      "toMs": 12760,
+      "dtwMs": 12780,
+      "p": 0.999872
+    },
+    {
+      "text": "a",
+      "fromMs": 12760,
+      "toMs": 12800,
+      "dtwMs": 12920,
+      "p": 0.999712
+    },
+    {
+      "text": ",",
+      "fromMs": 12800,
+      "toMs": 12910,
+      "dtwMs": 12980,
+      "p": 0.793813
+    },
+    {
+      "text": " así",
+      "fromMs": 12920,
+      "toMs": 13100,
+      "dtwMs": 13060,
+      "p": 0.820753
+    },
+    {
+      "text": " que",
+      "fromMs": 13100,
+      "toMs": 13280,
+      "dtwMs": 13240,
+      "p": 0.999363
+    },
+    {
+      "text": " decir",
+      "fromMs": 13280,
+      "toMs": 13570,
+      "dtwMs": 13700,
+      "p": 0.997853
+    },
+    {
+      "text": "les",
+      "fromMs": 13580,
+      "toMs": 13760,
+      "dtwMs": 13800,
+      "p": 0.998631
+    },
+    {
+      "text": " que",
+      "fromMs": 13760,
+      "toMs": 13940,
+      "dtwMs": 13900,
+      "p": 0.999903
+    },
+    {
+      "text": " los",
+      "fromMs": 13940,
+      "toMs": 14120,
+      "dtwMs": 14020,
+      "p": 0.999468
+    },
+    {
+      "text": " quiero",
+      "fromMs": 14120,
+      "toMs": 14430,
+      "dtwMs": 14180,
+      "p": 0.99988
+    },
+    {
+      "text": " mucho",
+      "fromMs": 14520,
+      "toMs": 14770,
+      "dtwMs": 14520,
+      "p": 0.99983
+    },
+    {
+      "text": " y",
+      "fromMs": 14770,
+      "toMs": 14820,
+      "dtwMs": 15200,
+      "p": 0.92154
+    },
+    {
+      "text": " es",
+      "fromMs": 14840,
+      "toMs": 14850,
+      "dtwMs": 16220,
+      "p": 0.996573
+    },
+    {
+      "text": " muy",
+      "fromMs": 14950,
+      "toMs": 15140,
+      "dtwMs": 16360,
+      "p": 0.999916
+    },
+    {
+      "text": " lindo",
+      "fromMs": 15440,
+      "toMs": 15440,
+      "dtwMs": 16620,
+      "p": 0.999641
+    },
+    {
+      "text": " tener",
+      "fromMs": 15520,
+      "toMs": 15730,
+      "dtwMs": 16880,
+      "p": 0.999857
+    },
+    {
+      "text": " una",
+      "fromMs": 15740,
+      "toMs": 15920,
+      "dtwMs": 17040,
+      "p": 0.995524
+    },
+    {
+      "text": " familia",
+      "fromMs": 15920,
+      "toMs": 16340,
+      "dtwMs": 17360,
+      "p": 0.999805
+    },
+    {
+      "text": " que",
+      "fromMs": 16340,
+      "toMs": 16520,
+      "dtwMs": 17500,
+      "p": 0.999889
+    },
+    {
+      "text": " siempre",
+      "fromMs": 16520,
+      "toMs": 16940,
+      "dtwMs": 17700,
+      "p": 0.999969
+    },
+    {
+      "text": " está",
+      "fromMs": 16940,
+      "toMs": 17180,
+      "dtwMs": 17860,
+      "p": 0.999193
+    },
+    {
+      "text": " atrás",
+      "fromMs": 17180,
+      "toMs": 17480,
+      "dtwMs": 18120,
+      "p": 0.98657
+    },
+    {
+      "text": " y",
+      "fromMs": 17480,
+      "toMs": 17500,
+      "dtwMs": 18480,
+      "p": 0.999518
+    },
+    {
+      "text": " saber",
+      "fromMs": 17580,
+      "toMs": 17840,
+      "dtwMs": 18640,
+      "p": 0.999512
+    },
+    {
+      "text": " que",
+      "fromMs": 17840,
+      "toMs": 18020,
+      "dtwMs": 18760,
+      "p": 0.992517
+    },
+    {
+      "text": " podemos",
+      "fromMs": 18020,
+      "toMs": 18440,
+      "dtwMs": 18980,
+      "p": 0.999457
+    },
+    {
+      "text": " contar",
+      "fromMs": 18440,
+      "toMs": 18790,
+      "dtwMs": 19220,
+      "p": 0.999491
+    },
+    {
+      "text": " con",
+      "fromMs": 18850,
+      "toMs": 18980,
+      "dtwMs": 19380,
+      "p": 0.999872
+    },
+    {
+      "text": " ellos",
+      "fromMs": 18980,
+      "toMs": 19270,
+      "dtwMs": 19580,
+      "p": 0.998782
+    },
+    {
+      "text": ".",
+      "fromMs": 19270,
+      "toMs": 19500,
+      "dtwMs": 19580,
+      "p": 0.99011
+    }
+  ]
+}

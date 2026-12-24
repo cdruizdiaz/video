@@ -1,0 +1,133 @@
+{
+  "archivo": "IMG_0228.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9668,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        1794,
+        5447
+      ],
+      [
+        6413,
+        8472
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 1794,
+      "hastaMs": 6619,
+      "texto": "que nunca he recibido proper training."
+    },
+    {
+      "desdeMs": 6619,
+      "hastaMs": 8472,
+      "texto": "Uy, te estoy..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " que",
+      "fromMs": 1804,
+      "toMs": 2164,
+      "dtwMs": 3114,
+      "p": 0.369098
+    },
+    {
+      "text": " nunca",
+      "fromMs": 2164,
+      "toMs": 2784,
+      "dtwMs": 3274,
+      "p": 0.942593
+    },
+    {
+      "text": " he",
+      "fromMs": 2784,
+      "toMs": 3024,
+      "dtwMs": 3394,
+      "p": 0.295593
+    },
+    {
+      "text": " recib",
+      "fromMs": 3074,
+      "toMs": 3644,
+      "dtwMs": 3614,
+      "p": 0.968543
+    },
+    {
+      "text": "ido",
+      "fromMs": 3644,
+      "toMs": 3934,
+      "dtwMs": 3814,
+      "p": 0.998599
+    },
+    {
+      "text": " proper",
+      "fromMs": 4014,
+      "toMs": 4744,
+      "dtwMs": 4214,
+      "p": 0.775986
+    },
+    {
+      "text": " training",
+      "fromMs": 4744,
+      "toMs": 6439,
+      "dtwMs": 4634,
+      "p": 0.921381
+    },
+    {
+      "text": ".",
+      "fromMs": 6619,
+      "toMs": 6619,
+      "dtwMs": 4934,
+      "p": 0.451788
+    },
+    {
+      "text": " U",
+      "fromMs": 6619,
+      "toMs": 6779,
+      "dtwMs": 6739,
+      "p": 0.612395
+    },
+    {
+      "text": "y",
+      "fromMs": 6789,
+      "toMs": 6949,
+      "dtwMs": 6779,
+      "p": 0.896832
+    },
+    {
+      "text": ",",
+      "fromMs": 6949,
+      "toMs": 7279,
+      "dtwMs": 6839,
+      "p": 0.722797
+    },
+    {
+      "text": " te",
+      "fromMs": 7279,
+      "toMs": 7609,
+      "dtwMs": 6879,
+      "p": 0.871881
+    },
+    {
+      "text": " estoy",
+      "fromMs": 7609,
+      "toMs": 8472,
+      "dtwMs": 7059,
+      "p": 0.961565
+    },
+    {
+      "text": "...",
+      "fromMs": 8472,
+      "toMs": 8472,
+      "dtwMs": 7319,
+      "p": 0.502764
+    }
+  ]
+}

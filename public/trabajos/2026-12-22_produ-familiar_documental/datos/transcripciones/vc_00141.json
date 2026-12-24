@@ -1,0 +1,160 @@
+{
+  "archivo": "vc_00141.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8512,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2580,
+      "texto": "Abuela, ¿estás contenta?"
+    },
+    {
+      "desdeMs": 3340,
+      "hastaMs": 5520,
+      "texto": "Querida, era lo que yo anhelaba."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ab",
+      "fromMs": 10,
+      "toMs": 390,
+      "dtwMs": 980,
+      "p": 0.686051
+    },
+    {
+      "text": "uela",
+      "fromMs": 390,
+      "toMs": 1180,
+      "dtwMs": 1180,
+      "p": 0.954678
+    },
+    {
+      "text": ",",
+      "fromMs": 1180,
+      "toMs": 1320,
+      "dtwMs": 1740,
+      "p": 0.897154
+    },
+    {
+      "text": " ¿",
+      "fromMs": 1320,
+      "toMs": 1380,
+      "dtwMs": 1860,
+      "p": 0.868741
+    },
+    {
+      "text": "est",
+      "fromMs": 1380,
+      "toMs": 1610,
+      "dtwMs": 1960,
+      "p": 0.963032
+    },
+    {
+      "text": "ás",
+      "fromMs": 1610,
+      "toMs": 1750,
+      "dtwMs": 2060,
+      "p": 0.983768
+    },
+    {
+      "text": " content",
+      "fromMs": 1850,
+      "toMs": 2260,
+      "dtwMs": 2280,
+      "p": 0.999348
+    },
+    {
+      "text": "a",
+      "fromMs": 2260,
+      "toMs": 2330,
+      "dtwMs": 2520,
+      "p": 0.997544
+    },
+    {
+      "text": "?",
+      "fromMs": 2330,
+      "toMs": 2580,
+      "dtwMs": 2840,
+      "p": 0.997864
+    },
+    {
+      "text": " Quer",
+      "fromMs": 3340,
+      "toMs": 3340,
+      "dtwMs": 4060,
+      "p": 0.958072
+    },
+    {
+      "text": "ida",
+      "fromMs": 3340,
+      "toMs": 3340,
+      "dtwMs": 4260,
+      "p": 0.999725
+    },
+    {
+      "text": ",",
+      "fromMs": 3350,
+      "toMs": 3450,
+      "dtwMs": 4360,
+      "p": 0.943579
+    },
+    {
+      "text": " era",
+      "fromMs": 3450,
+      "toMs": 3740,
+      "dtwMs": 4500,
+      "p": 0.99807
+    },
+    {
+      "text": " lo",
+      "fromMs": 3740,
+      "toMs": 3930,
+      "dtwMs": 4680,
+      "p": 0.999767
+    },
+    {
+      "text": " que",
+      "fromMs": 3930,
+      "toMs": 4220,
+      "dtwMs": 4800,
+      "p": 0.999912
+    },
+    {
+      "text": " yo",
+      "fromMs": 4220,
+      "toMs": 4410,
+      "dtwMs": 5000,
+      "p": 0.999445
+    },
+    {
+      "text": " an",
+      "fromMs": 4410,
+      "toMs": 4600,
+      "dtwMs": 5140,
+      "p": 0.99295
+    },
+    {
+      "text": "hel",
+      "fromMs": 4600,
+      "toMs": 4890,
+      "dtwMs": 5240,
+      "p": 0.999723
+    },
+    {
+      "text": "aba",
+      "fromMs": 4890,
+      "toMs": 5170,
+      "dtwMs": 5500,
+      "p": 0.9991
+    },
+    {
+      "text": ".",
+      "fromMs": 5190,
+      "toMs": 5520,
+      "dtwMs": 5500,
+      "p": 0.870627
+    }
+  ]
+}

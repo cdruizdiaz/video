@@ -1,0 +1,36 @@
+{
+  "archivo": "IMG_1172.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7042,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7040,
+      "texto": "miren acá"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " m",
+      "fromMs": 0,
+      "toMs": 880,
+      "dtwMs": 3060,
+      "p": 0.274431
+    },
+    {
+      "text": "iren",
+      "fromMs": 880,
+      "toMs": 4380,
+      "dtwMs": 3180,
+      "p": 0.983639
+    },
+    {
+      "text": " acá",
+      "fromMs": 4380,
+      "toMs": 7040,
+      "dtwMs": 3420,
+      "p": 0.630172
+    }
+  ]
+}

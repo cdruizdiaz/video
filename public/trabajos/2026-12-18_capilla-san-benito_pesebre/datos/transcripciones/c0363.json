@@ -1,0 +1,141 @@
+{
+  "archivo": "c0363.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7500,
+      "texto": "Y cada año que pasa, como que se nos abre una nueva puerta de tu corazón."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Y",
+      "fromMs": 0,
+      "toMs": 320,
+      "dtwMs": 3700,
+      "p": 0.079875
+    },
+    {
+      "text": " cada",
+      "fromMs": 320,
+      "toMs": 1600,
+      "dtwMs": 3960,
+      "p": 0.603562
+    },
+    {
+      "text": " año",
+      "fromMs": 1600,
+      "toMs": 2550,
+      "dtwMs": 4200,
+      "p": 0.984536
+    },
+    {
+      "text": " que",
+      "fromMs": 2550,
+      "toMs": 3520,
+      "dtwMs": 4400,
+      "p": 0.992267
+    },
+    {
+      "text": " pasa",
+      "fromMs": 3520,
+      "toMs": 4840,
+      "dtwMs": 4780,
+      "p": 0.992693
+    },
+    {
+      "text": ",",
+      "fromMs": 4840,
+      "toMs": 4960,
+      "dtwMs": 5100,
+      "p": 0.450473
+    },
+    {
+      "text": " como",
+      "fromMs": 4960,
+      "toMs": 5210,
+      "dtwMs": 5500,
+      "p": 0.897343
+    },
+    {
+      "text": " que",
+      "fromMs": 5210,
+      "toMs": 5390,
+      "dtwMs": 5640,
+      "p": 0.993653
+    },
+    {
+      "text": " se",
+      "fromMs": 5390,
+      "toMs": 5510,
+      "dtwMs": 5780,
+      "p": 0.997691
+    },
+    {
+      "text": " nos",
+      "fromMs": 5510,
+      "toMs": 5690,
+      "dtwMs": 5900,
+      "p": 0.980226
+    },
+    {
+      "text": " abre",
+      "fromMs": 5690,
+      "toMs": 5940,
+      "dtwMs": 6100,
+      "p": 0.988186
+    },
+    {
+      "text": " una",
+      "fromMs": 5940,
+      "toMs": 6120,
+      "dtwMs": 6260,
+      "p": 0.977825
+    },
+    {
+      "text": " nueva",
+      "fromMs": 6120,
+      "toMs": 6430,
+      "dtwMs": 6500,
+      "p": 0.990339
+    },
+    {
+      "text": " puerta",
+      "fromMs": 6430,
+      "toMs": 6860,
+      "dtwMs": 6840,
+      "p": 0.992716
+    },
+    {
+      "text": " de",
+      "fromMs": 6860,
+      "toMs": 6970,
+      "dtwMs": 7000,
+      "p": 0.640937
+    },
+    {
+      "text": " tu",
+      "fromMs": 6970,
+      "toMs": 7080,
+      "dtwMs": 7140,
+      "p": 0.467288
+    },
+    {
+      "text": " corazón",
+      "fromMs": 7080,
+      "toMs": 7500,
+      "dtwMs": 7480,
+      "p": 0.985573
+    },
+    {
+      "text": ".",
+      "fromMs": 7500,
+      "toMs": 7500,
+      "dtwMs": 7480,
+      "p": 0.936693
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "archivo": "IMG_1179.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11697,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 11700,
+      "texto": "ahora parece que estamos trabajando para Lola, vamos a meter esto en testimonios de clientes"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ahora",
+      "fromMs": 0,
+      "toMs": 960,
+      "dtwMs": 3780,
+      "p": 0.0611822
+    },
+    {
+      "text": " parece",
+      "fromMs": 960,
+      "toMs": 2120,
+      "dtwMs": 5320,
+      "p": 0.955066
+    },
+    {
+      "text": " que",
+      "fromMs": 2120,
+      "toMs": 2700,
+      "dtwMs": 5440,
+      "p": 0.985784
+    },
+    {
+      "text": " estamos",
+      "fromMs": 2700,
+      "toMs": 4050,
+      "dtwMs": 5620,
+      "p": 0.969663
+    },
+    {
+      "text": " trabajando",
+      "fromMs": 4050,
+      "toMs": 6000,
+      "dtwMs": 6000,
+      "p": 0.990434
+    },
+    {
+      "text": " para",
+      "fromMs": 6000,
+      "toMs": 6450,
+      "dtwMs": 6200,
+      "p": 0.959373
+    },
+    {
+      "text": " L",
+      "fromMs": 6450,
+      "toMs": 6560,
+      "dtwMs": 6380,
+      "p": 0.742355
+    },
+    {
+      "text": "ola",
+      "fromMs": 6560,
+      "toMs": 6900,
+      "dtwMs": 6540,
+      "p": 0.984145
+    },
+    {
+      "text": ",",
+      "fromMs": 6900,
+      "toMs": 7130,
+      "dtwMs": 6740,
+      "p": 0.399211
+    },
+    {
+      "text": " vamos",
+      "fromMs": 7130,
+      "toMs": 7730,
+      "dtwMs": 8180,
+      "p": 0.822272
+    },
+    {
+      "text": " a",
+      "fromMs": 7730,
+      "toMs": 7850,
+      "dtwMs": 8320,
+      "p": 0.968775
+    },
+    {
+      "text": " meter",
+      "fromMs": 8070,
+      "toMs": 8450,
+      "dtwMs": 8560,
+      "p": 0.976101
+    },
+    {
+      "text": " esto",
+      "fromMs": 8450,
+      "toMs": 8930,
+      "dtwMs": 8920,
+      "p": 0.960486
+    },
+    {
+      "text": " en",
+      "fromMs": 8930,
+      "toMs": 9170,
+      "dtwMs": 9220,
+      "p": 0.975288
+    },
+    {
+      "text": " testimon",
+      "fromMs": 9170,
+      "toMs": 10110,
+      "dtwMs": 9540,
+      "p": 0.920162
+    },
+    {
+      "text": "ios",
+      "fromMs": 10110,
+      "toMs": 10470,
+      "dtwMs": 9700,
+      "p": 0.896037
+    },
+    {
+      "text": " de",
+      "fromMs": 10470,
+      "toMs": 10710,
+      "dtwMs": 9800,
+      "p": 0.948742
+    },
+    {
+      "text": " client",
+      "fromMs": 10710,
+      "toMs": 11420,
+      "dtwMs": 10000,
+      "p": 0.97722
+    },
+    {
+      "text": "es",
+      "fromMs": 11420,
+      "toMs": 11690,
+      "dtwMs": 10240,
+      "p": 0.93922
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "archivo": "c0326.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4505,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 540,
+      "texto": "¡Dale!"
+    },
+    {
+      "desdeMs": 3540,
+      "hastaMs": 4480,
+      "texto": "¡Ay, hermoso!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 0,
+      "toMs": 60,
+      "dtwMs": 420,
+      "p": 0.139362
+    },
+    {
+      "text": "D",
+      "fromMs": 60,
+      "toMs": 120,
+      "dtwMs": 420,
+      "p": 0.802953
+    },
+    {
+      "text": "ale",
+      "fromMs": 130,
+      "toMs": 320,
+      "dtwMs": 560,
+      "p": 0.998441
+    },
+    {
+      "text": "!",
+      "fromMs": 320,
+      "toMs": 540,
+      "dtwMs": 2100,
+      "p": 0.980181
+    },
+    {
+      "text": " ¡",
+      "fromMs": 3540,
+      "toMs": 3540,
+      "dtwMs": 2100,
+      "p": 0.987227
+    },
+    {
+      "text": "Ay",
+      "fromMs": 3540,
+      "toMs": 3540,
+      "dtwMs": 4060,
+      "p": 0.866991
+    },
+    {
+      "text": ",",
+      "fromMs": 3540,
+      "toMs": 3540,
+      "dtwMs": 4060,
+      "p": 0.970698
+    },
+    {
+      "text": " her",
+      "fromMs": 3540,
+      "toMs": 3540,
+      "dtwMs": 4320,
+      "p": 0.964436
+    },
+    {
+      "text": "mos",
+      "fromMs": 3540,
+      "toMs": 3540,
+      "dtwMs": 4460,
+      "p": 0.983145
+    },
+    {
+      "text": "o",
+      "fromMs": 3540,
+      "toMs": 3660,
+      "dtwMs": 4460,
+      "p": 0.73926
+    },
+    {
+      "text": "!",
+      "fromMs": 3670,
+      "toMs": 4480,
+      "dtwMs": 4460,
+      "p": 0.999655
+    }
+  ]
+}

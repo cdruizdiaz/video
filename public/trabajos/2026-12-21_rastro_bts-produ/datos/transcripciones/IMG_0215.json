@@ -1,0 +1,475 @@
+{
+  "archivo": "IMG_0215.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8637,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        662,
+        5500
+      ],
+      [
+        6437,
+        7833
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 662,
+      "hastaMs": 4042,
+      "texto": "luku tenes que hacer cambio en negro también"
+    },
+    {
+      "desdeMs": 4042,
+      "hastaMs": 4062,
+      "texto": "luku tenes que hacer cambio en negro también"
+    },
+    {
+      "desdeMs": 4062,
+      "hastaMs": 4282,
+      "texto": "luku tenes que hacer cambio en negro también"
+    },
+    {
+      "desdeMs": 4282,
+      "hastaMs": 5142,
+      "texto": "luku tenes que hacer cambio en negro también"
+    },
+    {
+      "desdeMs": 5142,
+      "hastaMs": 6658,
+      "texto": "luku tenes que hacer cambio en negro también"
+    },
+    {
+      "desdeMs": 6658,
+      "hastaMs": 7833,
+      "texto": "luku tenes que hacer cambio en negro también"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " l",
+      "fromMs": 662,
+      "toMs": 762,
+      "dtwMs": 2562,
+      "p": 0.0399519
+    },
+    {
+      "text": "uku",
+      "fromMs": 902,
+      "toMs": 1052,
+      "dtwMs": 2662,
+      "p": 0.156814
+    },
+    {
+      "text": " ten",
+      "fromMs": 1052,
+      "toMs": 1352,
+      "dtwMs": 2842,
+      "p": 0.535743
+    },
+    {
+      "text": "es",
+      "fromMs": 1352,
+      "toMs": 1542,
+      "dtwMs": 2902,
+      "p": 0.595245
+    },
+    {
+      "text": " que",
+      "fromMs": 1542,
+      "toMs": 1842,
+      "dtwMs": 2962,
+      "p": 0.968165
+    },
+    {
+      "text": " hacer",
+      "fromMs": 1842,
+      "toMs": 2322,
+      "dtwMs": 3082,
+      "p": 0.926001
+    },
+    {
+      "text": " cambio",
+      "fromMs": 2522,
+      "toMs": 2902,
+      "dtwMs": 3302,
+      "p": 0.487446
+    },
+    {
+      "text": " en",
+      "fromMs": 2922,
+      "toMs": 3092,
+      "dtwMs": 3422,
+      "p": 0.730283
+    },
+    {
+      "text": " negro",
+      "fromMs": 3132,
+      "toMs": 3662,
+      "dtwMs": 3642,
+      "p": 0.977812
+    },
+    {
+      "text": " también",
+      "fromMs": 3662,
+      "toMs": 4012,
+      "dtwMs": 3842,
+      "p": 0.592355
+    },
+    {
+      "text": " l",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.0282988
+    },
+    {
+      "text": "uku",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.950573
+    },
+    {
+      "text": " ten",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.953874
+    },
+    {
+      "text": "es",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.802767
+    },
+    {
+      "text": " que",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.993936
+    },
+    {
+      "text": " hacer",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.966356
+    },
+    {
+      "text": " cambio",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.726481
+    },
+    {
+      "text": " en",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.917832
+    },
+    {
+      "text": " negro",
+      "fromMs": 4042,
+      "toMs": 4042,
+      "dtwMs": 3842,
+      "p": 0.993884
+    },
+    {
+      "text": " también",
+      "fromMs": 4042,
+      "toMs": 4062,
+      "dtwMs": 3902,
+      "p": 0.832518
+    },
+    {
+      "text": " l",
+      "fromMs": 4062,
+      "toMs": 4062,
+      "dtwMs": 3902,
+      "p": 0.159521
+    },
+    {
+      "text": "uku",
+      "fromMs": 4062,
+      "toMs": 4072,
+      "dtwMs": 3902,
+      "p": 0.957189
+    },
+    {
+      "text": " ten",
+      "fromMs": 4072,
+      "toMs": 4082,
+      "dtwMs": 3902,
+      "p": 0.982456
+    },
+    {
+      "text": "es",
+      "fromMs": 4082,
+      "toMs": 4092,
+      "dtwMs": 3902,
+      "p": 0.789326
+    },
+    {
+      "text": " que",
+      "fromMs": 4092,
+      "toMs": 4102,
+      "dtwMs": 3902,
+      "p": 0.993204
+    },
+    {
+      "text": " hacer",
+      "fromMs": 4102,
+      "toMs": 4122,
+      "dtwMs": 3902,
+      "p": 0.967768
+    },
+    {
+      "text": " cambio",
+      "fromMs": 4122,
+      "toMs": 4152,
+      "dtwMs": 3902,
+      "p": 0.840909
+    },
+    {
+      "text": " en",
+      "fromMs": 4152,
+      "toMs": 4162,
+      "dtwMs": 3902,
+      "p": 0.924778
+    },
+    {
+      "text": " negro",
+      "fromMs": 4162,
+      "toMs": 4182,
+      "dtwMs": 3902,
+      "p": 0.993694
+    },
+    {
+      "text": " también",
+      "fromMs": 4282,
+      "toMs": 4282,
+      "dtwMs": 3902,
+      "p": 0.841888
+    },
+    {
+      "text": " l",
+      "fromMs": 4282,
+      "toMs": 4302,
+      "dtwMs": 3902,
+      "p": 0.297007
+    },
+    {
+      "text": "uku",
+      "fromMs": 4302,
+      "toMs": 4362,
+      "dtwMs": 3902,
+      "p": 0.969306
+    },
+    {
+      "text": " ten",
+      "fromMs": 4422,
+      "toMs": 4422,
+      "dtwMs": 3902,
+      "p": 0.985927
+    },
+    {
+      "text": "es",
+      "fromMs": 4462,
+      "toMs": 4462,
+      "dtwMs": 3902,
+      "p": 0.754132
+    },
+    {
+      "text": " que",
+      "fromMs": 4522,
+      "toMs": 4522,
+      "dtwMs": 3902,
+      "p": 0.990836
+    },
+    {
+      "text": " hacer",
+      "fromMs": 4522,
+      "toMs": 4632,
+      "dtwMs": 3902,
+      "p": 0.970898
+    },
+    {
+      "text": " cambio",
+      "fromMs": 4632,
+      "toMs": 4762,
+      "dtwMs": 3902,
+      "p": 0.86545
+    },
+    {
+      "text": " en",
+      "fromMs": 4762,
+      "toMs": 4802,
+      "dtwMs": 3902,
+      "p": 0.918978
+    },
+    {
+      "text": " negro",
+      "fromMs": 4802,
+      "toMs": 4912,
+      "dtwMs": 3902,
+      "p": 0.993997
+    },
+    {
+      "text": " también",
+      "fromMs": 4912,
+      "toMs": 5142,
+      "dtwMs": 3902,
+      "p": 0.871274
+    },
+    {
+      "text": " l",
+      "fromMs": 5142,
+      "toMs": 5162,
+      "dtwMs": 4282,
+      "p": 0.487573
+    },
+    {
+      "text": "uku",
+      "fromMs": 5162,
+      "toMs": 5232,
+      "dtwMs": 6618,
+      "p": 0.974415
+    },
+    {
+      "text": " ten",
+      "fromMs": 5302,
+      "toMs": 5302,
+      "dtwMs": 6618,
+      "p": 0.977961
+    },
+    {
+      "text": "es",
+      "fromMs": 5342,
+      "toMs": 5342,
+      "dtwMs": 7018,
+      "p": 0.712324
+    },
+    {
+      "text": " que",
+      "fromMs": 5382,
+      "toMs": 5412,
+      "dtwMs": 7018,
+      "p": 0.989273
+    },
+    {
+      "text": " hacer",
+      "fromMs": 5412,
+      "toMs": 5500,
+      "dtwMs": 7018,
+      "p": 0.973321
+    },
+    {
+      "text": " cambio",
+      "fromMs": 6437,
+      "toMs": 5500,
+      "dtwMs": 7018,
+      "p": 0.860386
+    },
+    {
+      "text": " en",
+      "fromMs": 6437,
+      "toMs": 5500,
+      "dtwMs": 7018,
+      "p": 0.907945
+    },
+    {
+      "text": " negro",
+      "fromMs": 6437,
+      "toMs": 6448,
+      "dtwMs": 7018,
+      "p": 0.994818
+    },
+    {
+      "text": " también",
+      "fromMs": 6448,
+      "toMs": 6658,
+      "dtwMs": 7018,
+      "p": 0.856322
+    },
+    {
+      "text": " l",
+      "fromMs": 6658,
+      "toMs": 6688,
+      "dtwMs": 7018,
+      "p": 0.584674
+    },
+    {
+      "text": "uku",
+      "fromMs": 6798,
+      "toMs": 6798,
+      "dtwMs": 7778,
+      "p": 0.97826
+    },
+    {
+      "text": " ten",
+      "fromMs": 6898,
+      "toMs": 6908,
+      "dtwMs": 7778,
+      "p": 0.964714
+    },
+    {
+      "text": "es",
+      "fromMs": 6908,
+      "toMs": 6978,
+      "dtwMs": 7818,
+      "p": 0.708217
+    },
+    {
+      "text": " que",
+      "fromMs": 6978,
+      "toMs": 7088,
+      "dtwMs": 7818,
+      "p": 0.985026
+    },
+    {
+      "text": " hacer",
+      "fromMs": 7088,
+      "toMs": 7278,
+      "dtwMs": 7818,
+      "p": 0.976694
+    },
+    {
+      "text": " cambio",
+      "fromMs": 7278,
+      "toMs": 7508,
+      "dtwMs": 7818,
+      "p": 0.869662
+    },
+    {
+      "text": " en",
+      "fromMs": 7508,
+      "toMs": 7578,
+      "dtwMs": 7818,
+      "p": 0.915214
+    },
+    {
+      "text": " negro",
+      "fromMs": 7578,
+      "toMs": 7833,
+      "dtwMs": 7818,
+      "p": 0.994909
+    },
+    {
+      "text": " también",
+      "fromMs": 7833,
+      "toMs": 7833,
+      "dtwMs": 7818,
+      "p": 0.828748
+    }
+  ]
+}

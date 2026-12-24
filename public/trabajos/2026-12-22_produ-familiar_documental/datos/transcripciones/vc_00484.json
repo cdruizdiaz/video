@@ -1,0 +1,43 @@
+{
+  "archivo": "vc_00484.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3008,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "Adiós."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ad",
+      "fromMs": 10,
+      "toMs": 490,
+      "dtwMs": 1320,
+      "p": 0.0768143
+    },
+    {
+      "text": "ió",
+      "fromMs": 500,
+      "toMs": 990,
+      "dtwMs": 1640,
+      "p": 0.892226
+    },
+    {
+      "text": "s",
+      "fromMs": 990,
+      "toMs": 1230,
+      "dtwMs": 1640,
+      "p": 0.998079
+    },
+    {
+      "text": ".",
+      "fromMs": 1230,
+      "toMs": 2000,
+      "dtwMs": 1640,
+      "p": 0.615588
+    }
+  ]
+}

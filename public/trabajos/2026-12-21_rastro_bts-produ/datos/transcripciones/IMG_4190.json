@@ -1,0 +1,202 @@
+{
+  "archivo": "IMG_4190.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6765,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5000,
+      "texto": "¿Aquí se les da una rapeta directa?"
+    },
+    {
+      "desdeMs": 5000,
+      "hastaMs": 6760,
+      "texto": "¿Aquí se les da una rapeta directa?"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 0,
+      "toMs": 160,
+      "dtwMs": 2800,
+      "p": 0.626816
+    },
+    {
+      "text": "A",
+      "fromMs": 160,
+      "toMs": 320,
+      "dtwMs": 3060,
+      "p": 0.159731
+    },
+    {
+      "text": "qu",
+      "fromMs": 320,
+      "toMs": 640,
+      "dtwMs": 3160,
+      "p": 0.534882
+    },
+    {
+      "text": "í",
+      "fromMs": 640,
+      "toMs": 800,
+      "dtwMs": 3160,
+      "p": 0.989783
+    },
+    {
+      "text": " se",
+      "fromMs": 800,
+      "toMs": 1120,
+      "dtwMs": 3300,
+      "p": 0.923659
+    },
+    {
+      "text": " les",
+      "fromMs": 1120,
+      "toMs": 1600,
+      "dtwMs": 3420,
+      "p": 0.621517
+    },
+    {
+      "text": " da",
+      "fromMs": 1600,
+      "toMs": 1920,
+      "dtwMs": 3560,
+      "p": 0.258497
+    },
+    {
+      "text": " una",
+      "fromMs": 1920,
+      "toMs": 2400,
+      "dtwMs": 3700,
+      "p": 0.592447
+    },
+    {
+      "text": " rap",
+      "fromMs": 2400,
+      "toMs": 2880,
+      "dtwMs": 3820,
+      "p": 0.296637
+    },
+    {
+      "text": "eta",
+      "fromMs": 2880,
+      "toMs": 3360,
+      "dtwMs": 3920,
+      "p": 0.980576
+    },
+    {
+      "text": " direct",
+      "fromMs": 3360,
+      "toMs": 4320,
+      "dtwMs": 4160,
+      "p": 0.95243
+    },
+    {
+      "text": "a",
+      "fromMs": 4320,
+      "toMs": 4470,
+      "dtwMs": 4420,
+      "p": 0.905478
+    },
+    {
+      "text": "?",
+      "fromMs": 4480,
+      "toMs": 5000,
+      "dtwMs": 4620,
+      "p": 0.99022
+    },
+    {
+      "text": " ¿",
+      "fromMs": 5000,
+      "toMs": 5050,
+      "dtwMs": 5420,
+      "p": 0.260649
+    },
+    {
+      "text": "A",
+      "fromMs": 5050,
+      "toMs": 5100,
+      "dtwMs": 5420,
+      "p": 0.450802
+    },
+    {
+      "text": "qu",
+      "fromMs": 5100,
+      "toMs": 5210,
+      "dtwMs": 5740,
+      "p": 0.962056
+    },
+    {
+      "text": "í",
+      "fromMs": 5210,
+      "toMs": 5260,
+      "dtwMs": 5740,
+      "p": 0.999996
+    },
+    {
+      "text": " se",
+      "fromMs": 5260,
+      "toMs": 5370,
+      "dtwMs": 5880,
+      "p": 0.965525
+    },
+    {
+      "text": " les",
+      "fromMs": 5370,
+      "toMs": 5540,
+      "dtwMs": 5940,
+      "p": 0.476487
+    },
+    {
+      "text": " da",
+      "fromMs": 5540,
+      "toMs": 5640,
+      "dtwMs": 5940,
+      "p": 0.99975
+    },
+    {
+      "text": " una",
+      "fromMs": 5640,
+      "toMs": 5820,
+      "dtwMs": 6080,
+      "p": 0.909008
+    },
+    {
+      "text": " rap",
+      "fromMs": 5820,
+      "toMs": 5990,
+      "dtwMs": 6080,
+      "p": 0.997579
+    },
+    {
+      "text": "eta",
+      "fromMs": 5990,
+      "toMs": 6150,
+      "dtwMs": 6080,
+      "p": 0.999987
+    },
+    {
+      "text": " direct",
+      "fromMs": 6150,
+      "toMs": 6490,
+      "dtwMs": 6380,
+      "p": 0.998854
+    },
+    {
+      "text": "a",
+      "fromMs": 6490,
+      "toMs": 6540,
+      "dtwMs": 6520,
+      "p": 0.99811
+    },
+    {
+      "text": "?",
+      "fromMs": 6540,
+      "toMs": 6760,
+      "dtwMs": 6740,
+      "p": 0.995101
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "archivo": "IMG_0105.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 17457,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 17460,
+      "texto": "El traductor guarda estricto secreto profesional, no divulga nada sin la autorización expresa del cliente"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " El",
+      "fromMs": 0,
+      "toMs": 300,
+      "dtwMs": 3040,
+      "p": 0.147677
+    },
+    {
+      "text": " trad",
+      "fromMs": 300,
+      "toMs": 910,
+      "dtwMs": 3220,
+      "p": 0.898333
+    },
+    {
+      "text": "u",
+      "fromMs": 910,
+      "toMs": 1060,
+      "dtwMs": 3360,
+      "p": 0.995129
+    },
+    {
+      "text": "ctor",
+      "fromMs": 1060,
+      "toMs": 1650,
+      "dtwMs": 3540,
+      "p": 0.999916
+    },
+    {
+      "text": " guard",
+      "fromMs": 1660,
+      "toMs": 2420,
+      "dtwMs": 3860,
+      "p": 0.965141
+    },
+    {
+      "text": "a",
+      "fromMs": 2420,
+      "toMs": 2570,
+      "dtwMs": 4000,
+      "p": 0.995391
+    },
+    {
+      "text": " est",
+      "fromMs": 2600,
+      "toMs": 3020,
+      "dtwMs": 4280,
+      "p": 0.961914
+    },
+    {
+      "text": "rict",
+      "fromMs": 3020,
+      "toMs": 3620,
+      "dtwMs": 4380,
+      "p": 0.996061
+    },
+    {
+      "text": "o",
+      "fromMs": 3620,
+      "toMs": 3770,
+      "dtwMs": 4500,
+      "p": 0.988972
+    },
+    {
+      "text": " secre",
+      "fromMs": 3770,
+      "toMs": 4500,
+      "dtwMs": 4700,
+      "p": 0.975767
+    },
+    {
+      "text": "to",
+      "fromMs": 4520,
+      "toMs": 4880,
+      "dtwMs": 4860,
+      "p": 0.999542
+    },
+    {
+      "text": " profesional",
+      "fromMs": 4880,
+      "toMs": 5400,
+      "dtwMs": 5400,
+      "p": 0.962236
+    },
+    {
+      "text": ",",
+      "fromMs": 5400,
+      "toMs": 6890,
+      "dtwMs": 5580,
+      "p": 0.299662
+    },
+    {
+      "text": " no",
+      "fromMs": 6890,
+      "toMs": 8190,
+      "dtwMs": 13180,
+      "p": 0.762803
+    },
+    {
+      "text": " divul",
+      "fromMs": 9060,
+      "toMs": 12070,
+      "dtwMs": 13420,
+      "p": 0.982293
+    },
+    {
+      "text": "ga",
+      "fromMs": 12150,
+      "toMs": 13620,
+      "dtwMs": 13620,
+      "p": 0.973129
+    },
+    {
+      "text": " nada",
+      "fromMs": 13620,
+      "toMs": 13980,
+      "dtwMs": 13920,
+      "p": 0.94226
+    },
+    {
+      "text": " sin",
+      "fromMs": 13980,
+      "toMs": 14160,
+      "dtwMs": 14140,
+      "p": 0.877011
+    },
+    {
+      "text": " la",
+      "fromMs": 14160,
+      "toMs": 14240,
+      "dtwMs": 14260,
+      "p": 0.861387
+    },
+    {
+      "text": " autor",
+      "fromMs": 14240,
+      "toMs": 14450,
+      "dtwMs": 14380,
+      "p": 0.818992
+    },
+    {
+      "text": "ización",
+      "fromMs": 14450,
+      "toMs": 14760,
+      "dtwMs": 14700,
+      "p": 0.993214
+    },
+    {
+      "text": " expres",
+      "fromMs": 14760,
+      "toMs": 15250,
+      "dtwMs": 15140,
+      "p": 0.888137
+    },
+    {
+      "text": "a",
+      "fromMs": 15250,
+      "toMs": 15340,
+      "dtwMs": 15340,
+      "p": 0.999226
+    },
+    {
+      "text": " del",
+      "fromMs": 15340,
+      "toMs": 15500,
+      "dtwMs": 15460,
+      "p": 0.881451
+    },
+    {
+      "text": " client",
+      "fromMs": 15520,
+      "toMs": 17180,
+      "dtwMs": 15720,
+      "p": 0.91452
+    },
+    {
+      "text": "e",
+      "fromMs": 17180,
+      "toMs": 17450,
+      "dtwMs": 16520,
+      "p": 0.999727
+    }
+  ]
+}

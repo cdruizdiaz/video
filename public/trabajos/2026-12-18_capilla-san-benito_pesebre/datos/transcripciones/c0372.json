@@ -1,0 +1,50 @@
+{
+  "archivo": "c0372.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 200,
+      "texto": "¡Ajá!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 0,
+      "toMs": 20,
+      "dtwMs": 80,
+      "p": 0.125297
+    },
+    {
+      "text": "A",
+      "fromMs": 20,
+      "toMs": 40,
+      "dtwMs": 160,
+      "p": 0.41299
+    },
+    {
+      "text": "j",
+      "fromMs": 40,
+      "toMs": 60,
+      "dtwMs": 180,
+      "p": 0.447461
+    },
+    {
+      "text": "á",
+      "fromMs": 60,
+      "toMs": 80,
+      "dtwMs": 180,
+      "p": 0.987718
+    },
+    {
+      "text": "!",
+      "fromMs": 80,
+      "toMs": 200,
+      "dtwMs": 180,
+      "p": 0.984481
+    }
+  ]
+}

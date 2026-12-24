@@ -1,0 +1,90 @@
+{
+  "archivo": "IMG_5528.MOV",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7152,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        753
+      ],
+      [
+        1346,
+        5749
+      ],
+      [
+        6367,
+        7152
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7151,
+      "texto": "*Claro de la música*"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " *",
+      "fromMs": 0,
+      "toMs": 380,
+      "dtwMs": 4194,
+      "p": 0.4683
+    },
+    {
+      "text": "C",
+      "fromMs": 380,
+      "toMs": 750,
+      "dtwMs": 4194,
+      "p": 0.589281
+    },
+    {
+      "text": "lar",
+      "fromMs": 1346,
+      "toMs": 2204,
+      "dtwMs": 4274,
+      "p": 0.902839
+    },
+    {
+      "text": "o",
+      "fromMs": 2204,
+      "toMs": 2584,
+      "dtwMs": 4813,
+      "p": 0.999928
+    },
+    {
+      "text": " de",
+      "fromMs": 2584,
+      "toMs": 3354,
+      "dtwMs": 4834,
+      "p": 0.70644
+    },
+    {
+      "text": " la",
+      "fromMs": 3354,
+      "toMs": 4124,
+      "dtwMs": 4853,
+      "p": 0.99851
+    },
+    {
+      "text": " música",
+      "fromMs": 4124,
+      "toMs": 6741,
+      "dtwMs": 4874,
+      "p": 0.985658
+    },
+    {
+      "text": "*",
+      "fromMs": 6741,
+      "toMs": 7151,
+      "dtwMs": 4893,
+      "p": 0.999836
+    }
+  ]
+}

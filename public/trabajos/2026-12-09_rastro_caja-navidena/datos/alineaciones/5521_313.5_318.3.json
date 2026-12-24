@@ -1,0 +1,35 @@
+{
+ "texto": "bueno Por algo no soy ingeniero",
+ "palabras": [
+  {
+   "palabra": "bueno",
+   "ini": 314.5,
+   "fin": 314.72
+  },
+  {
+   "palabra": "Por",
+   "ini": 315.9,
+   "fin": 316.02
+  },
+  {
+   "palabra": "algo",
+   "ini": 316.08,
+   "fin": 316.24
+  },
+  {
+   "palabra": "no",
+   "ini": 316.32,
+   "fin": 316.38
+  },
+  {
+   "palabra": "soy",
+   "ini": 316.48,
+   "fin": 316.64
+  },
+  {
+   "palabra": "ingeniero",
+   "ini": 316.68,
+   "fin": 318.28
+  }
+ ]
+}

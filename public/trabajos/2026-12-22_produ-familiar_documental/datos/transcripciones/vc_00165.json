@@ -1,0 +1,106 @@
+{
+  "archivo": "vc_00165.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4032,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3060,
+      "texto": "Pero me muero, mi manchito con mis derechos."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Pero",
+      "fromMs": 0,
+      "toMs": 600,
+      "dtwMs": 1360,
+      "p": 0.407092
+    },
+    {
+      "text": " me",
+      "fromMs": 810,
+      "toMs": 990,
+      "dtwMs": 1580,
+      "p": 0.771471
+    },
+    {
+      "text": " mu",
+      "fromMs": 990,
+      "toMs": 1320,
+      "dtwMs": 1700,
+      "p": 0.984252
+    },
+    {
+      "text": "ero",
+      "fromMs": 1320,
+      "toMs": 1840,
+      "dtwMs": 1820,
+      "p": 0.346969
+    },
+    {
+      "text": ",",
+      "fromMs": 1840,
+      "toMs": 1930,
+      "dtwMs": 1940,
+      "p": 0.349103
+    },
+    {
+      "text": " mi",
+      "fromMs": 1930,
+      "toMs": 2030,
+      "dtwMs": 2020,
+      "p": 0.240218
+    },
+    {
+      "text": " man",
+      "fromMs": 2030,
+      "toMs": 2180,
+      "dtwMs": 2220,
+      "p": 0.587417
+    },
+    {
+      "text": "ch",
+      "fromMs": 2180,
+      "toMs": 2260,
+      "dtwMs": 2300,
+      "p": 0.92951
+    },
+    {
+      "text": "ito",
+      "fromMs": 2270,
+      "toMs": 2440,
+      "dtwMs": 2440,
+      "p": 0.989627
+    },
+    {
+      "text": " con",
+      "fromMs": 2440,
+      "toMs": 2560,
+      "dtwMs": 2660,
+      "p": 0.473252
+    },
+    {
+      "text": " mis",
+      "fromMs": 2560,
+      "toMs": 2680,
+      "dtwMs": 2820,
+      "p": 0.298944
+    },
+    {
+      "text": " derechos",
+      "fromMs": 2680,
+      "toMs": 3040,
+      "dtwMs": 3040,
+      "p": 0.724746
+    },
+    {
+      "text": ".",
+      "fromMs": 3040,
+      "toMs": 3060,
+      "dtwMs": 3040,
+      "p": 0.769266
+    }
+  ]
+}

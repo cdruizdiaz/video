@@ -1,0 +1,91 @@
+{
+  "archivo": "IMG_0216.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 14572,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        2416
+      ],
+      [
+        4723,
+        5488
+      ],
+      [
+        7193,
+        9903
+      ],
+      [
+        10506,
+        12683
+      ],
+      [
+        14322,
+        14572
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 14572,
+      "texto": "con brazos cruzados."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " con",
+      "fromMs": 10,
+      "toMs": 1680,
+      "dtwMs": 11035,
+      "p": 0.0181724
+    },
+    {
+      "text": " bra",
+      "fromMs": 1680,
+      "toMs": 5367,
+      "dtwMs": 11715,
+      "p": 0.737824
+    },
+    {
+      "text": "zos",
+      "fromMs": 5367,
+      "toMs": 8443,
+      "dtwMs": 11815,
+      "p": 0.827764
+    },
+    {
+      "text": " cru",
+      "fromMs": 8443,
+      "toMs": 9893,
+      "dtwMs": 11955,
+      "p": 0.977094
+    },
+    {
+      "text": "z",
+      "fromMs": 10535,
+      "toMs": 10975,
+      "dtwMs": 12055,
+      "p": 0.973858
+    },
+    {
+      "text": "ados",
+      "fromMs": 10975,
+      "toMs": 12435,
+      "dtwMs": 12175,
+      "p": 0.995106
+    },
+    {
+      "text": ".",
+      "fromMs": 14322,
+      "toMs": 14572,
+      "dtwMs": 12475,
+      "p": 0.326479
+    }
+  ]
+}

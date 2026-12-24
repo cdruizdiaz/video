@@ -1,0 +1,85 @@
+{
+  "archivo": "vc_00490.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 14016,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7000,
+      "texto": "Ahora vamos. Ahora que hay que grabar."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ahora",
+      "fromMs": 110,
+      "toMs": 1920,
+      "dtwMs": 4580,
+      "p": 0.762771
+    },
+    {
+      "text": " vamos",
+      "fromMs": 1920,
+      "toMs": 3840,
+      "dtwMs": 4840,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 3840,
+      "toMs": 5000,
+      "dtwMs": 5960,
+      "p": 0.999241
+    },
+    {
+      "text": " Ahora",
+      "fromMs": 5000,
+      "toMs": 5430,
+      "dtwMs": 6400,
+      "p": 0.941393
+    },
+    {
+      "text": " que",
+      "fromMs": 5430,
+      "toMs": 5690,
+      "dtwMs": 6540,
+      "p": 0.992559
+    },
+    {
+      "text": " hay",
+      "fromMs": 5690,
+      "toMs": 5950,
+      "dtwMs": 6660,
+      "p": 1
+    },
+    {
+      "text": " que",
+      "fromMs": 5950,
+      "toMs": 6190,
+      "dtwMs": 6660,
+      "p": 1
+    },
+    {
+      "text": " grab",
+      "fromMs": 6250,
+      "toMs": 6550,
+      "dtwMs": 6860,
+      "p": 0.999996
+    },
+    {
+      "text": "ar",
+      "fromMs": 6550,
+      "toMs": 6720,
+      "dtwMs": 6980,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 6720,
+      "toMs": 7000,
+      "dtwMs": 6980,
+      "p": 1
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "archivo": "vc_00175.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3008,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2740,
+      "texto": "¡Vamos, Colón! ¡Henar!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 130,
+      "dtwMs": 60,
+      "p": 0.0743625
+    },
+    {
+      "text": "V",
+      "fromMs": 130,
+      "toMs": 260,
+      "dtwMs": 1680,
+      "p": 0.635967
+    },
+    {
+      "text": "amos",
+      "fromMs": 260,
+      "toMs": 800,
+      "dtwMs": 1780,
+      "p": 0.983265
+    },
+    {
+      "text": ",",
+      "fromMs": 800,
+      "toMs": 1070,
+      "dtwMs": 1860,
+      "p": 0.439874
+    },
+    {
+      "text": " Col",
+      "fromMs": 1070,
+      "toMs": 1480,
+      "dtwMs": 2080,
+      "p": 0.790696
+    },
+    {
+      "text": "ón",
+      "fromMs": 1480,
+      "toMs": 1750,
+      "dtwMs": 2180,
+      "p": 0.967521
+    },
+    {
+      "text": "!",
+      "fromMs": 1750,
+      "toMs": 2200,
+      "dtwMs": 2320,
+      "p": 0.912878
+    },
+    {
+      "text": " ¡",
+      "fromMs": 2200,
+      "toMs": 2260,
+      "dtwMs": 2360,
+      "p": 0.819272
+    },
+    {
+      "text": "H",
+      "fromMs": 2260,
+      "toMs": 2310,
+      "dtwMs": 2480,
+      "p": 0.0837785
+    },
+    {
+      "text": "en",
+      "fromMs": 2310,
+      "toMs": 2420,
+      "dtwMs": 2600,
+      "p": 0.206364
+    },
+    {
+      "text": "ar",
+      "fromMs": 2420,
+      "toMs": 2530,
+      "dtwMs": 2720,
+      "p": 0.488892
+    },
+    {
+      "text": "!",
+      "fromMs": 2530,
+      "toMs": 2740,
+      "dtwMs": 2720,
+      "p": 0.954544
+    }
+  ]
+}

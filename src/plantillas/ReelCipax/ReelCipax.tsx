@@ -6,7 +6,7 @@ import { AbsoluteFill, Audio, interpolate, OffthreadVideo, Sequence, staticFile,
 import { CIPAX_AZUL, CIPAX_MONTSERRAT, CIPAX_OSCURO, CIPAX_SALIDA } from "../../marcas/cipax/marca";
 import { aCuadros, FPS, lineaDeTiempo, VENTANAS, type TipoTransicion } from "./calculos";
 import { CapaTransicion, desenfoqueCamara, estiloEntrante } from "./Transiciones";
-import { PlacaCipax } from "./PlacaCipax";
+import { PlacaCipax, type TemaPlaca } from "./PlacaCipax";
 
 // ---------- Constantes ----------
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -43,8 +43,8 @@ export type ReelCipaxProps = {
   subtitulos: SubtituloCipax[];
   mostrarSubtitulos: boolean;
   pildoras?: { items: PildoraCipax[]; finS: number };
-  placa: { durS: number; lema?: string };
-  musica?: { src: string; puntos: [number, number][] }; // [segundo del reel, volumen]
+  placa: { durS: number; lema?: string; tema?: TemaPlaca };
+  musica?: { src: string; puntos: [number, number][]; desdeS?: number }; // [segundo del reel, volumen]; desdeS: recorte del tema
   sonidos?: SonidoCipax[];
 };
 
@@ -256,7 +256,7 @@ export const ReelCipax: React.FC<ReelCipaxProps> = ({ tomas, subtitulos, mostrar
         </Sequence>
       ))}
       <Sequence from={fin} durationInFrames={durPlaca} layout="none">
-        <PlacaCipax lema={placa.lema} />
+        <PlacaCipax lema={placa.lema} tema={placa.tema} />
       </Sequence>
       {pildoras ? (
         <Sequence durationInFrames={aCuadros(pildoras.finS)} layout="none">
@@ -288,7 +288,7 @@ export const ReelCipax: React.FC<ReelCipaxProps> = ({ tomas, subtitulos, mostrar
           </Sequence>
         ) : null,
       )}
-      {musica ? <Audio src={staticFile(musica.src)} volume={volMusica} /> : null}
+      {musica ? <Audio src={staticFile(musica.src)} trimBefore={aCuadros(musica.desdeS ?? 0)} volume={volMusica} /> : null}
       {(sonidos ?? []).map((s, i) => (
         <Sequence key={`x${i}`} from={aCuadros(s.inicioS)} layout="none">
           <Audio src={staticFile(s.src)} volume={() => s.vol ?? 0.4} />

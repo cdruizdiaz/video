@@ -1,0 +1,13 @@
+{
+  "tomas": [
+    {"id": "c01", "clip": "IMG_9647", "desdeMs": 1300, "hastaMs": 4300, "nota": "Sere, ¿por qué tenés dos relojes? (pregunta de una compañera)"},
+    {"id": "c02", "clip": "IMG_9648", "desdeMs": 0, "hastaMs": 2600, "nota": "Sere, ¿por qué tenés dos relojes? (otra toma)"},
+    {"id": "c03", "clip": "IMG_9648", "desdeMs": 3400, "hastaMs": 11300, "nota": "Este es mi reloj… esto es una pulsera que te mide el ciclo de sueño"},
+    {"id": "c04", "clip": "IMG_9648", "desdeMs": 11800, "hastaMs": 30000, "nota": "Recibí un correo para ser voluntaria… CONICET, IMAL, Santa Fe… interfaces cerebro-computadora"},
+    {"id": "c05", "clip": "IMG_9649", "desdeMs": 9200, "hastaMs": 16500, "nota": "…voy a controlar un videojuego con mi mente"},
+    {"id": "c06", "clip": "IMG_9648", "desdeMs": 30000, "hastaMs": 40700, "nota": "Les va a dar todo mal… semana de locos, pero está muy bueno y muy divertido"},
+    {"id": "c07", "clip": "IMG_9648", "desdeMs": 40600, "hastaMs": 47600, "nota": "¿No te habías ido a jugar videojuegos? / No era para jugar videojuegos"},
+    {"id": "c08", "clip": "IMG_9645", "desdeMs": 0, "hastaMs": 34100, "nota": "1ª toma entera: pulsera, Conicet, matemática aplicada… 'creo que lo dije mal'"},
+    {"id": "c09", "clip": "IMG_9646", "desdeMs": 0, "hastaMs": 19000, "nota": "charla de fondo"}
+  ]
+}

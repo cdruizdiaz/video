@@ -1,0 +1,244 @@
+{
+  "archivo": "IMG_0221.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9987,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        591
+      ],
+      [
+        1290,
+        3593
+      ],
+      [
+        6203,
+        9987
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 9987,
+      "texto": "cxxx, cx, cx, cx, cx, cx, cx, cx, cx, cx"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 0,
+      "toMs": 2229,
+      "dtwMs": 2439,
+      "p": 0.110177
+    },
+    {
+      "text": "xx",
+      "fromMs": 2229,
+      "toMs": 8169,
+      "dtwMs": 2599,
+      "p": 0.00126467
+    },
+    {
+      "text": "x",
+      "fromMs": 8169,
+      "toMs": 9979,
+      "dtwMs": 9987,
+      "p": 0.287449
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.234825
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.157412
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.421315
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.294563
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.290294
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.964104
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.514303
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.594045
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.982674
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.498097
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.744572
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.9881
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.49923
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.799676
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.991002
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.516752
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.841781
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.992173
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.537055
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.868256
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.993129
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.564486
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.887174
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.993865
+    },
+    {
+      "text": ",",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.601983
+    },
+    {
+      "text": " c",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.901975
+    },
+    {
+      "text": "x",
+      "fromMs": 9987,
+      "toMs": 9987,
+      "dtwMs": 9987,
+      "p": 0.994644
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "archivo": "c0342.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 10010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4380,
+      "texto": "a tu esposa, a tu casa, si bien te está esperando un hijo,"
+    },
+    {
+      "desdeMs": 4900,
+      "hastaMs": 8960,
+      "texto": "no es porque te ha engañado, sino que es obra del Espíritu Santo."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " a",
+      "fromMs": 0,
+      "toMs": 70,
+      "dtwMs": 160,
+      "p": 0.433745
+    },
+    {
+      "text": " tu",
+      "fromMs": 70,
+      "toMs": 200,
+      "dtwMs": 160,
+      "p": 0.989159
+    },
+    {
+      "text": " esp",
+      "fromMs": 220,
+      "toMs": 420,
+      "dtwMs": 240,
+      "p": 0.72903
+    },
+    {
+      "text": "osa",
+      "fromMs": 420,
+      "toMs": 640,
+      "dtwMs": 600,
+      "p": 0.993051
+    },
+    {
+      "text": ",",
+      "fromMs": 640,
+      "toMs": 930,
+      "dtwMs": 1040,
+      "p": 0.965637
+    },
+    {
+      "text": " a",
+      "fromMs": 930,
+      "toMs": 1070,
+      "dtwMs": 1360,
+      "p": 0.982739
+    },
+    {
+      "text": " tu",
+      "fromMs": 1080,
+      "toMs": 1360,
+      "dtwMs": 1540,
+      "p": 0.99964
+    },
+    {
+      "text": " casa",
+      "fromMs": 1360,
+      "toMs": 1980,
+      "dtwMs": 1920,
+      "p": 0.999449
+    },
+    {
+      "text": ",",
+      "fromMs": 1980,
+      "toMs": 2140,
+      "dtwMs": 2620,
+      "p": 0.235456
+    },
+    {
+      "text": " si",
+      "fromMs": 2140,
+      "toMs": 2300,
+      "dtwMs": 2740,
+      "p": 0.911216
+    },
+    {
+      "text": " bien",
+      "fromMs": 2310,
+      "toMs": 2630,
+      "dtwMs": 3040,
+      "p": 0.999157
+    },
+    {
+      "text": " te",
+      "fromMs": 2640,
+      "toMs": 2790,
+      "dtwMs": 3280,
+      "p": 0.363542
+    },
+    {
+      "text": " está",
+      "fromMs": 2790,
+      "toMs": 3120,
+      "dtwMs": 3400,
+      "p": 0.903409
+    },
+    {
+      "text": " esperando",
+      "fromMs": 3120,
+      "toMs": 3860,
+      "dtwMs": 3780,
+      "p": 0.995252
+    },
+    {
+      "text": " un",
+      "fromMs": 3860,
+      "toMs": 4020,
+      "dtwMs": 4060,
+      "p": 0.97809
+    },
+    {
+      "text": " hijo",
+      "fromMs": 4020,
+      "toMs": 4380,
+      "dtwMs": 4360,
+      "p": 0.996054
+    },
+    {
+      "text": ",",
+      "fromMs": 4380,
+      "toMs": 4380,
+      "dtwMs": 4900,
+      "p": 0.865187
+    },
+    {
+      "text": " no",
+      "fromMs": 4900,
+      "toMs": 4900,
+      "dtwMs": 5000,
+      "p": 0.999969
+    },
+    {
+      "text": " es",
+      "fromMs": 4900,
+      "toMs": 4900,
+      "dtwMs": 5120,
+      "p": 0.999617
+    },
+    {
+      "text": " porque",
+      "fromMs": 4900,
+      "toMs": 5230,
+      "dtwMs": 5400,
+      "p": 0.998976
+    },
+    {
+      "text": " te",
+      "fromMs": 5230,
+      "toMs": 5400,
+      "dtwMs": 5580,
+      "p": 0.915468
+    },
+    {
+      "text": " ha",
+      "fromMs": 5400,
+      "toMs": 5570,
+      "dtwMs": 5620,
+      "p": 0.872467
+    },
+    {
+      "text": " eng",
+      "fromMs": 5570,
+      "toMs": 5820,
+      "dtwMs": 5780,
+      "p": 0.996755
+    },
+    {
+      "text": "añ",
+      "fromMs": 5820,
+      "toMs": 5990,
+      "dtwMs": 5920,
+      "p": 0.993961
+    },
+    {
+      "text": "ado",
+      "fromMs": 6000,
+      "toMs": 6240,
+      "dtwMs": 6240,
+      "p": 0.999767
+    },
+    {
+      "text": ",",
+      "fromMs": 6240,
+      "toMs": 6410,
+      "dtwMs": 6640,
+      "p": 0.995759
+    },
+    {
+      "text": " sino",
+      "fromMs": 6410,
+      "toMs": 6750,
+      "dtwMs": 7060,
+      "p": 0.990975
+    },
+    {
+      "text": " que",
+      "fromMs": 6750,
+      "toMs": 6990,
+      "dtwMs": 7340,
+      "p": 0.999584
+    },
+    {
+      "text": " es",
+      "fromMs": 6990,
+      "toMs": 7170,
+      "dtwMs": 7580,
+      "p": 0.982015
+    },
+    {
+      "text": " obra",
+      "fromMs": 7170,
+      "toMs": 7510,
+      "dtwMs": 7860,
+      "p": 0.996966
+    },
+    {
+      "text": " del",
+      "fromMs": 7570,
+      "toMs": 7760,
+      "dtwMs": 8040,
+      "p": 0.780493
+    },
+    {
+      "text": " Esp",
+      "fromMs": 7760,
+      "toMs": 8010,
+      "dtwMs": 8260,
+      "p": 0.983909
+    },
+    {
+      "text": "í",
+      "fromMs": 8010,
+      "toMs": 8090,
+      "dtwMs": 8300,
+      "p": 0.999714
+    },
+    {
+      "text": "rit",
+      "fromMs": 8090,
+      "toMs": 8340,
+      "dtwMs": 8420,
+      "p": 0.999897
+    },
+    {
+      "text": "u",
+      "fromMs": 8340,
+      "toMs": 8420,
+      "dtwMs": 8520,
+      "p": 0.999861
+    },
+    {
+      "text": " Santo",
+      "fromMs": 8420,
+      "toMs": 8960,
+      "dtwMs": 8920,
+      "p": 0.99424
+    },
+    {
+      "text": ".",
+      "fromMs": 8960,
+      "toMs": 8960,
+      "dtwMs": 8940,
+      "p": 0.884263
+    }
+  ]
+}

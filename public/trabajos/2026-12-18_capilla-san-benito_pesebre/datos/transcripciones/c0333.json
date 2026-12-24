@@ -1,0 +1,57 @@
+{
+  "archivo": "c0333.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7980,
+      "texto": "Gracias por ver el video."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Gracias",
+      "fromMs": 0,
+      "toMs": 2790,
+      "dtwMs": 1420,
+      "p": 0.0101564
+    },
+    {
+      "text": " por",
+      "fromMs": 2790,
+      "toMs": 3980,
+      "dtwMs": 2600,
+      "p": 0.400432
+    },
+    {
+      "text": " ver",
+      "fromMs": 3980,
+      "toMs": 5170,
+      "dtwMs": 2820,
+      "p": 0.858626
+    },
+    {
+      "text": " el",
+      "fromMs": 5170,
+      "toMs": 5960,
+      "dtwMs": 2960,
+      "p": 0.957934
+    },
+    {
+      "text": " video",
+      "fromMs": 5960,
+      "toMs": 7980,
+      "dtwMs": 3080,
+      "p": 0.870759
+    },
+    {
+      "text": ".",
+      "fromMs": 7980,
+      "toMs": 7980,
+      "dtwMs": 3100,
+      "p": 0.710185
+    }
+  ]
+}

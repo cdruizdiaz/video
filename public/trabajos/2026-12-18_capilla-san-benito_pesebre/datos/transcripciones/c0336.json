@@ -1,0 +1,139 @@
+{
+  "archivo": "c0336.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2560,
+      "texto": "El Señor está contigo."
+    },
+    {
+      "desdeMs": 4680,
+      "hastaMs": 7980,
+      "texto": "¿Quién eres tú? ¿Qué significa?"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " El",
+      "fromMs": 0,
+      "toMs": 240,
+      "dtwMs": 920,
+      "p": 0.731106
+    },
+    {
+      "text": " Señor",
+      "fromMs": 240,
+      "toMs": 840,
+      "dtwMs": 1340,
+      "p": 0.917478
+    },
+    {
+      "text": " está",
+      "fromMs": 840,
+      "toMs": 1320,
+      "dtwMs": 1860,
+      "p": 0.987927
+    },
+    {
+      "text": " cont",
+      "fromMs": 1320,
+      "toMs": 1790,
+      "dtwMs": 2220,
+      "p": 0.994594
+    },
+    {
+      "text": "igo",
+      "fromMs": 1800,
+      "toMs": 2160,
+      "dtwMs": 2520,
+      "p": 0.999775
+    },
+    {
+      "text": ".",
+      "fromMs": 2160,
+      "toMs": 2560,
+      "dtwMs": 2860,
+      "p": 0.829809
+    },
+    {
+      "text": " ¿",
+      "fromMs": 4680,
+      "toMs": 4680,
+      "dtwMs": 5500,
+      "p": 0.997961
+    },
+    {
+      "text": "Q",
+      "fromMs": 4680,
+      "toMs": 4680,
+      "dtwMs": 5660,
+      "p": 0.998186
+    },
+    {
+      "text": "ui",
+      "fromMs": 4680,
+      "toMs": 4680,
+      "dtwMs": 5660,
+      "p": 0.999729
+    },
+    {
+      "text": "én",
+      "fromMs": 4680,
+      "toMs": 4680,
+      "dtwMs": 5760,
+      "p": 0.999916
+    },
+    {
+      "text": " eres",
+      "fromMs": 4680,
+      "toMs": 5070,
+      "dtwMs": 6000,
+      "p": 0.996955
+    },
+    {
+      "text": " tú",
+      "fromMs": 5070,
+      "toMs": 5570,
+      "dtwMs": 6260,
+      "p": 0.98516
+    },
+    {
+      "text": "?",
+      "fromMs": 5570,
+      "toMs": 6360,
+      "dtwMs": 6640,
+      "p": 0.999468
+    },
+    {
+      "text": " ¿",
+      "fromMs": 6360,
+      "toMs": 6460,
+      "dtwMs": 7240,
+      "p": 0.734293
+    },
+    {
+      "text": "Qué",
+      "fromMs": 6460,
+      "toMs": 6760,
+      "dtwMs": 7420,
+      "p": 0.998677
+    },
+    {
+      "text": " significa",
+      "fromMs": 6760,
+      "toMs": 7660,
+      "dtwMs": 7960,
+      "p": 0.98404
+    },
+    {
+      "text": "?",
+      "fromMs": 7660,
+      "toMs": 7980,
+      "dtwMs": 7960,
+      "p": 0.899723
+    }
+  ]
+}

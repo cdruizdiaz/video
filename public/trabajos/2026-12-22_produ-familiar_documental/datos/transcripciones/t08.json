@@ -1,0 +1,1119 @@
+{
+  "archivo": "t08.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 55532,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 13200,
+      "texto": "¿Qué frase, refrán, enseñanza o canción se te viene enseguida a la cabeza cuando pensás en esta familia?"
+    },
+    {
+      "desdeMs": 16800,
+      "hastaMs": 17980,
+      "texto": "Son varias, son varias."
+    },
+    {
+      "desdeMs": 21820,
+      "hastaMs": 23020,
+      "texto": "¿Ya está? ¿Ya puedo decir?"
+    },
+    {
+      "desdeMs": 24020,
+      "hastaMs": 29380,
+      "texto": "Nada, yo creo que me han pasado, o sea, como a todos nos han pasado un montón de cosas por la vida"
+    },
+    {
+      "desdeMs": 29380,
+      "hastaMs": 34700,
+      "texto": "y el refrán de siempre que hemos hablado tanto con la abuela como con el abuelo"
+    },
+    {
+      "desdeMs": 34700,
+      "hastaMs": 38120,
+      "texto": "que en cualquier circunstancia que se te presente en la vida"
+    },
+    {
+      "desdeMs": 38120,
+      "hastaMs": 44500,
+      "texto": "lo más importante, lo único importante es ser buena persona"
+    },
+    {
+      "desdeMs": 44500,
+      "hastaMs": 48360,
+      "texto": "y nada, no renunciar a eso por más intereses que haya de por medio."
+    },
+    {
+      "desdeMs": 49620,
+      "hastaMs": 54120,
+      "texto": "Así que nada, eso lo tengo siempre muy presente cada vez que se hablan de cosas así."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 0,
+      "toMs": 700,
+      "dtwMs": 7180,
+      "p": 0.632012
+    },
+    {
+      "text": "Qué",
+      "fromMs": 700,
+      "toMs": 2800,
+      "dtwMs": 7300,
+      "p": 0.833937
+    },
+    {
+      "text": " frase",
+      "fromMs": 2800,
+      "toMs": 6190,
+      "dtwMs": 7700,
+      "p": 0.998946
+    },
+    {
+      "text": ",",
+      "fromMs": 6350,
+      "toMs": 7720,
+      "dtwMs": 7900,
+      "p": 0.984885
+    },
+    {
+      "text": " refr",
+      "fromMs": 7720,
+      "toMs": 8220,
+      "dtwMs": 8280,
+      "p": 0.977925
+    },
+    {
+      "text": "án",
+      "fromMs": 8220,
+      "toMs": 8480,
+      "dtwMs": 8460,
+      "p": 0.999939
+    },
+    {
+      "text": ",",
+      "fromMs": 8480,
+      "toMs": 8640,
+      "dtwMs": 8700,
+      "p": 0.941602
+    },
+    {
+      "text": " enseñ",
+      "fromMs": 8640,
+      "toMs": 9040,
+      "dtwMs": 9020,
+      "p": 0.974977
+    },
+    {
+      "text": "anza",
+      "fromMs": 9040,
+      "toMs": 9380,
+      "dtwMs": 9360,
+      "p": 0.999846
+    },
+    {
+      "text": " o",
+      "fromMs": 9380,
+      "toMs": 9510,
+      "dtwMs": 10000,
+      "p": 0.658608
+    },
+    {
+      "text": " canción",
+      "fromMs": 9510,
+      "toMs": 10460,
+      "dtwMs": 10400,
+      "p": 0.998517
+    },
+    {
+      "text": " se",
+      "fromMs": 10460,
+      "toMs": 10560,
+      "dtwMs": 10600,
+      "p": 0.812525
+    },
+    {
+      "text": " te",
+      "fromMs": 10560,
+      "toMs": 10660,
+      "dtwMs": 10720,
+      "p": 0.999296
+    },
+    {
+      "text": " viene",
+      "fromMs": 10660,
+      "toMs": 10920,
+      "dtwMs": 10960,
+      "p": 0.995414
+    },
+    {
+      "text": " ense",
+      "fromMs": 10920,
+      "toMs": 11130,
+      "dtwMs": 11300,
+      "p": 0.977111
+    },
+    {
+      "text": "gu",
+      "fromMs": 11130,
+      "toMs": 11230,
+      "dtwMs": 11400,
+      "p": 0.99956
+    },
+    {
+      "text": "ida",
+      "fromMs": 11230,
+      "toMs": 11380,
+      "dtwMs": 11460,
+      "p": 0.9993
+    },
+    {
+      "text": " a",
+      "fromMs": 11380,
+      "toMs": 11430,
+      "dtwMs": 11560,
+      "p": 0.99187
+    },
+    {
+      "text": " la",
+      "fromMs": 11430,
+      "toMs": 11530,
+      "dtwMs": 11600,
+      "p": 0.999849
+    },
+    {
+      "text": " cabeza",
+      "fromMs": 11530,
+      "toMs": 11870,
+      "dtwMs": 11880,
+      "p": 0.995137
+    },
+    {
+      "text": " cuando",
+      "fromMs": 11890,
+      "toMs": 12140,
+      "dtwMs": 12140,
+      "p": 0.82349
+    },
+    {
+      "text": " pens",
+      "fromMs": 12140,
+      "toMs": 12390,
+      "dtwMs": 12420,
+      "p": 0.852351
+    },
+    {
+      "text": "ás",
+      "fromMs": 12390,
+      "toMs": 12520,
+      "dtwMs": 12520,
+      "p": 0.947955
+    },
+    {
+      "text": " en",
+      "fromMs": 12520,
+      "toMs": 12600,
+      "dtwMs": 12640,
+      "p": 0.938104
+    },
+    {
+      "text": " esta",
+      "fromMs": 12600,
+      "toMs": 12770,
+      "dtwMs": 12780,
+      "p": 0.995799
+    },
+    {
+      "text": " familia",
+      "fromMs": 12770,
+      "toMs": 13060,
+      "dtwMs": 13200,
+      "p": 0.999504
+    },
+    {
+      "text": "?",
+      "fromMs": 13060,
+      "toMs": 13200,
+      "dtwMs": 13500,
+      "p": 0.999251
+    },
+    {
+      "text": " Son",
+      "fromMs": 16800,
+      "toMs": 14640,
+      "dtwMs": 17280,
+      "p": 0.956587
+    },
+    {
+      "text": " varias",
+      "fromMs": 16800,
+      "toMs": 17540,
+      "dtwMs": 17520,
+      "p": 0.983948
+    },
+    {
+      "text": ",",
+      "fromMs": 17540,
+      "toMs": 17600,
+      "dtwMs": 17600,
+      "p": 0.954966
+    },
+    {
+      "text": " son",
+      "fromMs": 17600,
+      "toMs": 17690,
+      "dtwMs": 17740,
+      "p": 0.999882
+    },
+    {
+      "text": " varias",
+      "fromMs": 17690,
+      "toMs": 17870,
+      "dtwMs": 17940,
+      "p": 0.997691
+    },
+    {
+      "text": ".",
+      "fromMs": 17870,
+      "toMs": 17980,
+      "dtwMs": 20160,
+      "p": 0.705102
+    },
+    {
+      "text": " ¿",
+      "fromMs": 21820,
+      "toMs": 18170,
+      "dtwMs": 22160,
+      "p": 0.865453
+    },
+    {
+      "text": "Ya",
+      "fromMs": 21820,
+      "toMs": 18550,
+      "dtwMs": 22300,
+      "p": 0.999032
+    },
+    {
+      "text": " está",
+      "fromMs": 21820,
+      "toMs": 19320,
+      "dtwMs": 22420,
+      "p": 0.966593
+    },
+    {
+      "text": "?",
+      "fromMs": 21820,
+      "toMs": 19900,
+      "dtwMs": 22540,
+      "p": 0.964722
+    },
+    {
+      "text": " ¿",
+      "fromMs": 21820,
+      "toMs": 20090,
+      "dtwMs": 22580,
+      "p": 0.985393
+    },
+    {
+      "text": "Ya",
+      "fromMs": 21820,
+      "toMs": 20470,
+      "dtwMs": 22660,
+      "p": 0.998203
+    },
+    {
+      "text": " puedo",
+      "fromMs": 21820,
+      "toMs": 21430,
+      "dtwMs": 22820,
+      "p": 0.983035
+    },
+    {
+      "text": " decir",
+      "fromMs": 21820,
+      "toMs": 22390,
+      "dtwMs": 22980,
+      "p": 0.997632
+    },
+    {
+      "text": "?",
+      "fromMs": 22390,
+      "toMs": 23020,
+      "dtwMs": 23200,
+      "p": 0.997428
+    },
+    {
+      "text": " Nada",
+      "fromMs": 24020,
+      "toMs": 23600,
+      "dtwMs": 24400,
+      "p": 0.567305
+    },
+    {
+      "text": ",",
+      "fromMs": 24020,
+      "toMs": 23890,
+      "dtwMs": 24600,
+      "p": 0.989691
+    },
+    {
+      "text": " yo",
+      "fromMs": 24020,
+      "toMs": 24180,
+      "dtwMs": 24680,
+      "p": 0.999647
+    },
+    {
+      "text": " creo",
+      "fromMs": 24180,
+      "toMs": 24760,
+      "dtwMs": 24900,
+      "p": 0.999836
+    },
+    {
+      "text": " que",
+      "fromMs": 24760,
+      "toMs": 25190,
+      "dtwMs": 25380,
+      "p": 0.999987
+    },
+    {
+      "text": " me",
+      "fromMs": 25190,
+      "toMs": 25480,
+      "dtwMs": 26700,
+      "p": 0.853474
+    },
+    {
+      "text": " han",
+      "fromMs": 25480,
+      "toMs": 25910,
+      "dtwMs": 26820,
+      "p": 0.983749
+    },
+    {
+      "text": " pasado",
+      "fromMs": 25910,
+      "toMs": 26780,
+      "dtwMs": 27100,
+      "p": 0.999298
+    },
+    {
+      "text": ",",
+      "fromMs": 26780,
+      "toMs": 27120,
+      "dtwMs": 27180,
+      "p": 0.981575
+    },
+    {
+      "text": " o",
+      "fromMs": 27120,
+      "toMs": 27160,
+      "dtwMs": 27260,
+      "p": 0.700732
+    },
+    {
+      "text": " sea",
+      "fromMs": 27160,
+      "toMs": 27290,
+      "dtwMs": 27260,
+      "p": 0.999622
+    },
+    {
+      "text": ",",
+      "fromMs": 27290,
+      "toMs": 27370,
+      "dtwMs": 27340,
+      "p": 0.892843
+    },
+    {
+      "text": " como",
+      "fromMs": 27370,
+      "toMs": 27540,
+      "dtwMs": 27480,
+      "p": 0.991
+    },
+    {
+      "text": " a",
+      "fromMs": 27540,
+      "toMs": 27580,
+      "dtwMs": 27580,
+      "p": 0.980731
+    },
+    {
+      "text": " todos",
+      "fromMs": 27580,
+      "toMs": 27790,
+      "dtwMs": 27700,
+      "p": 0.999134
+    },
+    {
+      "text": " nos",
+      "fromMs": 27790,
+      "toMs": 27920,
+      "dtwMs": 27820,
+      "p": 0.660766
+    },
+    {
+      "text": " han",
+      "fromMs": 27920,
+      "toMs": 28050,
+      "dtwMs": 27900,
+      "p": 0.996261
+    },
+    {
+      "text": " pasado",
+      "fromMs": 28190,
+      "toMs": 28310,
+      "dtwMs": 28180,
+      "p": 0.99968
+    },
+    {
+      "text": " un",
+      "fromMs": 28310,
+      "toMs": 28380,
+      "dtwMs": 28320,
+      "p": 0.995615
+    },
+    {
+      "text": " montón",
+      "fromMs": 28390,
+      "toMs": 28650,
+      "dtwMs": 28500,
+      "p": 0.999792
+    },
+    {
+      "text": " de",
+      "fromMs": 28650,
+      "toMs": 28730,
+      "dtwMs": 28620,
+      "p": 0.998717
+    },
+    {
+      "text": " cosas",
+      "fromMs": 28730,
+      "toMs": 28930,
+      "dtwMs": 28860,
+      "p": 0.999607
+    },
+    {
+      "text": " por",
+      "fromMs": 28930,
+      "toMs": 29070,
+      "dtwMs": 29040,
+      "p": 0.986931
+    },
+    {
+      "text": " la",
+      "fromMs": 29070,
+      "toMs": 29140,
+      "dtwMs": 29140,
+      "p": 0.998555
+    },
+    {
+      "text": " vida",
+      "fromMs": 29150,
+      "toMs": 29380,
+      "dtwMs": 29360,
+      "p": 0.976246
+    },
+    {
+      "text": " y",
+      "fromMs": 29380,
+      "toMs": 29460,
+      "dtwMs": 29860,
+      "p": 0.995902
+    },
+    {
+      "text": " el",
+      "fromMs": 29460,
+      "toMs": 29620,
+      "dtwMs": 30500,
+      "p": 0.995752
+    },
+    {
+      "text": " refr",
+      "fromMs": 29620,
+      "toMs": 29950,
+      "dtwMs": 30780,
+      "p": 0.998851
+    },
+    {
+      "text": "án",
+      "fromMs": 29950,
+      "toMs": 30110,
+      "dtwMs": 30880,
+      "p": 0.999962
+    },
+    {
+      "text": " de",
+      "fromMs": 30110,
+      "toMs": 30270,
+      "dtwMs": 30980,
+      "p": 0.996096
+    },
+    {
+      "text": " siempre",
+      "fromMs": 30270,
+      "toMs": 30850,
+      "dtwMs": 31300,
+      "p": 0.999863
+    },
+    {
+      "text": " que",
+      "fromMs": 30850,
+      "toMs": 31090,
+      "dtwMs": 31560,
+      "p": 0.997603
+    },
+    {
+      "text": " hemos",
+      "fromMs": 31090,
+      "toMs": 31500,
+      "dtwMs": 32040,
+      "p": 0.999943
+    },
+    {
+      "text": " habl",
+      "fromMs": 31500,
+      "toMs": 31830,
+      "dtwMs": 32300,
+      "p": 0.999893
+    },
+    {
+      "text": "ado",
+      "fromMs": 31850,
+      "toMs": 32070,
+      "dtwMs": 32460,
+      "p": 0.99999
+    },
+    {
+      "text": " tanto",
+      "fromMs": 32070,
+      "toMs": 32480,
+      "dtwMs": 33320,
+      "p": 0.272219
+    },
+    {
+      "text": " con",
+      "fromMs": 32480,
+      "toMs": 32720,
+      "dtwMs": 33540,
+      "p": 0.999987
+    },
+    {
+      "text": " la",
+      "fromMs": 32720,
+      "toMs": 32880,
+      "dtwMs": 33660,
+      "p": 0.999127
+    },
+    {
+      "text": " ab",
+      "fromMs": 32880,
+      "toMs": 33040,
+      "dtwMs": 33760,
+      "p": 0.998784
+    },
+    {
+      "text": "uela",
+      "fromMs": 33040,
+      "toMs": 33370,
+      "dtwMs": 33880,
+      "p": 0.999762
+    },
+    {
+      "text": " como",
+      "fromMs": 33550,
+      "toMs": 33700,
+      "dtwMs": 34080,
+      "p": 0.999912
+    },
+    {
+      "text": " con",
+      "fromMs": 33700,
+      "toMs": 33940,
+      "dtwMs": 34240,
+      "p": 0.999937
+    },
+    {
+      "text": " el",
+      "fromMs": 33940,
+      "toMs": 34100,
+      "dtwMs": 34340,
+      "p": 0.999853
+    },
+    {
+      "text": " ab",
+      "fromMs": 34100,
+      "toMs": 34250,
+      "dtwMs": 34500,
+      "p": 0.999739
+    },
+    {
+      "text": "uel",
+      "fromMs": 34250,
+      "toMs": 34500,
+      "dtwMs": 34620,
+      "p": 0.99988
+    },
+    {
+      "text": "o",
+      "fromMs": 34500,
+      "toMs": 34700,
+      "dtwMs": 34680,
+      "p": 0.999992
+    },
+    {
+      "text": " que",
+      "fromMs": 34700,
+      "toMs": 34900,
+      "dtwMs": 34880,
+      "p": 0.991667
+    },
+    {
+      "text": " en",
+      "fromMs": 34900,
+      "toMs": 35030,
+      "dtwMs": 36080,
+      "p": 0.998563
+    },
+    {
+      "text": " cualquier",
+      "fromMs": 35030,
+      "toMs": 35640,
+      "dtwMs": 36340,
+      "p": 0.999819
+    },
+    {
+      "text": " circ",
+      "fromMs": 35640,
+      "toMs": 35910,
+      "dtwMs": 36560,
+      "p": 0.994374
+    },
+    {
+      "text": "un",
+      "fromMs": 35910,
+      "toMs": 36040,
+      "dtwMs": 36660,
+      "p": 0.998839
+    },
+    {
+      "text": "stan",
+      "fromMs": 36040,
+      "toMs": 36310,
+      "dtwMs": 36780,
+      "p": 0.998569
+    },
+    {
+      "text": "cia",
+      "fromMs": 36310,
+      "toMs": 36510,
+      "dtwMs": 36920,
+      "p": 0.998942
+    },
+    {
+      "text": " que",
+      "fromMs": 36510,
+      "toMs": 36710,
+      "dtwMs": 37060,
+      "p": 0.999487
+    },
+    {
+      "text": " se",
+      "fromMs": 36710,
+      "toMs": 36840,
+      "dtwMs": 37220,
+      "p": 0.999418
+    },
+    {
+      "text": " te",
+      "fromMs": 36840,
+      "toMs": 36970,
+      "dtwMs": 37320,
+      "p": 0.996191
+    },
+    {
+      "text": " presente",
+      "fromMs": 36970,
+      "toMs": 37510,
+      "dtwMs": 37660,
+      "p": 0.993136
+    },
+    {
+      "text": " en",
+      "fromMs": 37510,
+      "toMs": 37640,
+      "dtwMs": 37780,
+      "p": 0.999937
+    },
+    {
+      "text": " la",
+      "fromMs": 37640,
+      "toMs": 37770,
+      "dtwMs": 37860,
+      "p": 0.99999
+    },
+    {
+      "text": " vida",
+      "fromMs": 37770,
+      "toMs": 38100,
+      "dtwMs": 38100,
+      "p": 0.999916
+    },
+    {
+      "text": " lo",
+      "fromMs": 38120,
+      "toMs": 38370,
+      "dtwMs": 39460,
+      "p": 0.98365
+    },
+    {
+      "text": " más",
+      "fromMs": 38370,
+      "toMs": 38740,
+      "dtwMs": 39980,
+      "p": 0.999417
+    },
+    {
+      "text": " importante",
+      "fromMs": 38740,
+      "toMs": 39980,
+      "dtwMs": 40500,
+      "p": 0.99991
+    },
+    {
+      "text": ",",
+      "fromMs": 39980,
+      "toMs": 40220,
+      "dtwMs": 40620,
+      "p": 0.970306
+    },
+    {
+      "text": " lo",
+      "fromMs": 40220,
+      "toMs": 40470,
+      "dtwMs": 40660,
+      "p": 0.999846
+    },
+    {
+      "text": " único",
+      "fromMs": 40470,
+      "toMs": 41090,
+      "dtwMs": 40800,
+      "p": 0.999682
+    },
+    {
+      "text": " importante",
+      "fromMs": 41090,
+      "toMs": 42330,
+      "dtwMs": 41260,
+      "p": 0.988744
+    },
+    {
+      "text": " es",
+      "fromMs": 42330,
+      "toMs": 42580,
+      "dtwMs": 41780,
+      "p": 0.99612
+    },
+    {
+      "text": " ser",
+      "fromMs": 42580,
+      "toMs": 42950,
+      "dtwMs": 43840,
+      "p": 0.989423
+    },
+    {
+      "text": " buena",
+      "fromMs": 42950,
+      "toMs": 43550,
+      "dtwMs": 44040,
+      "p": 0.9564
+    },
+    {
+      "text": " persona",
+      "fromMs": 43570,
+      "toMs": 44500,
+      "dtwMs": 44480,
+      "p": 0.999205
+    },
+    {
+      "text": " y",
+      "fromMs": 44500,
+      "toMs": 44560,
+      "dtwMs": 44680,
+      "p": 0.99975
+    },
+    {
+      "text": " nada",
+      "fromMs": 44560,
+      "toMs": 44830,
+      "dtwMs": 44840,
+      "p": 0.787879
+    },
+    {
+      "text": ",",
+      "fromMs": 44830,
+      "toMs": 44960,
+      "dtwMs": 45100,
+      "p": 0.999992
+    },
+    {
+      "text": " no",
+      "fromMs": 44960,
+      "toMs": 45090,
+      "dtwMs": 45280,
+      "p": 0.999937
+    },
+    {
+      "text": " ren",
+      "fromMs": 45090,
+      "toMs": 45290,
+      "dtwMs": 45480,
+      "p": 0.999624
+    },
+    {
+      "text": "unci",
+      "fromMs": 45290,
+      "toMs": 45560,
+      "dtwMs": 45720,
+      "p": 0.999933
+    },
+    {
+      "text": "ar",
+      "fromMs": 45560,
+      "toMs": 45690,
+      "dtwMs": 45860,
+      "p": 0.999931
+    },
+    {
+      "text": " a",
+      "fromMs": 45690,
+      "toMs": 45750,
+      "dtwMs": 45920,
+      "p": 0.99991
+    },
+    {
+      "text": " eso",
+      "fromMs": 45750,
+      "toMs": 45950,
+      "dtwMs": 46160,
+      "p": 0.99922
+    },
+    {
+      "text": " por",
+      "fromMs": 45950,
+      "toMs": 46150,
+      "dtwMs": 46460,
+      "p": 0.998643
+    },
+    {
+      "text": " más",
+      "fromMs": 46150,
+      "toMs": 46350,
+      "dtwMs": 46760,
+      "p": 0.999754
+    },
+    {
+      "text": " interes",
+      "fromMs": 46350,
+      "toMs": 46820,
+      "dtwMs": 47460,
+      "p": 0.992277
+    },
+    {
+      "text": "es",
+      "fromMs": 46820,
+      "toMs": 46950,
+      "dtwMs": 47640,
+      "p": 0.999985
+    },
+    {
+      "text": " que",
+      "fromMs": 46950,
+      "toMs": 47150,
+      "dtwMs": 47720,
+      "p": 0.999552
+    },
+    {
+      "text": " haya",
+      "fromMs": 47150,
+      "toMs": 47420,
+      "dtwMs": 47860,
+      "p": 0.980011
+    },
+    {
+      "text": " de",
+      "fromMs": 47420,
+      "toMs": 47550,
+      "dtwMs": 48000,
+      "p": 0.861832
+    },
+    {
+      "text": " por",
+      "fromMs": 47550,
+      "toMs": 47750,
+      "dtwMs": 48100,
+      "p": 0.999295
+    },
+    {
+      "text": " medio",
+      "fromMs": 47750,
+      "toMs": 48080,
+      "dtwMs": 48340,
+      "p": 0.99987
+    },
+    {
+      "text": ".",
+      "fromMs": 48080,
+      "toMs": 48360,
+      "dtwMs": 49640,
+      "p": 0.992294
+    },
+    {
+      "text": " Así",
+      "fromMs": 49620,
+      "toMs": 48600,
+      "dtwMs": 49720,
+      "p": 0.999941
+    },
+    {
+      "text": " que",
+      "fromMs": 49620,
+      "toMs": 48840,
+      "dtwMs": 49860,
+      "p": 0.999998
+    },
+    {
+      "text": " nada",
+      "fromMs": 49620,
+      "toMs": 49160,
+      "dtwMs": 50000,
+      "p": 0.99677
+    },
+    {
+      "text": ",",
+      "fromMs": 49620,
+      "toMs": 49320,
+      "dtwMs": 50100,
+      "p": 1
+    },
+    {
+      "text": " eso",
+      "fromMs": 49620,
+      "toMs": 49560,
+      "dtwMs": 50240,
+      "p": 0.999878
+    },
+    {
+      "text": " lo",
+      "fromMs": 49620,
+      "toMs": 49720,
+      "dtwMs": 50380,
+      "p": 0.99991
+    },
+    {
+      "text": " tengo",
+      "fromMs": 49720,
+      "toMs": 50120,
+      "dtwMs": 50540,
+      "p": 0.999905
+    },
+    {
+      "text": " siempre",
+      "fromMs": 50120,
+      "toMs": 50680,
+      "dtwMs": 50920,
+      "p": 0.999897
+    },
+    {
+      "text": " muy",
+      "fromMs": 50680,
+      "toMs": 50910,
+      "dtwMs": 51360,
+      "p": 0.976643
+    },
+    {
+      "text": " presente",
+      "fromMs": 50940,
+      "toMs": 51560,
+      "dtwMs": 51720,
+      "p": 0.999638
+    },
+    {
+      "text": " cada",
+      "fromMs": 51560,
+      "toMs": 51880,
+      "dtwMs": 51940,
+      "p": 0.99586
+    },
+    {
+      "text": " vez",
+      "fromMs": 51880,
+      "toMs": 52090,
+      "dtwMs": 52120,
+      "p": 0.999989
+    },
+    {
+      "text": " que",
+      "fromMs": 52240,
+      "toMs": 52360,
+      "dtwMs": 52340,
+      "p": 0.999987
+    },
+    {
+      "text": " se",
+      "fromMs": 52360,
+      "toMs": 52520,
+      "dtwMs": 53320,
+      "p": 0.999399
+    },
+    {
+      "text": " hab",
+      "fromMs": 52520,
+      "toMs": 52760,
+      "dtwMs": 53440,
+      "p": 0.900289
+    },
+    {
+      "text": "lan",
+      "fromMs": 52760,
+      "toMs": 52990,
+      "dtwMs": 53540,
+      "p": 0.998656
+    },
+    {
+      "text": " de",
+      "fromMs": 52990,
+      "toMs": 53160,
+      "dtwMs": 53640,
+      "p": 0.999842
+    },
+    {
+      "text": " cosas",
+      "fromMs": 53160,
+      "toMs": 53560,
+      "dtwMs": 53840,
+      "p": 0.999094
+    },
+    {
+      "text": " así",
+      "fromMs": 53790,
+      "toMs": 53800,
+      "dtwMs": 54100,
+      "p": 0.998921
+    },
+    {
+      "text": ".",
+      "fromMs": 53800,
+      "toMs": 54110,
+      "dtwMs": 54100,
+      "p": 0.999838
+    }
+  ]
+}

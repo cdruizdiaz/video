@@ -1,0 +1,78 @@
+{
+  "archivo": "vc_00170.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 18048,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 18020,
+      "texto": "¡Suscríbete al canal!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 690,
+      "dtwMs": 2200,
+      "p": 0.189034
+    },
+    {
+      "text": "S",
+      "fromMs": 870,
+      "toMs": 1710,
+      "dtwMs": 14580,
+      "p": 0.412924
+    },
+    {
+      "text": "us",
+      "fromMs": 1710,
+      "toMs": 3420,
+      "dtwMs": 17500,
+      "p": 0.901089
+    },
+    {
+      "text": "cr",
+      "fromMs": 3420,
+      "toMs": 4870,
+      "dtwMs": 17520,
+      "p": 0.987131
+    },
+    {
+      "text": "íb",
+      "fromMs": 5260,
+      "toMs": 6840,
+      "dtwMs": 17660,
+      "p": 0.997731
+    },
+    {
+      "text": "ete",
+      "fromMs": 6840,
+      "toMs": 9410,
+      "dtwMs": 17680,
+      "p": 0.999118
+    },
+    {
+      "text": " al",
+      "fromMs": 9410,
+      "toMs": 11130,
+      "dtwMs": 17960,
+      "p": 0.618576
+    },
+    {
+      "text": " canal",
+      "fromMs": 11130,
+      "toMs": 15420,
+      "dtwMs": 18000,
+      "p": 0.995177
+    },
+    {
+      "text": "!",
+      "fromMs": 15420,
+      "toMs": 18010,
+      "dtwMs": 18000,
+      "p": 0.983409
+    }
+  ]
+}

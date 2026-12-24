@@ -1,0 +1,50 @@
+{
+  "archivo": "c0352.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "¡Gracias!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 180,
+      "dtwMs": 1920,
+      "p": 0.415312
+    },
+    {
+      "text": "G",
+      "fromMs": 180,
+      "toMs": 360,
+      "dtwMs": 1920,
+      "p": 0.280702
+    },
+    {
+      "text": "rac",
+      "fromMs": 360,
+      "toMs": 900,
+      "dtwMs": 1980,
+      "p": 0.962198
+    },
+    {
+      "text": "ias",
+      "fromMs": 900,
+      "toMs": 1440,
+      "dtwMs": 1980,
+      "p": 0.997063
+    },
+    {
+      "text": "!",
+      "fromMs": 1440,
+      "toMs": 2000,
+      "dtwMs": 1980,
+      "p": 0.7281
+    }
+  ]
+}

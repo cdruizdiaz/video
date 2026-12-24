@@ -1,0 +1,79 @@
+{
+  "archivo": "IMG_0235.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3700,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1845
+      ],
+      [
+        2579,
+        3700
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3675,
+      "texto": "entonces ahora somos todas juntas."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " entonces",
+      "fromMs": 430,
+      "toMs": 800,
+      "dtwMs": 500,
+      "p": 0.177555
+    },
+    {
+      "text": " ahora",
+      "fromMs": 800,
+      "toMs": 1300,
+      "dtwMs": 760,
+      "p": 0.920188
+    },
+    {
+      "text": " somos",
+      "fromMs": 1300,
+      "toMs": 1800,
+      "dtwMs": 1080,
+      "p": 0.425768
+    },
+    {
+      "text": " todas",
+      "fromMs": 1800,
+      "toMs": 2735,
+      "dtwMs": 1300,
+      "p": 0.755572
+    },
+    {
+      "text": " junt",
+      "fromMs": 2825,
+      "toMs": 3135,
+      "dtwMs": 1520,
+      "p": 0.899339
+    },
+    {
+      "text": "as",
+      "fromMs": 3135,
+      "toMs": 3335,
+      "dtwMs": 1700,
+      "p": 0.998346
+    },
+    {
+      "text": ".",
+      "fromMs": 3335,
+      "toMs": 3675,
+      "dtwMs": 1845,
+      "p": 0.29413
+    }
+  ]
+}

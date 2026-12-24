@@ -1,0 +1,30 @@
+{
+ "texto": "Y si te gusta, compartilo.",
+ "palabras": [
+  {
+   "palabra": "Y",
+   "ini": 41.98,
+   "fin": 42.0
+  },
+  {
+   "palabra": "si",
+   "ini": 42.04,
+   "fin": 42.12
+  },
+  {
+   "palabra": "te",
+   "ini": 42.18,
+   "fin": 42.22
+  },
+  {
+   "palabra": "gusta,",
+   "ini": 42.28,
+   "fin": 42.52
+  },
+  {
+   "palabra": "compartilo.",
+   "ini": 42.74,
+   "fin": 43.26
+  }
+ ]
+}

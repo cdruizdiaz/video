@@ -1,0 +1,51 @@
+{
+  "archivo": "IMG_0244.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 1748,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1080
+      ],
+      [
+        1498,
+        1748
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1748,
+      "texto": "sus elementos."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " sus",
+      "fromMs": 0,
+      "toMs": 160,
+      "dtwMs": 220,
+      "p": 0.0853303
+    },
+    {
+      "text": " elementos",
+      "fromMs": 410,
+      "toMs": 1030,
+      "dtwMs": 800,
+      "p": 0.949192
+    },
+    {
+      "text": ".",
+      "fromMs": 1748,
+      "toMs": 1748,
+      "dtwMs": 1519,
+      "p": 0.722299
+    }
+  ]
+}

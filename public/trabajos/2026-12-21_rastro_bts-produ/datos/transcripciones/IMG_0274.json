@@ -1,0 +1,275 @@
+{
+  "archivo": "IMG_0274.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 20008,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        799
+      ],
+      [
+        1536,
+        3118
+      ],
+      [
+        3488,
+        7547
+      ],
+      [
+        7999,
+        9385
+      ],
+      [
+        9890,
+        13313
+      ],
+      [
+        13978,
+        15033
+      ],
+      [
+        15368,
+        20008
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2917,
+      "texto": "What the hell is she doing?"
+    },
+    {
+      "desdeMs": 5946,
+      "hastaMs": 6986,
+      "texto": "¿Qué te pasa?"
+    },
+    {
+      "desdeMs": 10604,
+      "hastaMs": 13004,
+      "texto": "Te lo voy a hacer imposible de usilizar."
+    },
+    {
+      "desdeMs": 15544,
+      "hastaMs": 17244,
+      "texto": "Te sacaste de peso."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " What",
+      "fromMs": 0,
+      "toMs": 420,
+      "dtwMs": 1837,
+      "p": 0.0653721
+    },
+    {
+      "text": " the",
+      "fromMs": 450,
+      "toMs": 790,
+      "dtwMs": 2077,
+      "p": 0.931146
+    },
+    {
+      "text": " hell",
+      "fromMs": 1537,
+      "toMs": 1697,
+      "dtwMs": 2277,
+      "p": 0.97841
+    },
+    {
+      "text": " is",
+      "fromMs": 1757,
+      "toMs": 1937,
+      "dtwMs": 2477,
+      "p": 0.967854
+    },
+    {
+      "text": " she",
+      "fromMs": 1967,
+      "toMs": 2287,
+      "dtwMs": 2597,
+      "p": 0.933592
+    },
+    {
+      "text": " doing",
+      "fromMs": 2287,
+      "toMs": 2867,
+      "dtwMs": 2857,
+      "p": 0.981825
+    },
+    {
+      "text": "?",
+      "fromMs": 2917,
+      "toMs": 2917,
+      "dtwMs": 4446,
+      "p": 0.82017
+    },
+    {
+      "text": " ¿",
+      "fromMs": 5946,
+      "toMs": 3118,
+      "dtwMs": 6306,
+      "p": 0.258201
+    },
+    {
+      "text": "Qué",
+      "fromMs": 5946,
+      "toMs": 4216,
+      "dtwMs": 6446,
+      "p": 0.945007
+    },
+    {
+      "text": " te",
+      "fromMs": 5946,
+      "toMs": 4826,
+      "dtwMs": 6586,
+      "p": 0.981334
+    },
+    {
+      "text": " pasa",
+      "fromMs": 5946,
+      "toMs": 6036,
+      "dtwMs": 6966,
+      "p": 0.99739
+    },
+    {
+      "text": "?",
+      "fromMs": 6056,
+      "toMs": 6736,
+      "dtwMs": 9378,
+      "p": 0.987103
+    },
+    {
+      "text": " Te",
+      "fromMs": 10604,
+      "toMs": 7547,
+      "dtwMs": 10824,
+      "p": 0.896764
+    },
+    {
+      "text": " lo",
+      "fromMs": 10604,
+      "toMs": 8538,
+      "dtwMs": 11644,
+      "p": 0.890269
+    },
+    {
+      "text": " voy",
+      "fromMs": 10604,
+      "toMs": 9385,
+      "dtwMs": 11744,
+      "p": 0.97212
+    },
+    {
+      "text": " a",
+      "fromMs": 10604,
+      "toMs": 10144,
+      "dtwMs": 11784,
+      "p": 0.965828
+    },
+    {
+      "text": " hacer",
+      "fromMs": 10604,
+      "toMs": 11924,
+      "dtwMs": 11924,
+      "p": 0.993659
+    },
+    {
+      "text": " impos",
+      "fromMs": 11924,
+      "toMs": 12204,
+      "dtwMs": 12164,
+      "p": 0.854002
+    },
+    {
+      "text": "ible",
+      "fromMs": 12204,
+      "toMs": 12424,
+      "dtwMs": 12364,
+      "p": 0.994736
+    },
+    {
+      "text": " de",
+      "fromMs": 12424,
+      "toMs": 12534,
+      "dtwMs": 12484,
+      "p": 0.909119
+    },
+    {
+      "text": " us",
+      "fromMs": 12534,
+      "toMs": 12644,
+      "dtwMs": 12624,
+      "p": 0.154222
+    },
+    {
+      "text": "il",
+      "fromMs": 12644,
+      "toMs": 12754,
+      "dtwMs": 12724,
+      "p": 0.387204
+    },
+    {
+      "text": "izar",
+      "fromMs": 12754,
+      "toMs": 12994,
+      "dtwMs": 13024,
+      "p": 0.66232
+    },
+    {
+      "text": ".",
+      "fromMs": 12994,
+      "toMs": 13004,
+      "dtwMs": 14189,
+      "p": 0.55683
+    },
+    {
+      "text": " Te",
+      "fromMs": 15544,
+      "toMs": 13313,
+      "dtwMs": 16004,
+      "p": 0.945509
+    },
+    {
+      "text": " sac",
+      "fromMs": 15544,
+      "toMs": 14429,
+      "dtwMs": 16244,
+      "p": 0.997293
+    },
+    {
+      "text": "aste",
+      "fromMs": 15544,
+      "toMs": 15033,
+      "dtwMs": 16544,
+      "p": 0.998889
+    },
+    {
+      "text": " de",
+      "fromMs": 15544,
+      "toMs": 15734,
+      "dtwMs": 16784,
+      "p": 0.967617
+    },
+    {
+      "text": " peso",
+      "fromMs": 15734,
+      "toMs": 16334,
+      "dtwMs": 17224,
+      "p": 0.157295
+    },
+    {
+      "text": ".",
+      "fromMs": 16864,
+      "toMs": 17244,
+      "dtwMs": 17224,
+      "p": 0.991524
+    }
+  ]
+}

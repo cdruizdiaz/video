@@ -1,0 +1,572 @@
+[
+ {
+  "palabra": "Un",
+  "ini": 7.14,
+  "fin": 7.24
+ },
+ {
+  "palabra": "deseo.",
+  "ini": 7.3,
+  "fin": 7.74
+ },
+ {
+  "palabra": "Si",
+  "ini": 8.7,
+  "fin": 8.8
+ },
+ {
+  "palabra": "pudieras",
+  "ini": 8.9,
+  "fin": 9.22
+ },
+ {
+  "palabra": "desear",
+  "ini": 9.28,
+  "fin": 9.6
+ },
+ {
+  "palabra": "algo",
+  "ini": 9.68,
+  "fin": 9.96
+ },
+ {
+  "palabra": "que",
+  "ini": 10.06,
+  "fin": 10.14
+ },
+ {
+  "palabra": "se",
+  "ini": 10.22,
+  "fin": 10.28
+ },
+ {
+  "palabra": "haga",
+  "ini": 10.3,
+  "fin": 10.42
+ },
+ {
+  "palabra": "realidad,",
+  "ini": 10.52,
+  "fin": 10.96
+ },
+ {
+  "palabra": "¿qué",
+  "ini": 11.36,
+  "fin": 11.46
+ },
+ {
+  "palabra": "desearías",
+  "ini": 11.54,
+  "fin": 12.02
+ },
+ {
+  "palabra": "para",
+  "ini": 12.1,
+  "fin": 12.22
+ },
+ {
+  "palabra": "la",
+  "ini": 12.28,
+  "fin": 12.32
+ },
+ {
+  "palabra": "familia?",
+  "ini": 12.4,
+  "fin": 12.86
+ },
+ {
+  "palabra": "Es",
+  "ini": 17.58,
+  "fin": 17.62
+ },
+ {
+  "palabra": "una",
+  "ini": 17.68,
+  "fin": 17.78
+ },
+ {
+  "palabra": "gran",
+  "ini": 17.84,
+  "fin": 17.98
+ },
+ {
+  "palabra": "pregunta.",
+  "ini": 18.06,
+  "fin": 18.5
+ },
+ {
+  "palabra": "A",
+  "ini": 22.2,
+  "fin": 22.22
+ },
+ {
+  "palabra": "mí",
+  "ini": 22.32,
+  "fin": 22.38
+ },
+ {
+  "palabra": "me",
+  "ini": 22.44,
+  "fin": 22.48
+ },
+ {
+  "palabra": "gustaría",
+  "ini": 22.52,
+  "fin": 22.92
+ },
+ {
+  "palabra": "que",
+  "ini": 23.02,
+  "fin": 23.12
+ },
+ {
+  "palabra": "no",
+  "ini": 23.64,
+  "fin": 23.7
+ },
+ {
+  "palabra": "se",
+  "ini": 23.78,
+  "fin": 23.88
+ },
+ {
+  "palabra": "pierda",
+  "ini": 24.02,
+  "fin": 24.42
+ },
+ {
+  "palabra": "el",
+  "ini": 26.34,
+  "fin": 26.42
+ },
+ {
+  "palabra": "vínculo",
+  "ini": 26.5,
+  "fin": 26.84
+ },
+ {
+  "palabra": "que",
+  "ini": 26.88,
+  "fin": 26.94
+ },
+ {
+  "palabra": "tenemos",
+  "ini": 26.98,
+  "fin": 27.24
+ },
+ {
+  "palabra": "entre",
+  "ini": 27.32,
+  "fin": 27.48
+ },
+ {
+  "palabra": "todos.",
+  "ini": 27.54,
+  "fin": 27.86
+ },
+ {
+  "palabra": "Hoy",
+  "ini": 28.04,
+  "fin": 28.16
+ },
+ {
+  "palabra": "en",
+  "ini": 28.2,
+  "fin": 28.24
+ },
+ {
+  "palabra": "día",
+  "ini": 28.28,
+  "fin": 28.4
+ },
+ {
+  "palabra": "lo",
+  "ini": 28.46,
+  "fin": 28.52
+ },
+ {
+  "palabra": "que",
+  "ini": 28.56,
+  "fin": 28.64
+ },
+ {
+  "palabra": "nos",
+  "ini": 28.68,
+  "fin": 28.76
+ },
+ {
+  "palabra": "une",
+  "ini": 28.88,
+  "fin": 29.06
+ },
+ {
+  "palabra": "es",
+  "ini": 29.42,
+  "fin": 29.58
+ },
+ {
+  "palabra": "mis",
+  "ini": 30.34,
+  "fin": 30.46
+ },
+ {
+  "palabra": "abuelos",
+  "ini": 30.52,
+  "fin": 30.98
+ },
+ {
+  "palabra": "y",
+  "ini": 31.1,
+  "fin": 31.12
+ },
+ {
+  "palabra": "la",
+  "ini": 31.18,
+  "fin": 31.24
+ },
+ {
+  "palabra": "casa",
+  "ini": 31.3,
+  "fin": 31.5
+ },
+ {
+  "palabra": "de",
+  "ini": 31.54,
+  "fin": 31.6
+ },
+ {
+  "palabra": "ellos,",
+  "ini": 31.66,
+  "fin": 31.94
+ },
+ {
+  "palabra": "donde",
+  "ini": 32.68,
+  "fin": 32.84
+ },
+ {
+  "palabra": "nos",
+  "ini": 32.86,
+  "fin": 32.94
+ },
+ {
+  "palabra": "reunimos.",
+  "ini": 32.98,
+  "fin": 33.44
+ },
+ {
+  "palabra": "A",
+  "ini": 34.14,
+  "fin": 34.16
+ },
+ {
+  "palabra": "veces",
+  "ini": 34.2,
+  "fin": 34.36
+ },
+ {
+  "palabra": "estamos",
+  "ini": 34.38,
+  "fin": 34.66
+ },
+ {
+  "palabra": "algunos,",
+  "ini": 34.74,
+  "fin": 35.34
+ },
+ {
+  "palabra": "pocas",
+  "ini": 36.0,
+  "fin": 36.24
+ },
+ {
+  "palabra": "veces",
+  "ini": 36.3,
+  "fin": 36.46
+ },
+ {
+  "palabra": "estamos",
+  "ini": 36.5,
+  "fin": 36.82
+ },
+ {
+  "palabra": "la",
+  "ini": 36.88,
+  "fin": 36.94
+ },
+ {
+  "palabra": "mayoría.",
+  "ini": 36.98,
+  "fin": 37.4
+ },
+ {
+  "palabra": "Y",
+  "ini": 37.96,
+  "fin": 37.98
+ },
+ {
+  "palabra": "a",
+  "ini": 38.06,
+  "fin": 38.08
+ },
+ {
+  "palabra": "medida",
+  "ini": 38.14,
+  "fin": 38.38
+ },
+ {
+  "palabra": "que",
+  "ini": 38.42,
+  "fin": 38.48
+ },
+ {
+  "palabra": "se",
+  "ini": 38.56,
+  "fin": 38.64
+ },
+ {
+  "palabra": "va",
+  "ini": 38.7,
+  "fin": 38.78
+ },
+ {
+  "palabra": "aumentando",
+  "ini": 39.82,
+  "fin": 40.3
+ },
+ {
+  "palabra": "la",
+  "ini": 40.36,
+  "fin": 40.4
+ },
+ {
+  "palabra": "familia,",
+  "ini": 40.46,
+  "fin": 40.88
+ },
+ {
+  "palabra": "que",
+  "ini": 41.66,
+  "fin": 41.74
+ },
+ {
+  "palabra": "podamos",
+  "ini": 41.82,
+  "fin": 42.12
+ },
+ {
+  "palabra": "seguir",
+  "ini": 42.7,
+  "fin": 42.9
+ },
+ {
+  "palabra": "teniendo",
+  "ini": 42.94,
+  "fin": 43.14
+ },
+ {
+  "palabra": "esos",
+  "ini": 43.18,
+  "fin": 43.46
+ },
+ {
+  "palabra": "encuentros",
+  "ini": 43.7,
+  "fin": 44.46
+ },
+ {
+  "palabra": "donde",
+  "ini": 44.66,
+  "fin": 44.8
+ },
+ {
+  "palabra": "estamos",
+  "ini": 44.84,
+  "fin": 45.28
+ },
+ {
+  "palabra": "gran",
+  "ini": 45.98,
+  "fin": 46.18
+ },
+ {
+  "palabra": "parte",
+  "ini": 46.26,
+  "fin": 46.42
+ },
+ {
+  "palabra": "de",
+  "ini": 46.44,
+  "fin": 46.48
+ },
+ {
+  "palabra": "la",
+  "ini": 46.5,
+  "fin": 46.54
+ },
+ {
+  "palabra": "familia,",
+  "ini": 46.58,
+  "fin": 46.98
+ },
+ {
+  "palabra": "o",
+  "ini": 47.48,
+  "fin": 47.5
+ },
+ {
+  "palabra": "quien",
+  "ini": 48.46,
+  "fin": 48.56
+ },
+ {
+  "palabra": "dice",
+  "ini": 48.6,
+  "fin": 48.78
+ },
+ {
+  "palabra": "todos.",
+  "ini": 48.86,
+  "fin": 49.26
+ },
+ {
+  "palabra": "Y",
+  "ini": 49.66,
+  "fin": 49.68
+ },
+ {
+  "palabra": "bueno,",
+  "ini": 49.76,
+  "fin": 49.92
+ },
+ {
+  "palabra": "disfrutar",
+  "ini": 50.16,
+  "fin": 50.68
+ },
+ {
+  "palabra": "y",
+  "ini": 50.8,
+  "fin": 50.82
+ },
+ {
+  "palabra": "obviamente",
+  "ini": 50.96,
+  "fin": 51.28
+ },
+ {
+  "palabra": "recordar",
+  "ini": 51.36,
+  "fin": 51.8
+ },
+ {
+  "palabra": "todo",
+  "ini": 51.96,
+  "fin": 52.1
+ },
+ {
+  "palabra": "lo",
+  "ini": 52.74,
+  "fin": 52.82
+ },
+ {
+  "palabra": "vivido,",
+  "ini": 52.88,
+  "fin": 53.28
+ },
+ {
+  "palabra": "los",
+  "ini": 53.36,
+  "fin": 53.42
+ },
+ {
+  "palabra": "recuerdos",
+  "ini": 53.46,
+  "fin": 53.92
+ },
+ {
+  "palabra": "que",
+  "ini": 53.98,
+  "fin": 54.04
+ },
+ {
+  "palabra": "hay",
+  "ini": 54.08,
+  "fin": 54.18
+ },
+ {
+  "palabra": "un",
+  "ini": 54.2,
+  "fin": 54.24
+ },
+ {
+  "palabra": "montón.",
+  "ini": 54.26,
+  "fin": 54.64
+ },
+ {
+  "palabra": "Reírnos",
+  "ini": 55.26,
+  "fin": 55.54
+ },
+ {
+  "palabra": "mucho,",
+  "ini": 55.6,
+  "fin": 55.84
+ },
+ {
+  "palabra": "que",
+  "ini": 55.92,
+  "fin": 56.02
+ },
+ {
+  "palabra": "es",
+  "ini": 56.28,
+  "fin": 56.34
+ },
+ {
+  "palabra": "lo",
+  "ini": 56.36,
+  "fin": 56.42
+ },
+ {
+  "palabra": "que",
+  "ini": 56.46,
+  "fin": 56.54
+ },
+ {
+  "palabra": "siempre",
+  "ini": 56.58,
+  "fin": 56.78
+ },
+ {
+  "palabra": "hacemos.",
+  "ini": 56.82,
+  "fin": 57.16
+ },
+ {
+  "palabra": "Y",
+  "ini": 58.18,
+  "fin": 58.2
+ },
+ {
+  "palabra": "bueno,",
+  "ini": 58.76,
+  "fin": 59.28
+ },
+ {
+  "palabra": "eso",
+  "ini": 59.7,
+  "fin": 59.84
+ },
+ {
+  "palabra": "me",
+  "ini": 59.88,
+  "fin": 59.94
+ },
+ {
+  "palabra": "gustaría.",
+  "ini": 59.98,
+  "fin": 60.32
+ }
+]

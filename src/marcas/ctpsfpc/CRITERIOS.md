@@ -5,7 +5,7 @@ Leer y aplicar **de entrada** en cada reel nuevo del cliente, junto con `src/pla
 Cada instrucción o corrección nueva del cliente se suma acá, con la fecha y el trabajo.
 
 ## Material del cliente
-- Carpeta: `C:/Users/LUCIA/Documents/RASTRO/Clientes/CTPSF/`.
+- Carpeta: `C:/Users/LUCIA/Documents/RASTRO/Clientes/CTPSFPC/` (antes `CTPSF/`); los crudos de cada mes van en subcarpetas (`Diciembre/R1`, `R2`).
   - Playbook: `FINAL_CDTSF Social Media Playbook.pdf`.
   - Logos: `CTPSFPC Azul.svg` y `CTPSFPC Blanco.svg`.
   - Tipografías: `Tipografías/`.
@@ -57,10 +57,22 @@ Cada instrucción o corrección nueva del cliente se suma acá, con la fecha y e
 - **Uniones por la persona caminando** (sale de cuadro en una toma y entra en la siguiente): la anterior sigue **hasta que termina de salir de cuadro** y la siguiente arranca **justo antes de que entre**, "como si siguiera caminando" (2026-10-25, "¿Qué pasa con tu traducción?").
   - Verificarlo con una tira cuadro a cuadro de la salida y de la entrada; queda bien si sale por un lado y entra por el opuesto (sale por la derecha, entra por la izquierda).
   - Los símbolos de esa toma salen cuando la persona se da vuelta para irse, no sobre la caminata.
+- **Arranques con movimiento de cámara o con la host entrando a cuadro** (2026-11-27, R2: «dejá el movimiento de cámara del principio y cuando la chica está agachada y luego aparece»): se dejan aunque sean antes de que hable. Si en ese tramo dice algo que no va, la toma se parte y ese tramo va sin voz (`gananciaDb: -60`).
+- **Solo las partes limpias** (2026-11-27): «no uses las partes que ella se traba o vuelve a empezar».
+  - Para encontrarlas, transcribir **por tramos de voz** (silencedetect + Whisper en cada tramo): con el clip entero, Whisper se come los arranques fallidos.
+  - Si una frase se dice dos veces, va la última, la que ella eligió repetir.
+  - Un clip puede ir en dos tomas (dos tramos limpios).
 - **Retomas:** si una toma termina empezando una frase que la siguiente repite entera ("…de legalización y verificamos" / "y verificamos que…"), cortar la primera antes de la frase repetida.
 - **iPhone en rango completo** (`yuvj420p`, `color_range=pc`): los proxies se convierten a rango estándar (`scale=in_range=full:out_range=limited`, bt709). Pasó con el segundo lote del cliente.
 - **Ojo con el arranque de esos movimientos:** pueden asomar los pies de quien filma (IMG_8378: los primeros 6 cuadros). Revisar los primeros cuadros de cada toma que empieza desde el piso.
 - **Planos:** sin zoom lento ni logo arriba; el plano original del celular, como en la referencia.
+
+## Audio (2026-11-27)
+- **Sacar el ruido de ciudad, pero que la voz NO quede robótica.**
+  - DeepFilterNet con `--atten-lim 15`: atenuación limitada, sin borrar el ruido del todo.
+  - Antes, pasa-altos de 70 Hz.
+  - Cada toma a −19 LUFS.
+  - Si se pide más limpieza, subir de a poco (18) y escuchar.
 
 ## Subtítulos (valores del cliente en CapCut, 2026-10-25)
 - Be Vietnam Pro **SemiBold** (600), blanco, sin trazo.
@@ -73,6 +85,9 @@ Cada instrucción o corrección nueva del cliente se suma acá, con la fecha y e
 - Sin palabras resaltadas en color, salvo pedido.
 - **Webs dichas en voz:** desde el borrador C de "¿Qué pasa con tu traducción?" van como gráfico (ver "Símbolos sobre el video") y sin subtítulo. Si alguna vez una web o una palabra larga va como subtítulo y no entra en el ancho (máximo 960 px), la plantilla achica solo ese grupo.
 - **Cada grupo sale apenas termina su última palabra** (`colaMs: 0`, 2026-10-25): con la cola de 350 ms, en los barridos de cámara al cielo o al piso la letra blanca quedaba sobre las nubes y se leía mal.
+- **Si el cliente pasa el texto, los subtítulos respetan sí o sí su puntuación, mayúsculas y gramática** (2026-11-27, diciembre R1 y R2). Por ejemplo: «código de ética» en minúscula; «profesional: no divulga»; «…de original; la copia impresa, no.»; «Pero solo…».
+  - Los gráficos usan la misma grafía.
+  - La alineación forzada se hace con ese texto.
 - Voseo en los subtítulos aunque Whisper escriba tuteo ("¿Necesitás…?"), confirmado 2026-10-25.
 - **Números dichos de una enumeración, en palabras en los subtítulos** (2026-10-25, "¿Qué pasa con tu traducción?" v3: "los subtítulos de 1, 2, 3 y 4 tendrían que ser en palabras").
   - Se escriben **con dos puntos, no punto**: "Uno: verificamos", "Dos: comparamos"…, con minúscula después de los dos puntos (v4: "es sin punto… a dos puntos"; en la v3 se había hecho "Uno. Verificamos").
@@ -89,9 +104,19 @@ Cada instrucción o corrección nueva del cliente se suma acá, con la fecha y e
   - En la placa, `musicaCierreDb: -4`.
   - Arrancar el tema en un compás elegido para que su final propio coincida con el final de la placa (`scripts/pulsos.py`).
 
-## Gráficos: dos opciones, se elige por reel
+## Gráficos: tres opciones, se elige por reel
 1. **Placas de explicación a pantalla completa** (abajo): las aprobó el cliente en "varios idiomas", con explicaciones largas (~8 s por caso).
 2. **Símbolos sobre el video, con la host siempre a la vista** (`simbolos` de `ReelCtpsfpc`, componente `SimbolosVideo`). En "¿Qué pasa con tu traducción?", con pasos cortos (~3 s), el cliente las pidió en lugar de las placas (2026-10-25): "en este caso no hagas las placas gráficas, sino que en todo momento aparezca la host y poné los motion graphics en símbolos sobre ella… queda más atractivo".
+3. **Host en la apertura y el cierre, motion graphics a pantalla completa en el medio** (`bloquesMG` de `ReelCtpsfpc`, componente `EscenasMG`). Lo pidió el cliente para los reels de diciembre (2026-11-27): «en la apertura y el cierre que aparezca la host, pero en el medio mucho motion graphics».
+   - Hay una escena por idea, que entra en la palabra que la nombra: fondo que se abre en círculo, formas Bauhaus, ícono grande y titular palabra por palabra.
+   - Las tomas del medio van enteras bajo el bloque, y los subtítulos van sobre la franja índigo.
+   - **Que no haya esperas largas con una escena quieta** (2026-11-27, R1): si la primera frase de la toma presenta el tema («El Código de Ética del Colegio…»), la host la dice a la vista y el bloque arranca al terminar.
+   - **Si el bloque empieza con el corte, entra entero desde el primer cuadro** (`entraPorCorte`), sin el círculo que deja ver a la persona unos milisegundos (2026-11-27, R2).
+   - **Conceptos conectados** (`cadena`, 2026-11-27, R2: «las animaciones están muy separadas… conectá los conceptos»): cadena de nodos arriba; el ícono de cada escena vuela a su nodo cuando entra la siguiente. «Estéticamente está perfecto».
+   - **Dos reels del mismo mes no pueden tener la misma vibra de motion graphics** (2026-11-27, R2: «es muy parecido al R1»). Con el mismo kit, cambiar la composición según el tema. Cuando el reel contrasta dos cosas (digital / papel), usar un plano continuo con un solo objeto que se transforma (`documentos`, componente `DocumentoMG`).
+     - **No dividir la pantalla:** la comparación en pantalla partida (`ComparacionMG`) se rechazó por «un poco mezclada» (2026-11-27).
+     - El plano continuo `DocumentoMG` se aprobó («mucho mejor»). **Las palabras gigantes de fondo van enteras y centradas en el cuadro**, nunca cortadas al costado (2026-11-27).
+     - **Los elementos entran de a poco y con rebote, para que sea divertido** (2026-11-27, R2): piezas una por una, letras de la palabra de fondo de a una y formitas Bauhaus que saltan en cada paso. Todo flota apenas, así no quedan tramos quietos.
 - Ante la duda, preguntar cuál; con pasos cortos, arrancar con los símbolos.
 
 ## Símbolos sobre el video (2026-10-25)

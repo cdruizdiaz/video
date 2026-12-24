@@ -1,0 +1,451 @@
+{
+  "archivo": "IMG_0271.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 26680,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        744,
+        6171
+      ],
+      [
+        6477,
+        10512
+      ],
+      [
+        13331,
+        13861
+      ],
+      [
+        14838,
+        25955
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 744,
+      "hastaMs": 25945,
+      "texto": "acompáñenme a buscar el micro que perdimos la producción, encuentre mi cara, dale, cualquiera, donde estás micro, como vemos Serena no tiene puesto ningún micro, ya lo encontré, un poquito se lo encontré, eso, miren ahí ya está"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " a",
+      "fromMs": 744,
+      "toMs": 824,
+      "dtwMs": 1084,
+      "p": 0.15881
+    },
+    {
+      "text": "comp",
+      "fromMs": 984,
+      "toMs": 1134,
+      "dtwMs": 1264,
+      "p": 0.263988
+    },
+    {
+      "text": "á",
+      "fromMs": 1134,
+      "toMs": 1204,
+      "dtwMs": 1364,
+      "p": 0.973756
+    },
+    {
+      "text": "ñ",
+      "fromMs": 1204,
+      "toMs": 1274,
+      "dtwMs": 1404,
+      "p": 0.99861
+    },
+    {
+      "text": "en",
+      "fromMs": 1274,
+      "toMs": 1424,
+      "dtwMs": 1504,
+      "p": 0.822556
+    },
+    {
+      "text": "me",
+      "fromMs": 1424,
+      "toMs": 1574,
+      "dtwMs": 1584,
+      "p": 0.999584
+    },
+    {
+      "text": " a",
+      "fromMs": 1574,
+      "toMs": 1654,
+      "dtwMs": 1644,
+      "p": 0.93294
+    },
+    {
+      "text": " buscar",
+      "fromMs": 1654,
+      "toMs": 2104,
+      "dtwMs": 1844,
+      "p": 0.94694
+    },
+    {
+      "text": " el",
+      "fromMs": 2124,
+      "toMs": 2284,
+      "dtwMs": 1944,
+      "p": 0.964166
+    },
+    {
+      "text": " micro",
+      "fromMs": 2284,
+      "toMs": 2744,
+      "dtwMs": 2144,
+      "p": 0.961216
+    },
+    {
+      "text": " que",
+      "fromMs": 2744,
+      "toMs": 2814,
+      "dtwMs": 2304,
+      "p": 0.787799
+    },
+    {
+      "text": " perd",
+      "fromMs": 2814,
+      "toMs": 2904,
+      "dtwMs": 2504,
+      "p": 0.968078
+    },
+    {
+      "text": "imos",
+      "fromMs": 2904,
+      "toMs": 2994,
+      "dtwMs": 2644,
+      "p": 0.891917
+    },
+    {
+      "text": " la",
+      "fromMs": 2994,
+      "toMs": 3034,
+      "dtwMs": 2784,
+      "p": 0.51756
+    },
+    {
+      "text": " producción",
+      "fromMs": 3034,
+      "toMs": 3274,
+      "dtwMs": 3164,
+      "p": 0.898891
+    },
+    {
+      "text": ",",
+      "fromMs": 3304,
+      "toMs": 3364,
+      "dtwMs": 3564,
+      "p": 0.121284
+    },
+    {
+      "text": " encuent",
+      "fromMs": 3524,
+      "toMs": 4004,
+      "dtwMs": 3664,
+      "p": 0.158252
+    },
+    {
+      "text": "re",
+      "fromMs": 4004,
+      "toMs": 4154,
+      "dtwMs": 3784,
+      "p": 0.529122
+    },
+    {
+      "text": " mi",
+      "fromMs": 4154,
+      "toMs": 4184,
+      "dtwMs": 3904,
+      "p": 0.988352
+    },
+    {
+      "text": " cara",
+      "fromMs": 4644,
+      "toMs": 4644,
+      "dtwMs": 4124,
+      "p": 0.904546
+    },
+    {
+      "text": ",",
+      "fromMs": 4694,
+      "toMs": 4744,
+      "dtwMs": 4584,
+      "p": 0.529404
+    },
+    {
+      "text": " dale",
+      "fromMs": 4744,
+      "toMs": 6750,
+      "dtwMs": 4824,
+      "p": 0.871918
+    },
+    {
+      "text": ",",
+      "fromMs": 6750,
+      "toMs": 6870,
+      "dtwMs": 5144,
+      "p": 0.30462
+    },
+    {
+      "text": " cual",
+      "fromMs": 6890,
+      "toMs": 6980,
+      "dtwMs": 7390,
+      "p": 0.729821
+    },
+    {
+      "text": "quiera",
+      "fromMs": 7260,
+      "toMs": 7640,
+      "dtwMs": 7570,
+      "p": 0.997101
+    },
+    {
+      "text": ",",
+      "fromMs": 7640,
+      "toMs": 8590,
+      "dtwMs": 7650,
+      "p": 0.615749
+    },
+    {
+      "text": " donde",
+      "fromMs": 8590,
+      "toMs": 8950,
+      "dtwMs": 7910,
+      "p": 0.540089
+    },
+    {
+      "text": " estás",
+      "fromMs": 8950,
+      "toMs": 9280,
+      "dtwMs": 9270,
+      "p": 0.363076
+    },
+    {
+      "text": " micro",
+      "fromMs": 9340,
+      "toMs": 13609,
+      "dtwMs": 9550,
+      "p": 0.872191
+    },
+    {
+      "text": ",",
+      "fromMs": 14885,
+      "toMs": 15045,
+      "dtwMs": 9930,
+      "p": 0.312905
+    },
+    {
+      "text": " como",
+      "fromMs": 15045,
+      "toMs": 15385,
+      "dtwMs": 15345,
+      "p": 0.831553
+    },
+    {
+      "text": " vemos",
+      "fromMs": 15385,
+      "toMs": 15715,
+      "dtwMs": 15645,
+      "p": 0.947255
+    },
+    {
+      "text": " Ser",
+      "fromMs": 15825,
+      "toMs": 15955,
+      "dtwMs": 16025,
+      "p": 0.509861
+    },
+    {
+      "text": "ena",
+      "fromMs": 15955,
+      "toMs": 16185,
+      "dtwMs": 16165,
+      "p": 0.995207
+    },
+    {
+      "text": " no",
+      "fromMs": 16185,
+      "toMs": 16285,
+      "dtwMs": 16325,
+      "p": 0.939844
+    },
+    {
+      "text": " tiene",
+      "fromMs": 16285,
+      "toMs": 16545,
+      "dtwMs": 16505,
+      "p": 0.983982
+    },
+    {
+      "text": " puesto",
+      "fromMs": 16545,
+      "toMs": 16855,
+      "dtwMs": 16805,
+      "p": 0.948857
+    },
+    {
+      "text": " ningún",
+      "fromMs": 16855,
+      "toMs": 17165,
+      "dtwMs": 17085,
+      "p": 0.860389
+    },
+    {
+      "text": " micro",
+      "fromMs": 17165,
+      "toMs": 17435,
+      "dtwMs": 17445,
+      "p": 0.982109
+    },
+    {
+      "text": ",",
+      "fromMs": 17435,
+      "toMs": 19265,
+      "dtwMs": 17625,
+      "p": 0.744751
+    },
+    {
+      "text": " ya",
+      "fromMs": 19275,
+      "toMs": 19495,
+      "dtwMs": 19405,
+      "p": 0.593191
+    },
+    {
+      "text": " lo",
+      "fromMs": 19495,
+      "toMs": 19725,
+      "dtwMs": 19525,
+      "p": 0.974475
+    },
+    {
+      "text": " encont",
+      "fromMs": 19725,
+      "toMs": 20435,
+      "dtwMs": 19765,
+      "p": 0.987132
+    },
+    {
+      "text": "ré",
+      "fromMs": 20435,
+      "toMs": 20665,
+      "dtwMs": 19965,
+      "p": 0.866268
+    },
+    {
+      "text": ",",
+      "fromMs": 20665,
+      "toMs": 20895,
+      "dtwMs": 20105,
+      "p": 0.764566
+    },
+    {
+      "text": " un",
+      "fromMs": 20895,
+      "toMs": 21125,
+      "dtwMs": 20205,
+      "p": 0.412747
+    },
+    {
+      "text": " poquito",
+      "fromMs": 21125,
+      "toMs": 21535,
+      "dtwMs": 20485,
+      "p": 0.952814
+    },
+    {
+      "text": " se",
+      "fromMs": 21985,
+      "toMs": 22185,
+      "dtwMs": 20705,
+      "p": 0.406187
+    },
+    {
+      "text": " lo",
+      "fromMs": 22235,
+      "toMs": 22405,
+      "dtwMs": 20705,
+      "p": 0.433124
+    },
+    {
+      "text": " encont",
+      "fromMs": 22415,
+      "toMs": 22875,
+      "dtwMs": 21005,
+      "p": 0.735337
+    },
+    {
+      "text": "ré",
+      "fromMs": 23155,
+      "toMs": 23355,
+      "dtwMs": 21145,
+      "p": 0.918664
+    },
+    {
+      "text": ",",
+      "fromMs": 23355,
+      "toMs": 23465,
+      "dtwMs": 21705,
+      "p": 0.676603
+    },
+    {
+      "text": " eso",
+      "fromMs": 23575,
+      "toMs": 23785,
+      "dtwMs": 22525,
+      "p": 0.452292
+    },
+    {
+      "text": ",",
+      "fromMs": 24105,
+      "toMs": 24165,
+      "dtwMs": 22585,
+      "p": 0.75833
+    },
+    {
+      "text": " m",
+      "fromMs": 24165,
+      "toMs": 24285,
+      "dtwMs": 22725,
+      "p": 0.941469
+    },
+    {
+      "text": "iren",
+      "fromMs": 24285,
+      "toMs": 24755,
+      "dtwMs": 22865,
+      "p": 0.991734
+    },
+    {
+      "text": " ahí",
+      "fromMs": 24755,
+      "toMs": 25105,
+      "dtwMs": 23285,
+      "p": 0.445475
+    },
+    {
+      "text": " ya",
+      "fromMs": 25105,
+      "toMs": 25335,
+      "dtwMs": 23405,
+      "p": 0.942246
+    },
+    {
+      "text": " está",
+      "fromMs": 25335,
+      "toMs": 25935,
+      "dtwMs": 23685,
+      "p": 0.818104
+    }
+  ]
+}

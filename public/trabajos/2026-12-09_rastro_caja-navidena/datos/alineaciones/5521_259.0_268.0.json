@@ -1,0 +1,70 @@
+{
+ "texto": "Cuatro minutos y todavía no… se no pude doblar la cajita. ¿Se doblará?",
+ "palabras": [
+  {
+   "palabra": "Cuatro",
+   "ini": 259.86,
+   "fin": 260.16
+  },
+  {
+   "palabra": "minutos",
+   "ini": 260.26,
+   "fin": 260.66
+  },
+  {
+   "palabra": "y",
+   "ini": 260.7,
+   "fin": 260.72
+  },
+  {
+   "palabra": "todavía",
+   "ini": 260.76,
+   "fin": 261.1
+  },
+  {
+   "palabra": "no…",
+   "ini": 261.18,
+   "fin": 261.24
+  },
+  {
+   "palabra": "se",
+   "ini": 261.34,
+   "fin": 261.46
+  },
+  {
+   "palabra": "no",
+   "ini": 261.78,
+   "fin": 261.82
+  },
+  {
+   "palabra": "pude",
+   "ini": 261.9,
+   "fin": 262.08
+  },
+  {
+   "palabra": "doblar",
+   "ini": 262.12,
+   "fin": 262.34
+  },
+  {
+   "palabra": "la",
+   "ini": 262.38,
+   "fin": 262.44
+  },
+  {
+   "palabra": "cajita.",
+   "ini": 262.48,
+   "fin": 262.96
+  },
+  {
+   "palabra": "¿Se",
+   "ini": 264.88,
+   "fin": 264.96
+  },
+  {
+   "palabra": "doblará?",
+   "ini": 265.04,
+   "fin": 265.4
+  }
+ ]
+}

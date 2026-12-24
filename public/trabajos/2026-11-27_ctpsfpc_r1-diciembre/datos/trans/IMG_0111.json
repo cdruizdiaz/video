@@ -1,0 +1,265 @@
+{
+  "archivo": "IMG_0111.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9787,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5500,
+      "texto": "y confía tu documentación a un traductor matriculado."
+    },
+    {
+      "desdeMs": 5700,
+      "hastaMs": 8220,
+      "texto": "Encontralo en nuestro buscador de traductores e intérpretes."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " y",
+      "fromMs": 40,
+      "toMs": 2000,
+      "dtwMs": 1660,
+      "p": 0.713671
+    },
+    {
+      "text": " conf",
+      "fromMs": 2000,
+      "toMs": 2310,
+      "dtwMs": 3360,
+      "p": 0.862229
+    },
+    {
+      "text": "ía",
+      "fromMs": 2310,
+      "toMs": 2460,
+      "dtwMs": 3440,
+      "p": 0.914793
+    },
+    {
+      "text": " tu",
+      "fromMs": 2460,
+      "toMs": 2610,
+      "dtwMs": 3560,
+      "p": 0.972174
+    },
+    {
+      "text": " document",
+      "fromMs": 2610,
+      "toMs": 3240,
+      "dtwMs": 3860,
+      "p": 0.99829
+    },
+    {
+      "text": "ación",
+      "fromMs": 3240,
+      "toMs": 3630,
+      "dtwMs": 4220,
+      "p": 0.999125
+    },
+    {
+      "text": " a",
+      "fromMs": 3630,
+      "toMs": 3710,
+      "dtwMs": 4420,
+      "p": 0.978799
+    },
+    {
+      "text": " un",
+      "fromMs": 3710,
+      "toMs": 3860,
+      "dtwMs": 4500,
+      "p": 0.997419
+    },
+    {
+      "text": " trad",
+      "fromMs": 3860,
+      "toMs": 4170,
+      "dtwMs": 4660,
+      "p": 0.954959
+    },
+    {
+      "text": "u",
+      "fromMs": 4170,
+      "toMs": 4240,
+      "dtwMs": 4760,
+      "p": 0.994592
+    },
+    {
+      "text": "ctor",
+      "fromMs": 4240,
+      "toMs": 4550,
+      "dtwMs": 4880,
+      "p": 0.999969
+    },
+    {
+      "text": " mat",
+      "fromMs": 4550,
+      "toMs": 4740,
+      "dtwMs": 5040,
+      "p": 0.990366
+    },
+    {
+      "text": "ric",
+      "fromMs": 4810,
+      "toMs": 5010,
+      "dtwMs": 5200,
+      "p": 0.998483
+    },
+    {
+      "text": "ul",
+      "fromMs": 5010,
+      "toMs": 5160,
+      "dtwMs": 5340,
+      "p": 0.999823
+    },
+    {
+      "text": "ado",
+      "fromMs": 5160,
+      "toMs": 5500,
+      "dtwMs": 5480,
+      "p": 0.999474
+    },
+    {
+      "text": ".",
+      "fromMs": 5500,
+      "toMs": 5500,
+      "dtwMs": 5700,
+      "p": 0.808746
+    },
+    {
+      "text": " En",
+      "fromMs": 5700,
+      "toMs": 5590,
+      "dtwMs": 5780,
+      "p": 0.990217
+    },
+    {
+      "text": "cont",
+      "fromMs": 5700,
+      "toMs": 5780,
+      "dtwMs": 5880,
+      "p": 0.995618
+    },
+    {
+      "text": "ral",
+      "fromMs": 5780,
+      "toMs": 5920,
+      "dtwMs": 6040,
+      "p": 0.938655
+    },
+    {
+      "text": "o",
+      "fromMs": 5920,
+      "toMs": 5960,
+      "dtwMs": 6140,
+      "p": 0.990276
+    },
+    {
+      "text": " en",
+      "fromMs": 5960,
+      "toMs": 6050,
+      "dtwMs": 6280,
+      "p": 0.999668
+    },
+    {
+      "text": " nuestro",
+      "fromMs": 6050,
+      "toMs": 6390,
+      "dtwMs": 6480,
+      "p": 0.999093
+    },
+    {
+      "text": " bus",
+      "fromMs": 6390,
+      "toMs": 6530,
+      "dtwMs": 6680,
+      "p": 0.988348
+    },
+    {
+      "text": "c",
+      "fromMs": 6530,
+      "toMs": 6560,
+      "dtwMs": 6740,
+      "p": 0.999846
+    },
+    {
+      "text": "ador",
+      "fromMs": 6570,
+      "toMs": 6750,
+      "dtwMs": 6900,
+      "p": 0.999788
+    },
+    {
+      "text": " de",
+      "fromMs": 6760,
+      "toMs": 6850,
+      "dtwMs": 7080,
+      "p": 0.999672
+    },
+    {
+      "text": " trad",
+      "fromMs": 6850,
+      "toMs": 7040,
+      "dtwMs": 7240,
+      "p": 0.525978
+    },
+    {
+      "text": "uct",
+      "fromMs": 7050,
+      "toMs": 7160,
+      "dtwMs": 7400,
+      "p": 0.997893
+    },
+    {
+      "text": "ores",
+      "fromMs": 7190,
+      "toMs": 7370,
+      "dtwMs": 7540,
+      "p": 0.999989
+    },
+    {
+      "text": " e",
+      "fromMs": 7370,
+      "toMs": 7410,
+      "dtwMs": 7680,
+      "p": 0.993002
+    },
+    {
+      "text": " int",
+      "fromMs": 7410,
+      "toMs": 7550,
+      "dtwMs": 7740,
+      "p": 0.940109
+    },
+    {
+      "text": "ér",
+      "fromMs": 7550,
+      "toMs": 7630,
+      "dtwMs": 7880,
+      "p": 0.999502
+    },
+    {
+      "text": "pret",
+      "fromMs": 7630,
+      "toMs": 7820,
+      "dtwMs": 8040,
+      "p": 0.997198
+    },
+    {
+      "text": "es",
+      "fromMs": 7820,
+      "toMs": 7920,
+      "dtwMs": 8200,
+      "p": 0.999971
+    },
+    {
+      "text": ".",
+      "fromMs": 7920,
+      "toMs": 8220,
+      "dtwMs": 8200,
+      "p": 0.99971
+    }
+  ]
+}

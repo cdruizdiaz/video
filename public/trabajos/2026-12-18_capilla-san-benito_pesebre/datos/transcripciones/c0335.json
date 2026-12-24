@@ -1,0 +1,167 @@
+{
+  "archivo": "c0335.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2680,
+      "texto": "Y vuelve que seguimos titulares de lo que yo dije."
+    },
+    {
+      "desdeMs": 3660,
+      "hastaMs": 5480,
+      "texto": "Están haciendo una reflexión."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Y",
+      "fromMs": 0,
+      "toMs": 50,
+      "dtwMs": 100,
+      "p": 0.254101
+    },
+    {
+      "text": " vuel",
+      "fromMs": 50,
+      "toMs": 260,
+      "dtwMs": 280,
+      "p": 0.410651
+    },
+    {
+      "text": "ve",
+      "fromMs": 260,
+      "toMs": 360,
+      "dtwMs": 440,
+      "p": 0.770797
+    },
+    {
+      "text": " que",
+      "fromMs": 360,
+      "toMs": 520,
+      "dtwMs": 640,
+      "p": 0.582569
+    },
+    {
+      "text": " segu",
+      "fromMs": 520,
+      "toMs": 730,
+      "dtwMs": 880,
+      "p": 0.402115
+    },
+    {
+      "text": "imos",
+      "fromMs": 730,
+      "toMs": 940,
+      "dtwMs": 1020,
+      "p": 0.26663
+    },
+    {
+      "text": " tit",
+      "fromMs": 940,
+      "toMs": 1100,
+      "dtwMs": 1240,
+      "p": 0.399222
+    },
+    {
+      "text": "ulares",
+      "fromMs": 1100,
+      "toMs": 1460,
+      "dtwMs": 1440,
+      "p": 0.92597
+    },
+    {
+      "text": " de",
+      "fromMs": 1460,
+      "toMs": 1640,
+      "dtwMs": 1680,
+      "p": 0.679668
+    },
+    {
+      "text": " lo",
+      "fromMs": 1640,
+      "toMs": 1820,
+      "dtwMs": 1740,
+      "p": 0.78979
+    },
+    {
+      "text": " que",
+      "fromMs": 1820,
+      "toMs": 2100,
+      "dtwMs": 1880,
+      "p": 0.996546
+    },
+    {
+      "text": " yo",
+      "fromMs": 2100,
+      "toMs": 2280,
+      "dtwMs": 2100,
+      "p": 0.430928
+    },
+    {
+      "text": " dije",
+      "fromMs": 2280,
+      "toMs": 2680,
+      "dtwMs": 2640,
+      "p": 0.758537
+    },
+    {
+      "text": ".",
+      "fromMs": 2680,
+      "toMs": 2680,
+      "dtwMs": 3140,
+      "p": 0.444729
+    },
+    {
+      "text": " Est",
+      "fromMs": 3660,
+      "toMs": 3660,
+      "dtwMs": 3880,
+      "p": 0.163616
+    },
+    {
+      "text": "án",
+      "fromMs": 3660,
+      "toMs": 3660,
+      "dtwMs": 3980,
+      "p": 0.688032
+    },
+    {
+      "text": " haciendo",
+      "fromMs": 3660,
+      "toMs": 3960,
+      "dtwMs": 4520,
+      "p": 0.941396
+    },
+    {
+      "text": " una",
+      "fromMs": 3960,
+      "toMs": 4260,
+      "dtwMs": 5040,
+      "p": 0.962575
+    },
+    {
+      "text": " reflex",
+      "fromMs": 4260,
+      "toMs": 4860,
+      "dtwMs": 5400,
+      "p": 0.326065
+    },
+    {
+      "text": "ión",
+      "fromMs": 4860,
+      "toMs": 5150,
+      "dtwMs": 5460,
+      "p": 0.995047
+    },
+    {
+      "text": ".",
+      "fromMs": 5150,
+      "toMs": 5480,
+      "dtwMs": 5460,
+      "p": 0.979677
+    }
+  ]
+}

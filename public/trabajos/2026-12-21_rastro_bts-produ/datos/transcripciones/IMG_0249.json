@@ -1,0 +1,136 @@
+{
+  "archivo": "IMG_0249.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11837,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1741
+      ],
+      [
+        2123,
+        2652
+      ],
+      [
+        3044,
+        10093
+      ],
+      [
+        10903,
+        11837
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 11837,
+      "texto": "ahora mostranos la libretita, un poquito más de abajo"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ahora",
+      "fromMs": 0,
+      "toMs": 1670,
+      "dtwMs": 3874,
+      "p": 0.137152
+    },
+    {
+      "text": " most",
+      "fromMs": 1670,
+      "toMs": 3184,
+      "dtwMs": 7834,
+      "p": 0.821382
+    },
+    {
+      "text": "ran",
+      "fromMs": 3244,
+      "toMs": 4184,
+      "dtwMs": 7954,
+      "p": 0.71541
+    },
+    {
+      "text": "os",
+      "fromMs": 4184,
+      "toMs": 4724,
+      "dtwMs": 8034,
+      "p": 0.99898
+    },
+    {
+      "text": " la",
+      "fromMs": 4844,
+      "toMs": 5514,
+      "dtwMs": 8134,
+      "p": 0.891441
+    },
+    {
+      "text": " lib",
+      "fromMs": 5514,
+      "toMs": 6464,
+      "dtwMs": 8274,
+      "p": 0.744118
+    },
+    {
+      "text": "ret",
+      "fromMs": 7364,
+      "toMs": 7514,
+      "dtwMs": 8374,
+      "p": 0.989195
+    },
+    {
+      "text": "ita",
+      "fromMs": 7514,
+      "toMs": 8534,
+      "dtwMs": 8574,
+      "p": 0.581353
+    },
+    {
+      "text": ",",
+      "fromMs": 8534,
+      "toMs": 8714,
+      "dtwMs": 8974,
+      "p": 0.523705
+    },
+    {
+      "text": " un",
+      "fromMs": 8814,
+      "toMs": 9074,
+      "dtwMs": 9774,
+      "p": 0.693421
+    },
+    {
+      "text": " poquito",
+      "fromMs": 9074,
+      "toMs": 9854,
+      "dtwMs": 11365,
+      "p": 0.97641
+    },
+    {
+      "text": " más",
+      "fromMs": 9854,
+      "toMs": 10084,
+      "dtwMs": 11525,
+      "p": 0.890829
+    },
+    {
+      "text": " de",
+      "fromMs": 11145,
+      "toMs": 11155,
+      "dtwMs": 11585,
+      "p": 0.949058
+    },
+    {
+      "text": " abajo",
+      "fromMs": 11155,
+      "toMs": 11835,
+      "dtwMs": 11825,
+      "p": 0.979706
+    }
+  ]
+}

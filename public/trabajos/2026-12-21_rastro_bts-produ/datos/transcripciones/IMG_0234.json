@@ -1,0 +1,97 @@
+{
+  "archivo": "IMG_0234.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6093,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        589
+      ],
+      [
+        5003,
+        5517
+      ],
+      [
+        5843,
+        6093
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5454,
+      "texto": "c'č, tā kā."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 0,
+      "toMs": 90,
+      "dtwMs": 200,
+      "p": 0.998971
+    },
+    {
+      "text": "'",
+      "fromMs": 120,
+      "toMs": 220,
+      "dtwMs": 200,
+      "p": 0.107245
+    },
+    {
+      "text": "č",
+      "fromMs": 220,
+      "toMs": 330,
+      "dtwMs": 200,
+      "p": 0.473662
+    },
+    {
+      "text": ",",
+      "fromMs": 330,
+      "toMs": 530,
+      "dtwMs": 200,
+      "p": 0.896442
+    },
+    {
+      "text": " t",
+      "fromMs": 530,
+      "toMs": 580,
+      "dtwMs": 200,
+      "p": 0.912444
+    },
+    {
+      "text": "ā",
+      "fromMs": 5003,
+      "toMs": 589,
+      "dtwMs": 300,
+      "p": 0.829374
+    },
+    {
+      "text": " k",
+      "fromMs": 5003,
+      "toMs": 589,
+      "dtwMs": 589,
+      "p": 0.286048
+    },
+    {
+      "text": "ā",
+      "fromMs": 5004,
+      "toMs": 5104,
+      "dtwMs": 589,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 5164,
+      "toMs": 5454,
+      "dtwMs": 589,
+      "p": 0.999973
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "archivo": "c0341.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 16020,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3540,
+      "texto": "¿Cómo es posible que María esté embarazada?"
+    },
+    {
+      "desdeMs": 4540,
+      "hastaMs": 5900,
+      "texto": "No puede haberme cañado."
+    },
+    {
+      "desdeMs": 6680,
+      "hastaMs": 8520,
+      "texto": "No puedo creer algo, ella jamás lo haría."
+    },
+    {
+      "desdeMs": 9760,
+      "hastaMs": 12760,
+      "texto": "Si piensas que esto ha ocurrido, van a creer algo."
+    },
+    {
+      "desdeMs": 13560,
+      "hastaMs": 15920,
+      "texto": "Y no puedo permitir que castiguen a una mujer."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 0,
+      "toMs": 150,
+      "dtwMs": 1440,
+      "p": 0.545715
+    },
+    {
+      "text": "Cómo",
+      "fromMs": 150,
+      "toMs": 650,
+      "dtwMs": 1620,
+      "p": 0.884731
+    },
+    {
+      "text": " es",
+      "fromMs": 650,
+      "toMs": 1080,
+      "dtwMs": 1760,
+      "p": 0.993987
+    },
+    {
+      "text": " posible",
+      "fromMs": 1450,
+      "toMs": 2180,
+      "dtwMs": 2180,
+      "p": 0.997777
+    },
+    {
+      "text": " que",
+      "fromMs": 2180,
+      "toMs": 2340,
+      "dtwMs": 2380,
+      "p": 0.979213
+    },
+    {
+      "text": " María",
+      "fromMs": 2340,
+      "toMs": 2610,
+      "dtwMs": 2620,
+      "p": 0.42687
+    },
+    {
+      "text": " esté",
+      "fromMs": 2610,
+      "toMs": 2820,
+      "dtwMs": 2840,
+      "p": 0.93364
+    },
+    {
+      "text": " embar",
+      "fromMs": 2820,
+      "toMs": 3090,
+      "dtwMs": 3080,
+      "p": 0.998026
+    },
+    {
+      "text": "az",
+      "fromMs": 3090,
+      "toMs": 3190,
+      "dtwMs": 3300,
+      "p": 0.999546
+    },
+    {
+      "text": "ada",
+      "fromMs": 3190,
+      "toMs": 3350,
+      "dtwMs": 3540,
+      "p": 0.99955
+    },
+    {
+      "text": "?",
+      "fromMs": 3350,
+      "toMs": 3540,
+      "dtwMs": 3880,
+      "p": 0.99008
+    },
+    {
+      "text": " No",
+      "fromMs": 4540,
+      "toMs": 4540,
+      "dtwMs": 4740,
+      "p": 0.986195
+    },
+    {
+      "text": " puede",
+      "fromMs": 4540,
+      "toMs": 4540,
+      "dtwMs": 4980,
+      "p": 0.414371
+    },
+    {
+      "text": " haber",
+      "fromMs": 4540,
+      "toMs": 4760,
+      "dtwMs": 5220,
+      "p": 0.555508
+    },
+    {
+      "text": "me",
+      "fromMs": 4760,
+      "toMs": 4960,
+      "dtwMs": 5400,
+      "p": 0.964187
+    },
+    {
+      "text": " ca",
+      "fromMs": 4960,
+      "toMs": 5160,
+      "dtwMs": 5520,
+      "p": 0.98308
+    },
+    {
+      "text": "ñ",
+      "fromMs": 5160,
+      "toMs": 5260,
+      "dtwMs": 5680,
+      "p": 0.833162
+    },
+    {
+      "text": "ado",
+      "fromMs": 5260,
+      "toMs": 5560,
+      "dtwMs": 5880,
+      "p": 0.988974
+    },
+    {
+      "text": ".",
+      "fromMs": 5560,
+      "toMs": 5900,
+      "dtwMs": 6380,
+      "p": 0.584434
+    },
+    {
+      "text": " No",
+      "fromMs": 6680,
+      "toMs": 6680,
+      "dtwMs": 6780,
+      "p": 0.999916
+    },
+    {
+      "text": " puedo",
+      "fromMs": 6680,
+      "toMs": 6680,
+      "dtwMs": 7000,
+      "p": 0.976198
+    },
+    {
+      "text": " cre",
+      "fromMs": 6680,
+      "toMs": 6680,
+      "dtwMs": 7240,
+      "p": 0.784329
+    },
+    {
+      "text": "er",
+      "fromMs": 6680,
+      "toMs": 6740,
+      "dtwMs": 7320,
+      "p": 0.977243
+    },
+    {
+      "text": " algo",
+      "fromMs": 6740,
+      "toMs": 7020,
+      "dtwMs": 7480,
+      "p": 0.377444
+    },
+    {
+      "text": ",",
+      "fromMs": 7020,
+      "toMs": 7160,
+      "dtwMs": 7480,
+      "p": 0.671931
+    },
+    {
+      "text": " ella",
+      "fromMs": 7160,
+      "toMs": 7430,
+      "dtwMs": 7720,
+      "p": 0.934052
+    },
+    {
+      "text": " jam",
+      "fromMs": 7430,
+      "toMs": 7650,
+      "dtwMs": 7980,
+      "p": 0.986449
+    },
+    {
+      "text": "ás",
+      "fromMs": 7650,
+      "toMs": 7790,
+      "dtwMs": 8080,
+      "p": 0.999733
+    },
+    {
+      "text": " lo",
+      "fromMs": 7790,
+      "toMs": 7930,
+      "dtwMs": 8200,
+      "p": 0.974336
+    },
+    {
+      "text": " har",
+      "fromMs": 8120,
+      "toMs": 8140,
+      "dtwMs": 8360,
+      "p": 0.400109
+    },
+    {
+      "text": "ía",
+      "fromMs": 8140,
+      "toMs": 8280,
+      "dtwMs": 8500,
+      "p": 0.997518
+    },
+    {
+      "text": ".",
+      "fromMs": 8280,
+      "toMs": 8520,
+      "dtwMs": 9260,
+      "p": 0.999666
+    },
+    {
+      "text": " Si",
+      "fromMs": 9760,
+      "toMs": 9760,
+      "dtwMs": 9980,
+      "p": 0.999834
+    },
+    {
+      "text": " pi",
+      "fromMs": 9760,
+      "toMs": 9760,
+      "dtwMs": 10260,
+      "p": 0.999077
+    },
+    {
+      "text": "ens",
+      "fromMs": 9760,
+      "toMs": 9760,
+      "dtwMs": 10440,
+      "p": 0.995871
+    },
+    {
+      "text": "as",
+      "fromMs": 9760,
+      "toMs": 9760,
+      "dtwMs": 10540,
+      "p": 0.707909
+    },
+    {
+      "text": " que",
+      "fromMs": 9760,
+      "toMs": 9790,
+      "dtwMs": 10700,
+      "p": 0.999939
+    },
+    {
+      "text": " esto",
+      "fromMs": 9790,
+      "toMs": 10220,
+      "dtwMs": 10940,
+      "p": 0.99608
+    },
+    {
+      "text": " ha",
+      "fromMs": 10220,
+      "toMs": 10430,
+      "dtwMs": 11020,
+      "p": 0.996567
+    },
+    {
+      "text": " ocur",
+      "fromMs": 10430,
+      "toMs": 10860,
+      "dtwMs": 11240,
+      "p": 0.992275
+    },
+    {
+      "text": "r",
+      "fromMs": 10860,
+      "toMs": 10960,
+      "dtwMs": 11340,
+      "p": 0.998376
+    },
+    {
+      "text": "ido",
+      "fromMs": 11210,
+      "toMs": 11280,
+      "dtwMs": 11580,
+      "p": 0.999962
+    },
+    {
+      "text": ",",
+      "fromMs": 11280,
+      "toMs": 11580,
+      "dtwMs": 11780,
+      "p": 0.985297
+    },
+    {
+      "text": " van",
+      "fromMs": 11580,
+      "toMs": 11800,
+      "dtwMs": 12040,
+      "p": 0.934829
+    },
+    {
+      "text": " a",
+      "fromMs": 11800,
+      "toMs": 11870,
+      "dtwMs": 12160,
+      "p": 0.999893
+    },
+    {
+      "text": " cre",
+      "fromMs": 11870,
+      "toMs": 12090,
+      "dtwMs": 12320,
+      "p": 0.47935
+    },
+    {
+      "text": "er",
+      "fromMs": 12090,
+      "toMs": 12230,
+      "dtwMs": 12520,
+      "p": 0.954032
+    },
+    {
+      "text": " algo",
+      "fromMs": 12230,
+      "toMs": 12520,
+      "dtwMs": 12760,
+      "p": 0.781224
+    },
+    {
+      "text": ".",
+      "fromMs": 12520,
+      "toMs": 12760,
+      "dtwMs": 13140,
+      "p": 0.997499
+    },
+    {
+      "text": " Y",
+      "fromMs": 13560,
+      "toMs": 13560,
+      "dtwMs": 13640,
+      "p": 0.986414
+    },
+    {
+      "text": " no",
+      "fromMs": 13560,
+      "toMs": 13560,
+      "dtwMs": 13760,
+      "p": 0.99995
+    },
+    {
+      "text": " puedo",
+      "fromMs": 13560,
+      "toMs": 13560,
+      "dtwMs": 14000,
+      "p": 0.998696
+    },
+    {
+      "text": " permitir",
+      "fromMs": 13560,
+      "toMs": 14000,
+      "dtwMs": 14440,
+      "p": 0.980299
+    },
+    {
+      "text": " que",
+      "fromMs": 14000,
+      "toMs": 14230,
+      "dtwMs": 14780,
+      "p": 0.9996
+    },
+    {
+      "text": " cast",
+      "fromMs": 14230,
+      "toMs": 14540,
+      "dtwMs": 15160,
+      "p": 0.994378
+    },
+    {
+      "text": "ig",
+      "fromMs": 14540,
+      "toMs": 14690,
+      "dtwMs": 15320,
+      "p": 0.615616
+    },
+    {
+      "text": "uen",
+      "fromMs": 14690,
+      "toMs": 14920,
+      "dtwMs": 15400,
+      "p": 0.664781
+    },
+    {
+      "text": " a",
+      "fromMs": 14990,
+      "toMs": 14990,
+      "dtwMs": 15500,
+      "p": 0.999201
+    },
+    {
+      "text": " una",
+      "fromMs": 15010,
+      "toMs": 15220,
+      "dtwMs": 15660,
+      "p": 0.998393
+    },
+    {
+      "text": " mujer",
+      "fromMs": 15220,
+      "toMs": 15610,
+      "dtwMs": 15900,
+      "p": 0.999607
+    },
+    {
+      "text": ".",
+      "fromMs": 15610,
+      "toMs": 15920,
+      "dtwMs": 15900,
+      "p": 0.368846
+    }
+  ]
+}

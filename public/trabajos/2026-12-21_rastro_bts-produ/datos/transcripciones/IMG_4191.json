@@ -1,0 +1,120 @@
+{
+  "archivo": "IMG_4191.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7370,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7380,
+      "texto": "a si, es verdad, las locas ven a la corriente."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " a",
+      "fromMs": 0,
+      "toMs": 180,
+      "dtwMs": 380,
+      "p": 0.519119
+    },
+    {
+      "text": " si",
+      "fromMs": 180,
+      "toMs": 540,
+      "dtwMs": 3240,
+      "p": 0.730322
+    },
+    {
+      "text": ",",
+      "fromMs": 540,
+      "toMs": 890,
+      "dtwMs": 3400,
+      "p": 0.911682
+    },
+    {
+      "text": " es",
+      "fromMs": 890,
+      "toMs": 1250,
+      "dtwMs": 3400,
+      "p": 0.993187
+    },
+    {
+      "text": " verdad",
+      "fromMs": 1250,
+      "toMs": 2320,
+      "dtwMs": 3540,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 2320,
+      "toMs": 2670,
+      "dtwMs": 3740,
+      "p": 0.70525
+    },
+    {
+      "text": " las",
+      "fromMs": 2670,
+      "toMs": 3200,
+      "dtwMs": 5580,
+      "p": 0.999577
+    },
+    {
+      "text": " loc",
+      "fromMs": 3210,
+      "toMs": 3700,
+      "dtwMs": 5800,
+      "p": 0.999977
+    },
+    {
+      "text": "as",
+      "fromMs": 3700,
+      "toMs": 4100,
+      "dtwMs": 5920,
+      "p": 1
+    },
+    {
+      "text": " ven",
+      "fromMs": 4100,
+      "toMs": 4640,
+      "dtwMs": 6040,
+      "p": 0.0816609
+    },
+    {
+      "text": " a",
+      "fromMs": 4640,
+      "toMs": 4820,
+      "dtwMs": 6100,
+      "p": 0.954563
+    },
+    {
+      "text": " la",
+      "fromMs": 4820,
+      "toMs": 5180,
+      "dtwMs": 6160,
+      "p": 0.999928
+    },
+    {
+      "text": " corri",
+      "fromMs": 5180,
+      "toMs": 6070,
+      "dtwMs": 6360,
+      "p": 0.906898
+    },
+    {
+      "text": "ente",
+      "fromMs": 6070,
+      "toMs": 6780,
+      "dtwMs": 6520,
+      "p": 0.927576
+    },
+    {
+      "text": ".",
+      "fromMs": 6780,
+      "toMs": 7360,
+      "dtwMs": 6660,
+      "p": 0.956798
+    }
+  ]
+}

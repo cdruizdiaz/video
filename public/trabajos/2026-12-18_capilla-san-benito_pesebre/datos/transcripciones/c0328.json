@@ -1,0 +1,134 @@
+{
+  "archivo": "c0328.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 9000,
+      "texto": "Venga pastores, pastores, pastores, pastores, pastores."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " V",
+      "fromMs": 0,
+      "toMs": 80,
+      "dtwMs": 160,
+      "p": 0.210447
+    },
+    {
+      "text": "enga",
+      "fromMs": 80,
+      "toMs": 380,
+      "dtwMs": 340,
+      "p": 0.967859
+    },
+    {
+      "text": " past",
+      "fromMs": 390,
+      "toMs": 710,
+      "dtwMs": 680,
+      "p": 0.608362
+    },
+    {
+      "text": "ores",
+      "fromMs": 710,
+      "toMs": 1040,
+      "dtwMs": 1040,
+      "p": 0.957309
+    },
+    {
+      "text": ",",
+      "fromMs": 1040,
+      "toMs": 2000,
+      "dtwMs": 1600,
+      "p": 0.334171
+    },
+    {
+      "text": " past",
+      "fromMs": 2000,
+      "toMs": 3200,
+      "dtwMs": 1680,
+      "p": 0.811891
+    },
+    {
+      "text": "ores",
+      "fromMs": 3200,
+      "toMs": 4390,
+      "dtwMs": 1980,
+      "p": 0.995651
+    },
+    {
+      "text": ",",
+      "fromMs": 4390,
+      "toMs": 5000,
+      "dtwMs": 2820,
+      "p": 0.481709
+    },
+    {
+      "text": " past",
+      "fromMs": 5000,
+      "toMs": 5890,
+      "dtwMs": 4060,
+      "p": 0.762952
+    },
+    {
+      "text": "ores",
+      "fromMs": 5890,
+      "toMs": 6770,
+      "dtwMs": 5040,
+      "p": 0.998696
+    },
+    {
+      "text": ",",
+      "fromMs": 6770,
+      "toMs": 7210,
+      "dtwMs": 5520,
+      "p": 0.361712
+    },
+    {
+      "text": " past",
+      "fromMs": 7210,
+      "toMs": 8100,
+      "dtwMs": 5540,
+      "p": 0.483125
+    },
+    {
+      "text": "ores",
+      "fromMs": 8100,
+      "toMs": 8990,
+      "dtwMs": 5540,
+      "p": 0.999491
+    },
+    {
+      "text": ",",
+      "fromMs": 9000,
+      "toMs": 9000,
+      "dtwMs": 5540,
+      "p": 0.32318
+    },
+    {
+      "text": " past",
+      "fromMs": 9000,
+      "toMs": 9000,
+      "dtwMs": 6280,
+      "p": 0.588813
+    },
+    {
+      "text": "ores",
+      "fromMs": 9000,
+      "toMs": 9000,
+      "dtwMs": 6480,
+      "p": 0.999735
+    },
+    {
+      "text": ".",
+      "fromMs": 9000,
+      "toMs": 9000,
+      "dtwMs": 6480,
+      "p": 0.603068
+    }
+  ]
+}

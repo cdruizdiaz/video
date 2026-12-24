@@ -102,7 +102,29 @@ const reel: ReelCipaxProps = {
   ],
 };
 
+// la placa sin el reel: mismo tramo de música (arranca donde arranca la placa, ya a 0,5) y el sonido del logo
+const placaSola = (tema: "oscuro" | "claro"): ReelCipaxProps => ({
+  ...reel,
+  tomas: [],
+  subtitulos: [],
+  pildoras: undefined,
+  placa: { ...reel.placa, tema },
+  musica: {
+    src: reel.musica!.src,
+    desdeS: finS,
+    puntos: [
+      [0, 0.2],
+      [0.3, 0.5],
+      [r(PLACA_DUR - 0.9), 0.5],
+      [PLACA_DUR, 0],
+    ],
+  },
+  sonidos: [{ src: sfx("mixkit-2574-software-interface-start"), inicioS: s(34), vol: 0.3 }],
+});
+
 export const composiciones: ComposicionTrabajo[] = [
   { id: "cipax-r0", component: ReelCipax, durationInFrames: duracionReelCipax(reel), defaultProps: reel, salida: "r0_9x16" },
-  { id: "cipax-r0-placa", component: ReelCipax, durationInFrames: aCuadros(PLACA_DUR), defaultProps: { ...reel, tomas: [], subtitulos: [], pildoras: undefined, sonidos: [], musica: undefined }, salida: "r0-placa_9x16" },
+  // placa sola (pedido del 2026-11-19): la misma del final del reel, con su música y su sonido, en versión oscura y clara
+  { id: "cipax-r0-placa", component: ReelCipax, durationInFrames: aCuadros(PLACA_DUR), defaultProps: placaSola("oscuro"), salida: "r0-placa-oscura_9x16" },
+  { id: "cipax-r0-placa-clara", component: ReelCipax, durationInFrames: aCuadros(PLACA_DUR), defaultProps: placaSola("claro"), salida: "r0-placa-clara_9x16" },
 ];

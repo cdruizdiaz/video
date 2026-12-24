@@ -1,0 +1,131 @@
+{
+  "archivo": "IMG_0217.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4685,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        4107
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4100,
+      "texto": "listos, bajo, hoy producción de contenidos para rastros."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " list",
+      "fromMs": 0,
+      "toMs": 1330,
+      "dtwMs": 260,
+      "p": 0.68221
+    },
+    {
+      "text": "os",
+      "fromMs": 1330,
+      "toMs": 2000,
+      "dtwMs": 480,
+      "p": 0.394305
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2080,
+      "dtwMs": 620,
+      "p": 0.669789
+    },
+    {
+      "text": " bajo",
+      "fromMs": 2080,
+      "toMs": 2090,
+      "dtwMs": 820,
+      "p": 0.415798
+    },
+    {
+      "text": ",",
+      "fromMs": 2270,
+      "toMs": 2370,
+      "dtwMs": 2020,
+      "p": 0.232771
+    },
+    {
+      "text": " hoy",
+      "fromMs": 2370,
+      "toMs": 2510,
+      "dtwMs": 2060,
+      "p": 0.608675
+    },
+    {
+      "text": " producción",
+      "fromMs": 2510,
+      "toMs": 2980,
+      "dtwMs": 2640,
+      "p": 0.654907
+    },
+    {
+      "text": " de",
+      "fromMs": 2980,
+      "toMs": 3070,
+      "dtwMs": 2980,
+      "p": 0.981548
+    },
+    {
+      "text": " conten",
+      "fromMs": 3070,
+      "toMs": 3330,
+      "dtwMs": 3160,
+      "p": 0.735637
+    },
+    {
+      "text": "idos",
+      "fromMs": 3400,
+      "toMs": 3540,
+      "dtwMs": 3340,
+      "p": 0.944269
+    },
+    {
+      "text": " para",
+      "fromMs": 3540,
+      "toMs": 3670,
+      "dtwMs": 3480,
+      "p": 0.613094
+    },
+    {
+      "text": " r",
+      "fromMs": 3770,
+      "toMs": 3770,
+      "dtwMs": 3660,
+      "p": 0.838043
+    },
+    {
+      "text": "ast",
+      "fromMs": 3770,
+      "toMs": 3910,
+      "dtwMs": 3780,
+      "p": 0.995554
+    },
+    {
+      "text": "ros",
+      "fromMs": 3910,
+      "toMs": 4090,
+      "dtwMs": 3880,
+      "p": 0.371303
+    },
+    {
+      "text": ".",
+      "fromMs": 4090,
+      "toMs": 4100,
+      "dtwMs": 4080,
+      "p": 0.613468
+    }
+  ]
+}

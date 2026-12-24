@@ -1,0 +1,64 @@
+{
+  "archivo": "t01.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3199,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1660,
+      "texto": "Familia, los quiero mucho."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Famil",
+      "fromMs": 240,
+      "toMs": 310,
+      "dtwMs": 500,
+      "p": 0.539606
+    },
+    {
+      "text": "ia",
+      "fromMs": 310,
+      "toMs": 430,
+      "dtwMs": 740,
+      "p": 0.999203
+    },
+    {
+      "text": ",",
+      "fromMs": 430,
+      "toMs": 550,
+      "dtwMs": 880,
+      "p": 0.791606
+    },
+    {
+      "text": " los",
+      "fromMs": 550,
+      "toMs": 740,
+      "dtwMs": 1000,
+      "p": 0.928647
+    },
+    {
+      "text": " quiero",
+      "fromMs": 740,
+      "toMs": 1120,
+      "dtwMs": 1240,
+      "p": 0.997552
+    },
+    {
+      "text": " mucho",
+      "fromMs": 1120,
+      "toMs": 1430,
+      "dtwMs": 1640,
+      "p": 0.997222
+    },
+    {
+      "text": ".",
+      "fromMs": 1430,
+      "toMs": 1660,
+      "dtwMs": 1640,
+      "p": 0.809366
+    }
+  ]
+}

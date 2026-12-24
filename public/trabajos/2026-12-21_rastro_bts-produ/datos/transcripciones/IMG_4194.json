@@ -1,0 +1,99 @@
+{
+  "archivo": "IMG_4194.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 2935,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2940,
+      "texto": "y una es con la camarita, o con la..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " y",
+      "fromMs": 0,
+      "toMs": 150,
+      "dtwMs": 1240,
+      "p": 0.117008
+    },
+    {
+      "text": " una",
+      "fromMs": 150,
+      "toMs": 610,
+      "dtwMs": 1640,
+      "p": 0.245926
+    },
+    {
+      "text": " es",
+      "fromMs": 610,
+      "toMs": 920,
+      "dtwMs": 1740,
+      "p": 0.431169
+    },
+    {
+      "text": " con",
+      "fromMs": 920,
+      "toMs": 1380,
+      "dtwMs": 1860,
+      "p": 0.89048
+    },
+    {
+      "text": " la",
+      "fromMs": 1380,
+      "toMs": 1680,
+      "dtwMs": 1920,
+      "p": 0.902134
+    },
+    {
+      "text": " camar",
+      "fromMs": 1690,
+      "toMs": 2460,
+      "dtwMs": 2120,
+      "p": 0.281401
+    },
+    {
+      "text": "ita",
+      "fromMs": 2460,
+      "toMs": 2930,
+      "dtwMs": 2340,
+      "p": 0.99368
+    },
+    {
+      "text": ",",
+      "fromMs": 2930,
+      "toMs": 2930,
+      "dtwMs": 2480,
+      "p": 0.15039
+    },
+    {
+      "text": " o",
+      "fromMs": 2930,
+      "toMs": 2930,
+      "dtwMs": 2480,
+      "p": 0.772357
+    },
+    {
+      "text": " con",
+      "fromMs": 2930,
+      "toMs": 2930,
+      "dtwMs": 2680,
+      "p": 0.852732
+    },
+    {
+      "text": " la",
+      "fromMs": 2930,
+      "toMs": 2930,
+      "dtwMs": 2780,
+      "p": 0.949745
+    },
+    {
+      "text": "...",
+      "fromMs": 2930,
+      "toMs": 2930,
+      "dtwMs": 2900,
+      "p": 0.184847
+    }
+  ]
+}

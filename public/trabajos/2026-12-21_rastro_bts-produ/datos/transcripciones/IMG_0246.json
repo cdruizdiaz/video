@@ -1,0 +1,208 @@
+{
+  "archivo": "IMG_0246.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8337,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        1391,
+        5965
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 1391,
+      "hastaMs": 5965,
+      "texto": "cuando quieras, ahora puede ser. Agarra los lentes, ponerte tus accesorios y vamos con eso."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " cuando",
+      "fromMs": 1631,
+      "toMs": 1681,
+      "dtwMs": 1751,
+      "p": 0.452916
+    },
+    {
+      "text": " quier",
+      "fromMs": 1681,
+      "toMs": 1911,
+      "dtwMs": 1911,
+      "p": 0.956526
+    },
+    {
+      "text": "as",
+      "fromMs": 1921,
+      "toMs": 2011,
+      "dtwMs": 2031,
+      "p": 0.997316
+    },
+    {
+      "text": ",",
+      "fromMs": 2061,
+      "toMs": 2171,
+      "dtwMs": 2071,
+      "p": 0.585017
+    },
+    {
+      "text": " ahora",
+      "fromMs": 2171,
+      "toMs": 2461,
+      "dtwMs": 2291,
+      "p": 0.533058
+    },
+    {
+      "text": " puede",
+      "fromMs": 2521,
+      "toMs": 2661,
+      "dtwMs": 2451,
+      "p": 0.930095
+    },
+    {
+      "text": " ser",
+      "fromMs": 2861,
+      "toMs": 3091,
+      "dtwMs": 2611,
+      "p": 0.985468
+    },
+    {
+      "text": ".",
+      "fromMs": 3231,
+      "toMs": 3231,
+      "dtwMs": 3331,
+      "p": 0.171166
+    },
+    {
+      "text": " Ag",
+      "fromMs": 3311,
+      "toMs": 3321,
+      "dtwMs": 3411,
+      "p": 0.778578
+    },
+    {
+      "text": "ar",
+      "fromMs": 3321,
+      "toMs": 3411,
+      "dtwMs": 3471,
+      "p": 0.957665
+    },
+    {
+      "text": "ra",
+      "fromMs": 3411,
+      "toMs": 3501,
+      "dtwMs": 3531,
+      "p": 0.995161
+    },
+    {
+      "text": " los",
+      "fromMs": 3501,
+      "toMs": 3671,
+      "dtwMs": 3651,
+      "p": 0.990019
+    },
+    {
+      "text": " l",
+      "fromMs": 3671,
+      "toMs": 3731,
+      "dtwMs": 3791,
+      "p": 0.947674
+    },
+    {
+      "text": "entes",
+      "fromMs": 3731,
+      "toMs": 4031,
+      "dtwMs": 3971,
+      "p": 0.996928
+    },
+    {
+      "text": ",",
+      "fromMs": 4031,
+      "toMs": 4041,
+      "dtwMs": 4071,
+      "p": 0.797098
+    },
+    {
+      "text": " pon",
+      "fromMs": 4101,
+      "toMs": 4211,
+      "dtwMs": 4171,
+      "p": 0.199828
+    },
+    {
+      "text": "erte",
+      "fromMs": 4221,
+      "toMs": 4371,
+      "dtwMs": 4311,
+      "p": 0.695412
+    },
+    {
+      "text": " tus",
+      "fromMs": 4371,
+      "toMs": 4501,
+      "dtwMs": 4471,
+      "p": 0.967995
+    },
+    {
+      "text": " acces",
+      "fromMs": 4501,
+      "toMs": 4741,
+      "dtwMs": 4751,
+      "p": 0.972337
+    },
+    {
+      "text": "or",
+      "fromMs": 4831,
+      "toMs": 4911,
+      "dtwMs": 4951,
+      "p": 0.998171
+    },
+    {
+      "text": "ios",
+      "fromMs": 4941,
+      "toMs": 5111,
+      "dtwMs": 5091,
+      "p": 0.996603
+    },
+    {
+      "text": " y",
+      "fromMs": 5111,
+      "toMs": 5141,
+      "dtwMs": 5331,
+      "p": 0.771093
+    },
+    {
+      "text": " vamos",
+      "fromMs": 5281,
+      "toMs": 5531,
+      "dtwMs": 5491,
+      "p": 0.893922
+    },
+    {
+      "text": " con",
+      "fromMs": 5531,
+      "toMs": 5721,
+      "dtwMs": 5671,
+      "p": 0.960638
+    },
+    {
+      "text": " eso",
+      "fromMs": 5731,
+      "toMs": 5801,
+      "dtwMs": 5811,
+      "p": 0.981791
+    },
+    {
+      "text": ".",
+      "fromMs": 5965,
+      "toMs": 5965,
+      "dtwMs": 5951,
+      "p": 0.894852
+    }
+  ]
+}

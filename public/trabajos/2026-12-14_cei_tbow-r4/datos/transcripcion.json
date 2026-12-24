@@ -1,0 +1,563 @@
+{
+  "archivo": "r4_16k.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 24915,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5000,
+      "texto": "We really wanted to make all this happen and look how far we've come."
+    },
+    {
+      "desdeMs": 5000,
+      "hastaMs": 8000,
+      "texto": "The parties, the trips and the new building."
+    },
+    {
+      "desdeMs": 8000,
+      "hastaMs": 12000,
+      "texto": "And so many people who came part of our story."
+    },
+    {
+      "desdeMs": 12000,
+      "hastaMs": 14000,
+      "texto": "And now, what's next?"
+    },
+    {
+      "desdeMs": 14000,
+      "hastaMs": 17000,
+      "texto": "I guess we'll have to wait and see."
+    },
+    {
+      "desdeMs": 17000,
+      "hastaMs": 21000,
+      "texto": "And maybe your story starts here."
+    },
+    {
+      "desdeMs": 21000,
+      "hastaMs": 25000,
+      "texto": "Join us next year and we'll keep up writing our story."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " We",
+      "fromMs": 0,
+      "toMs": 180,
+      "dtwMs": 780,
+      "p": 0.895611
+    },
+    {
+      "text": " really",
+      "fromMs": 470,
+      "toMs": 720,
+      "dtwMs": 1020,
+      "p": 0.986788
+    },
+    {
+      "text": " wanted",
+      "fromMs": 720,
+      "toMs": 1250,
+      "dtwMs": 1300,
+      "p": 0.944995
+    },
+    {
+      "text": " to",
+      "fromMs": 1270,
+      "toMs": 1440,
+      "dtwMs": 1480,
+      "p": 0.993002
+    },
+    {
+      "text": " make",
+      "fromMs": 1440,
+      "toMs": 1710,
+      "dtwMs": 1680,
+      "p": 0.993938
+    },
+    {
+      "text": " all",
+      "fromMs": 1830,
+      "toMs": 2070,
+      "dtwMs": 2020,
+      "p": 0.984239
+    },
+    {
+      "text": " this",
+      "fromMs": 2070,
+      "toMs": 2320,
+      "dtwMs": 2300,
+      "p": 0.812704
+    },
+    {
+      "text": " happen",
+      "fromMs": 2450,
+      "toMs": 2980,
+      "dtwMs": 2740,
+      "p": 0.869341
+    },
+    {
+      "text": " and",
+      "fromMs": 3120,
+      "toMs": 3130,
+      "dtwMs": 3380,
+      "p": 0.0702833
+    },
+    {
+      "text": " look",
+      "fromMs": 3280,
+      "toMs": 3630,
+      "dtwMs": 3600,
+      "p": 0.966618
+    },
+    {
+      "text": " how",
+      "fromMs": 3630,
+      "toMs": 3840,
+      "dtwMs": 3780,
+      "p": 0.979854
+    },
+    {
+      "text": " far",
+      "fromMs": 3950,
+      "toMs": 4170,
+      "dtwMs": 4100,
+      "p": 0.994958
+    },
+    {
+      "text": " we",
+      "fromMs": 4170,
+      "toMs": 4290,
+      "dtwMs": 4280,
+      "p": 0.987506
+    },
+    {
+      "text": "'ve",
+      "fromMs": 4430,
+      "toMs": 4620,
+      "dtwMs": 4420,
+      "p": 0.868708
+    },
+    {
+      "text": " come",
+      "fromMs": 4620,
+      "toMs": 5000,
+      "dtwMs": 4800,
+      "p": 0.977478
+    },
+    {
+      "text": ".",
+      "fromMs": 5000,
+      "toMs": 5000,
+      "dtwMs": 5140,
+      "p": 0.263142
+    },
+    {
+      "text": " The",
+      "fromMs": 5000,
+      "toMs": 5240,
+      "dtwMs": 5560,
+      "p": 0.955134
+    },
+    {
+      "text": " parties",
+      "fromMs": 5470,
+      "toMs": 5800,
+      "dtwMs": 5980,
+      "p": 0.838452
+    },
+    {
+      "text": ",",
+      "fromMs": 5800,
+      "toMs": 5960,
+      "dtwMs": 6320,
+      "p": 0.962685
+    },
+    {
+      "text": " the",
+      "fromMs": 5960,
+      "toMs": 6200,
+      "dtwMs": 6400,
+      "p": 0.985661
+    },
+    {
+      "text": " trips",
+      "fromMs": 6200,
+      "toMs": 6600,
+      "dtwMs": 6820,
+      "p": 0.945074
+    },
+    {
+      "text": " and",
+      "fromMs": 6600,
+      "toMs": 6840,
+      "dtwMs": 7180,
+      "p": 0.701641
+    },
+    {
+      "text": " the",
+      "fromMs": 6840,
+      "toMs": 7080,
+      "dtwMs": 7300,
+      "p": 0.833384
+    },
+    {
+      "text": " new",
+      "fromMs": 7080,
+      "toMs": 7320,
+      "dtwMs": 7460,
+      "p": 0.996202
+    },
+    {
+      "text": " building",
+      "fromMs": 7320,
+      "toMs": 7980,
+      "dtwMs": 7900,
+      "p": 0.693263
+    },
+    {
+      "text": ".",
+      "fromMs": 8000,
+      "toMs": 8000,
+      "dtwMs": 8140,
+      "p": 0.410227
+    },
+    {
+      "text": " And",
+      "fromMs": 8000,
+      "toMs": 8330,
+      "dtwMs": 8420,
+      "p": 0.8912
+    },
+    {
+      "text": " so",
+      "fromMs": 8470,
+      "toMs": 8550,
+      "dtwMs": 8680,
+      "p": 0.988378
+    },
+    {
+      "text": " many",
+      "fromMs": 8690,
+      "toMs": 8990,
+      "dtwMs": 8900,
+      "p": 0.997413
+    },
+    {
+      "text": " people",
+      "fromMs": 8990,
+      "toMs": 9650,
+      "dtwMs": 9340,
+      "p": 0.995514
+    },
+    {
+      "text": " who",
+      "fromMs": 9650,
+      "toMs": 9980,
+      "dtwMs": 9720,
+      "p": 0.968282
+    },
+    {
+      "text": " came",
+      "fromMs": 9980,
+      "toMs": 10310,
+      "dtwMs": 9940,
+      "p": 0.766766
+    },
+    {
+      "text": " part",
+      "fromMs": 10450,
+      "toMs": 10860,
+      "dtwMs": 10280,
+      "p": 0.831328
+    },
+    {
+      "text": " of",
+      "fromMs": 10860,
+      "toMs": 10980,
+      "dtwMs": 10440,
+      "p": 0.993864
+    },
+    {
+      "text": " our",
+      "fromMs": 11280,
+      "toMs": 11410,
+      "dtwMs": 10660,
+      "p": 0.985748
+    },
+    {
+      "text": " story",
+      "fromMs": 11410,
+      "toMs": 12000,
+      "dtwMs": 11120,
+      "p": 0.978588
+    },
+    {
+      "text": ".",
+      "fromMs": 12000,
+      "toMs": 12000,
+      "dtwMs": 11900,
+      "p": 0.919381
+    },
+    {
+      "text": " And",
+      "fromMs": 12000,
+      "toMs": 12280,
+      "dtwMs": 12280,
+      "p": 0.927427
+    },
+    {
+      "text": " now",
+      "fromMs": 12470,
+      "toMs": 12560,
+      "dtwMs": 12540,
+      "p": 0.9936
+    },
+    {
+      "text": ",",
+      "fromMs": 12630,
+      "toMs": 12750,
+      "dtwMs": 12720,
+      "p": 0.542473
+    },
+    {
+      "text": " what",
+      "fromMs": 12750,
+      "toMs": 13130,
+      "dtwMs": 13000,
+      "p": 0.990909
+    },
+    {
+      "text": "'s",
+      "fromMs": 13130,
+      "toMs": 13320,
+      "dtwMs": 13100,
+      "p": 0.980338
+    },
+    {
+      "text": " next",
+      "fromMs": 13320,
+      "toMs": 13690,
+      "dtwMs": 13360,
+      "p": 0.998976
+    },
+    {
+      "text": "?",
+      "fromMs": 13700,
+      "toMs": 14000,
+      "dtwMs": 13680,
+      "p": 0.952906
+    },
+    {
+      "text": " I",
+      "fromMs": 14000,
+      "toMs": 14110,
+      "dtwMs": 14080,
+      "p": 0.992373
+    },
+    {
+      "text": " guess",
+      "fromMs": 14470,
+      "toMs": 14660,
+      "dtwMs": 14340,
+      "p": 0.998414
+    },
+    {
+      "text": " we",
+      "fromMs": 14690,
+      "toMs": 14880,
+      "dtwMs": 14540,
+      "p": 0.975277
+    },
+    {
+      "text": "'ll",
+      "fromMs": 14880,
+      "toMs": 15210,
+      "dtwMs": 14580,
+      "p": 0.862477
+    },
+    {
+      "text": " have",
+      "fromMs": 15210,
+      "toMs": 15650,
+      "dtwMs": 14780,
+      "p": 0.998891
+    },
+    {
+      "text": " to",
+      "fromMs": 15650,
+      "toMs": 15870,
+      "dtwMs": 15000,
+      "p": 0.997938
+    },
+    {
+      "text": " wait",
+      "fromMs": 15870,
+      "toMs": 16310,
+      "dtwMs": 15320,
+      "p": 0.998264
+    },
+    {
+      "text": " and",
+      "fromMs": 16310,
+      "toMs": 16600,
+      "dtwMs": 16000,
+      "p": 0.919446
+    },
+    {
+      "text": " see",
+      "fromMs": 16650,
+      "toMs": 16980,
+      "dtwMs": 16340,
+      "p": 0.993779
+    },
+    {
+      "text": ".",
+      "fromMs": 17000,
+      "toMs": 17000,
+      "dtwMs": 16680,
+      "p": 0.858859
+    },
+    {
+      "text": " And",
+      "fromMs": 17400,
+      "toMs": 17400,
+      "dtwMs": 17480,
+      "p": 0.945426
+    },
+    {
+      "text": " maybe",
+      "fromMs": 17470,
+      "toMs": 18060,
+      "dtwMs": 17940,
+      "p": 0.987524
+    },
+    {
+      "text": " your",
+      "fromMs": 18060,
+      "toMs": 18590,
+      "dtwMs": 18840,
+      "p": 0.812749
+    },
+    {
+      "text": " story",
+      "fromMs": 18590,
+      "toMs": 19250,
+      "dtwMs": 19380,
+      "p": 0.987037
+    },
+    {
+      "text": " starts",
+      "fromMs": 19250,
+      "toMs": 19980,
+      "dtwMs": 19900,
+      "p": 0.98468
+    },
+    {
+      "text": " here",
+      "fromMs": 20280,
+      "toMs": 20570,
+      "dtwMs": 20380,
+      "p": 0.99544
+    },
+    {
+      "text": ".",
+      "fromMs": 20570,
+      "toMs": 21000,
+      "dtwMs": 20680,
+      "p": 0.827661
+    },
+    {
+      "text": " Join",
+      "fromMs": 21370,
+      "toMs": 21370,
+      "dtwMs": 21140,
+      "p": 0.995034
+    },
+    {
+      "text": " us",
+      "fromMs": 21470,
+      "toMs": 21550,
+      "dtwMs": 21420,
+      "p": 0.99867
+    },
+    {
+      "text": " next",
+      "fromMs": 21690,
+      "toMs": 21920,
+      "dtwMs": 21680,
+      "p": 0.993727
+    },
+    {
+      "text": " year",
+      "fromMs": 21920,
+      "toMs": 22290,
+      "dtwMs": 22180,
+      "p": 0.997668
+    },
+    {
+      "text": " and",
+      "fromMs": 22290,
+      "toMs": 22560,
+      "dtwMs": 22520,
+      "p": 0.92875
+    },
+    {
+      "text": " we",
+      "fromMs": 22560,
+      "toMs": 22710,
+      "dtwMs": 22680,
+      "p": 0.980108
+    },
+    {
+      "text": "'ll",
+      "fromMs": 22830,
+      "toMs": 23010,
+      "dtwMs": 22740,
+      "p": 0.97033
+    },
+    {
+      "text": " keep",
+      "fromMs": 23010,
+      "toMs": 23320,
+      "dtwMs": 22940,
+      "p": 0.997634
+    },
+    {
+      "text": " up",
+      "fromMs": 23450,
+      "toMs": 23560,
+      "dtwMs": 23200,
+      "p": 0.917998
+    },
+    {
+      "text": " writing",
+      "fromMs": 23560,
+      "toMs": 23980,
+      "dtwMs": 23420,
+      "p": 0.98038
+    },
+    {
+      "text": " our",
+      "fromMs": 24280,
+      "toMs": 24480,
+      "dtwMs": 23820,
+      "p": 0.983256
+    },
+    {
+      "text": " story",
+      "fromMs": 24480,
+      "toMs": 25000,
+      "dtwMs": 24320,
+      "p": 0.980694
+    },
+    {
+      "text": ".",
+      "fromMs": 25000,
+      "toMs": 25000,
+      "dtwMs": 24600,
+      "p": 0.965409
+    }
+  ]
+}

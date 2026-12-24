@@ -1,0 +1,777 @@
+{
+  "archivo": "c0354.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 33535,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 700,
+      "hastaMs": 6140,
+      "texto": "Venga, nunca este amanecer, que ya junta el día, la noche se va"
+    },
+    {
+      "desdeMs": 6140,
+      "hastaMs": 12620,
+      "texto": "Alcanza el mundo, mi lloré, cariños, el dormir al amanecer"
+    },
+    {
+      "desdeMs": 12620,
+      "hastaMs": 26780,
+      "texto": "Venga, te pinta su chiqui, la vida es soltero, te hará por tu mar"
+    },
+    {
+      "desdeMs": 26780,
+      "hastaMs": 32320,
+      "texto": "Venga, nunca este amanecer, que ya junta el día, la noche se va"
+    },
+    {
+      "desdeMs": 32320,
+      "hastaMs": 33500,
+      "texto": "Alcanza el mundo, mi lloré, cariños, el dormir al amanecer"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " V",
+      "fromMs": 700,
+      "toMs": 700,
+      "dtwMs": 1300,
+      "p": 0.342344
+    },
+    {
+      "text": "enga",
+      "fromMs": 700,
+      "toMs": 700,
+      "dtwMs": 1560,
+      "p": 0.973849
+    },
+    {
+      "text": ",",
+      "fromMs": 700,
+      "toMs": 890,
+      "dtwMs": 1720,
+      "p": 0.433034
+    },
+    {
+      "text": " nunca",
+      "fromMs": 890,
+      "toMs": 1530,
+      "dtwMs": 1980,
+      "p": 0.33027
+    },
+    {
+      "text": " este",
+      "fromMs": 1530,
+      "toMs": 2040,
+      "dtwMs": 2260,
+      "p": 0.452971
+    },
+    {
+      "text": " am",
+      "fromMs": 2040,
+      "toMs": 2290,
+      "dtwMs": 2640,
+      "p": 0.758926
+    },
+    {
+      "text": "ane",
+      "fromMs": 2290,
+      "toMs": 2670,
+      "dtwMs": 2760,
+      "p": 0.891805
+    },
+    {
+      "text": "cer",
+      "fromMs": 2670,
+      "toMs": 3100,
+      "dtwMs": 3040,
+      "p": 0.616084
+    },
+    {
+      "text": ",",
+      "fromMs": 3100,
+      "toMs": 3300,
+      "dtwMs": 3240,
+      "p": 0.81308
+    },
+    {
+      "text": " que",
+      "fromMs": 3300,
+      "toMs": 3600,
+      "dtwMs": 3380,
+      "p": 0.710794
+    },
+    {
+      "text": " ya",
+      "fromMs": 3600,
+      "toMs": 3800,
+      "dtwMs": 3620,
+      "p": 0.870451
+    },
+    {
+      "text": " jun",
+      "fromMs": 3800,
+      "toMs": 4100,
+      "dtwMs": 3960,
+      "p": 0.182518
+    },
+    {
+      "text": "ta",
+      "fromMs": 4100,
+      "toMs": 4300,
+      "dtwMs": 4120,
+      "p": 0.990297
+    },
+    {
+      "text": " el",
+      "fromMs": 4300,
+      "toMs": 4500,
+      "dtwMs": 4320,
+      "p": 0.837297
+    },
+    {
+      "text": " día",
+      "fromMs": 4500,
+      "toMs": 4800,
+      "dtwMs": 4640,
+      "p": 0.998772
+    },
+    {
+      "text": ",",
+      "fromMs": 4800,
+      "toMs": 5000,
+      "dtwMs": 4860,
+      "p": 0.622285
+    },
+    {
+      "text": " la",
+      "fromMs": 5000,
+      "toMs": 5200,
+      "dtwMs": 5000,
+      "p": 0.992954
+    },
+    {
+      "text": " noche",
+      "fromMs": 5200,
+      "toMs": 5700,
+      "dtwMs": 5400,
+      "p": 0.99031
+    },
+    {
+      "text": " se",
+      "fromMs": 5700,
+      "toMs": 5900,
+      "dtwMs": 5800,
+      "p": 0.786579
+    },
+    {
+      "text": " va",
+      "fromMs": 5900,
+      "toMs": 6140,
+      "dtwMs": 6020,
+      "p": 0.859702
+    },
+    {
+      "text": " Al",
+      "fromMs": 6140,
+      "toMs": 6380,
+      "dtwMs": 6660,
+      "p": 0.669903
+    },
+    {
+      "text": "can",
+      "fromMs": 6380,
+      "toMs": 6750,
+      "dtwMs": 6820,
+      "p": 0.21065
+    },
+    {
+      "text": "za",
+      "fromMs": 6750,
+      "toMs": 6990,
+      "dtwMs": 7160,
+      "p": 0.908297
+    },
+    {
+      "text": " el",
+      "fromMs": 6990,
+      "toMs": 7230,
+      "dtwMs": 7520,
+      "p": 0.326284
+    },
+    {
+      "text": " mundo",
+      "fromMs": 7230,
+      "toMs": 7850,
+      "dtwMs": 7780,
+      "p": 0.228257
+    },
+    {
+      "text": ",",
+      "fromMs": 7850,
+      "toMs": 8090,
+      "dtwMs": 7880,
+      "p": 0.935189
+    },
+    {
+      "text": " mi",
+      "fromMs": 8090,
+      "toMs": 8330,
+      "dtwMs": 8400,
+      "p": 0.740099
+    },
+    {
+      "text": " ll",
+      "fromMs": 8330,
+      "toMs": 8570,
+      "dtwMs": 8780,
+      "p": 0.463072
+    },
+    {
+      "text": "or",
+      "fromMs": 8570,
+      "toMs": 8810,
+      "dtwMs": 9020,
+      "p": 0.738909
+    },
+    {
+      "text": "é",
+      "fromMs": 8810,
+      "toMs": 8930,
+      "dtwMs": 9160,
+      "p": 0.404808
+    },
+    {
+      "text": ",",
+      "fromMs": 8930,
+      "toMs": 9170,
+      "dtwMs": 9300,
+      "p": 0.988805
+    },
+    {
+      "text": " car",
+      "fromMs": 9170,
+      "toMs": 9540,
+      "dtwMs": 9780,
+      "p": 0.543489
+    },
+    {
+      "text": "i",
+      "fromMs": 9540,
+      "toMs": 9660,
+      "dtwMs": 10060,
+      "p": 0.999861
+    },
+    {
+      "text": "ños",
+      "fromMs": 9660,
+      "toMs": 10030,
+      "dtwMs": 10200,
+      "p": 0.356843
+    },
+    {
+      "text": ",",
+      "fromMs": 10030,
+      "toMs": 10270,
+      "dtwMs": 10340,
+      "p": 0.442097
+    },
+    {
+      "text": " el",
+      "fromMs": 10270,
+      "toMs": 10510,
+      "dtwMs": 10600,
+      "p": 0.836869
+    },
+    {
+      "text": " dormir",
+      "fromMs": 10510,
+      "toMs": 11250,
+      "dtwMs": 10860,
+      "p": 0.129377
+    },
+    {
+      "text": " al",
+      "fromMs": 11250,
+      "toMs": 11490,
+      "dtwMs": 11420,
+      "p": 0.706757
+    },
+    {
+      "text": " am",
+      "fromMs": 11490,
+      "toMs": 11730,
+      "dtwMs": 11760,
+      "p": 0.998409
+    },
+    {
+      "text": "ane",
+      "fromMs": 11730,
+      "toMs": 12100,
+      "dtwMs": 12020,
+      "p": 0.999338
+    },
+    {
+      "text": "cer",
+      "fromMs": 12100,
+      "toMs": 12620,
+      "dtwMs": 12660,
+      "p": 0.999325
+    },
+    {
+      "text": " V",
+      "fromMs": 12620,
+      "toMs": 12940,
+      "dtwMs": 13380,
+      "p": 0.284727
+    },
+    {
+      "text": "enga",
+      "fromMs": 12940,
+      "toMs": 14220,
+      "dtwMs": 22040,
+      "p": 0.967384
+    },
+    {
+      "text": ",",
+      "fromMs": 14220,
+      "toMs": 14860,
+      "dtwMs": 22160,
+      "p": 0.852142
+    },
+    {
+      "text": " te",
+      "fromMs": 14860,
+      "toMs": 15500,
+      "dtwMs": 22300,
+      "p": 0.752591
+    },
+    {
+      "text": " p",
+      "fromMs": 15500,
+      "toMs": 15820,
+      "dtwMs": 22560,
+      "p": 0.330846
+    },
+    {
+      "text": "inta",
+      "fromMs": 15820,
+      "toMs": 17100,
+      "dtwMs": 22820,
+      "p": 0.481558
+    },
+    {
+      "text": " su",
+      "fromMs": 17100,
+      "toMs": 17740,
+      "dtwMs": 23120,
+      "p": 0.456547
+    },
+    {
+      "text": " ch",
+      "fromMs": 17740,
+      "toMs": 18380,
+      "dtwMs": 23300,
+      "p": 0.965814
+    },
+    {
+      "text": "iqu",
+      "fromMs": 18380,
+      "toMs": 19340,
+      "dtwMs": 23460,
+      "p": 0.33127
+    },
+    {
+      "text": "i",
+      "fromMs": 19340,
+      "toMs": 19660,
+      "dtwMs": 23640,
+      "p": 0.687443
+    },
+    {
+      "text": ",",
+      "fromMs": 19660,
+      "toMs": 20300,
+      "dtwMs": 23720,
+      "p": 0.780573
+    },
+    {
+      "text": " la",
+      "fromMs": 20300,
+      "toMs": 20940,
+      "dtwMs": 23900,
+      "p": 0.234173
+    },
+    {
+      "text": " vida",
+      "fromMs": 20940,
+      "toMs": 22230,
+      "dtwMs": 24220,
+      "p": 0.801251
+    },
+    {
+      "text": " es",
+      "fromMs": 22230,
+      "toMs": 22870,
+      "dtwMs": 24540,
+      "p": 0.290437
+    },
+    {
+      "text": " sol",
+      "fromMs": 22870,
+      "toMs": 23830,
+      "dtwMs": 24720,
+      "p": 0.691789
+    },
+    {
+      "text": "ter",
+      "fromMs": 23830,
+      "toMs": 24790,
+      "dtwMs": 24980,
+      "p": 0.982863
+    },
+    {
+      "text": "o",
+      "fromMs": 24790,
+      "toMs": 25200,
+      "dtwMs": 25180,
+      "p": 0.986165
+    },
+    {
+      "text": ",",
+      "fromMs": 25200,
+      "toMs": 25390,
+      "dtwMs": 25300,
+      "p": 0.756655
+    },
+    {
+      "text": " te",
+      "fromMs": 25390,
+      "toMs": 25580,
+      "dtwMs": 25400,
+      "p": 0.745696
+    },
+    {
+      "text": " har",
+      "fromMs": 25580,
+      "toMs": 25870,
+      "dtwMs": 25620,
+      "p": 0.249532
+    },
+    {
+      "text": "á",
+      "fromMs": 25870,
+      "toMs": 25960,
+      "dtwMs": 25700,
+      "p": 0.802715
+    },
+    {
+      "text": " por",
+      "fromMs": 25960,
+      "toMs": 26250,
+      "dtwMs": 26020,
+      "p": 0.268239
+    },
+    {
+      "text": " tu",
+      "fromMs": 26250,
+      "toMs": 26440,
+      "dtwMs": 26160,
+      "p": 0.88754
+    },
+    {
+      "text": " mar",
+      "fromMs": 26440,
+      "toMs": 26780,
+      "dtwMs": 26640,
+      "p": 0.412262
+    },
+    {
+      "text": " V",
+      "fromMs": 26780,
+      "toMs": 26880,
+      "dtwMs": 29640,
+      "p": 0.0780512
+    },
+    {
+      "text": "enga",
+      "fromMs": 26880,
+      "toMs": 27280,
+      "dtwMs": 29680,
+      "p": 0.998491
+    },
+    {
+      "text": ",",
+      "fromMs": 27280,
+      "toMs": 27480,
+      "dtwMs": 29680,
+      "p": 0.999176
+    },
+    {
+      "text": " nunca",
+      "fromMs": 27480,
+      "toMs": 27990,
+      "dtwMs": 30180,
+      "p": 0.664789
+    },
+    {
+      "text": " este",
+      "fromMs": 27990,
+      "toMs": 28400,
+      "dtwMs": 30180,
+      "p": 0.994254
+    },
+    {
+      "text": " am",
+      "fromMs": 28400,
+      "toMs": 28600,
+      "dtwMs": 30420,
+      "p": 0.996765
+    },
+    {
+      "text": "ane",
+      "fromMs": 28600,
+      "toMs": 28900,
+      "dtwMs": 30720,
+      "p": 0.999144
+    },
+    {
+      "text": "cer",
+      "fromMs": 28900,
+      "toMs": 29200,
+      "dtwMs": 31060,
+      "p": 0.996185
+    },
+    {
+      "text": ",",
+      "fromMs": 29200,
+      "toMs": 29400,
+      "dtwMs": 31180,
+      "p": 0.998968
+    },
+    {
+      "text": " que",
+      "fromMs": 29400,
+      "toMs": 29700,
+      "dtwMs": 31700,
+      "p": 0.991815
+    },
+    {
+      "text": " ya",
+      "fromMs": 29700,
+      "toMs": 29900,
+      "dtwMs": 32000,
+      "p": 0.763543
+    },
+    {
+      "text": " jun",
+      "fromMs": 29900,
+      "toMs": 30200,
+      "dtwMs": 32000,
+      "p": 0.719908
+    },
+    {
+      "text": "ta",
+      "fromMs": 30200,
+      "toMs": 30400,
+      "dtwMs": 32000,
+      "p": 0.999102
+    },
+    {
+      "text": " el",
+      "fromMs": 30400,
+      "toMs": 30600,
+      "dtwMs": 32000,
+      "p": 0.994021
+    },
+    {
+      "text": " día",
+      "fromMs": 30600,
+      "toMs": 30900,
+      "dtwMs": 32000,
+      "p": 0.998066
+    },
+    {
+      "text": ",",
+      "fromMs": 30900,
+      "toMs": 31100,
+      "dtwMs": 32000,
+      "p": 0.996805
+    },
+    {
+      "text": " la",
+      "fromMs": 31100,
+      "toMs": 31300,
+      "dtwMs": 32000,
+      "p": 0.989579
+    },
+    {
+      "text": " noche",
+      "fromMs": 31300,
+      "toMs": 31810,
+      "dtwMs": 32000,
+      "p": 0.996666
+    },
+    {
+      "text": " se",
+      "fromMs": 31810,
+      "toMs": 32010,
+      "dtwMs": 32000,
+      "p": 0.966008
+    },
+    {
+      "text": " va",
+      "fromMs": 32010,
+      "toMs": 32320,
+      "dtwMs": 32280,
+      "p": 0.957107
+    },
+    {
+      "text": " Al",
+      "fromMs": 32320,
+      "toMs": 32360,
+      "dtwMs": 32420,
+      "p": 0.736144
+    },
+    {
+      "text": "can",
+      "fromMs": 32360,
+      "toMs": 32420,
+      "dtwMs": 32420,
+      "p": 0.989705
+    },
+    {
+      "text": "za",
+      "fromMs": 32420,
+      "toMs": 32460,
+      "dtwMs": 32420,
+      "p": 0.999054
+    },
+    {
+      "text": " el",
+      "fromMs": 32460,
+      "toMs": 32500,
+      "dtwMs": 32420,
+      "p": 0.994534
+    },
+    {
+      "text": " mundo",
+      "fromMs": 32500,
+      "toMs": 32610,
+      "dtwMs": 32420,
+      "p": 0.989379
+    },
+    {
+      "text": ",",
+      "fromMs": 32610,
+      "toMs": 32650,
+      "dtwMs": 32420,
+      "p": 0.987453
+    },
+    {
+      "text": " mi",
+      "fromMs": 32650,
+      "toMs": 32690,
+      "dtwMs": 32420,
+      "p": 0.98022
+    },
+    {
+      "text": " ll",
+      "fromMs": 32690,
+      "toMs": 32730,
+      "dtwMs": 32420,
+      "p": 0.996113
+    },
+    {
+      "text": "or",
+      "fromMs": 32730,
+      "toMs": 32770,
+      "dtwMs": 32420,
+      "p": 0.991493
+    },
+    {
+      "text": "é",
+      "fromMs": 32770,
+      "toMs": 32790,
+      "dtwMs": 32420,
+      "p": 0.992636
+    },
+    {
+      "text": ",",
+      "fromMs": 32790,
+      "toMs": 32830,
+      "dtwMs": 32420,
+      "p": 0.974009
+    },
+    {
+      "text": " car",
+      "fromMs": 32830,
+      "toMs": 32890,
+      "dtwMs": 32420,
+      "p": 0.995065
+    },
+    {
+      "text": "i",
+      "fromMs": 32890,
+      "toMs": 32910,
+      "dtwMs": 32420,
+      "p": 0.999491
+    },
+    {
+      "text": "ños",
+      "fromMs": 32910,
+      "toMs": 32970,
+      "dtwMs": 32420,
+      "p": 0.988585
+    },
+    {
+      "text": ",",
+      "fromMs": 32970,
+      "toMs": 33010,
+      "dtwMs": 32420,
+      "p": 0.994224
+    },
+    {
+      "text": " el",
+      "fromMs": 33010,
+      "toMs": 33050,
+      "dtwMs": 32600,
+      "p": 0.993559
+    },
+    {
+      "text": " dormir",
+      "fromMs": 33050,
+      "toMs": 33180,
+      "dtwMs": 32980,
+      "p": 0.916118
+    },
+    {
+      "text": " al",
+      "fromMs": 33180,
+      "toMs": 33220,
+      "dtwMs": 33440,
+      "p": 0.99301
+    },
+    {
+      "text": " am",
+      "fromMs": 33220,
+      "toMs": 33260,
+      "dtwMs": 33440,
+      "p": 0.990886
+    },
+    {
+      "text": "ane",
+      "fromMs": 33260,
+      "toMs": 33320,
+      "dtwMs": 33440,
+      "p": 0.993066
+    },
+    {
+      "text": "cer",
+      "fromMs": 33320,
+      "toMs": 33500,
+      "dtwMs": 33440,
+      "p": 0.997834
+    }
+  ]
+}

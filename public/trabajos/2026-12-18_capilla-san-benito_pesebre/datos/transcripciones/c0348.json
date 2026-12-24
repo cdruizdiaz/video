@@ -1,0 +1,29 @@
+{
+  "archivo": "c0348.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5005,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1000,
+      "texto": "Gracias."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Gracias",
+      "fromMs": 10,
+      "toMs": 700,
+      "dtwMs": 980,
+      "p": 0.725171
+    },
+    {
+      "text": ".",
+      "fromMs": 700,
+      "toMs": 1000,
+      "dtwMs": 980,
+      "p": 0.84941
+    }
+  ]
+}

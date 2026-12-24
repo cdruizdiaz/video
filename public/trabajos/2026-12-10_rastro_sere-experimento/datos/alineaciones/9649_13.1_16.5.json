@@ -1,0 +1,45 @@
+{
+ "texto": "Voy a controlar un videojuego con mi mente.",
+ "palabras": [
+  {
+   "palabra": "Voy",
+   "ini": 13.96,
+   "fin": 14.12
+  },
+  {
+   "palabra": "a",
+   "ini": 14.16,
+   "fin": 14.2
+  },
+  {
+   "palabra": "controlar",
+   "ini": 14.26,
+   "fin": 14.68
+  },
+  {
+   "palabra": "un",
+   "ini": 15.2,
+   "fin": 15.28
+  },
+  {
+   "palabra": "videojuego",
+   "ini": 15.3,
+   "fin": 15.62
+  },
+  {
+   "palabra": "con",
+   "ini": 15.68,
+   "fin": 15.74
+  },
+  {
+   "palabra": "mi",
+   "ini": 15.76,
+   "fin": 15.84
+  },
+  {
+   "palabra": "mente.",
+   "ini": 15.86,
+   "fin": 15.96
+  }
+ ]
+}

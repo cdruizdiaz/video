@@ -1,0 +1,57 @@
+{
+  "archivo": "c0327.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3200,
+      "texto": "Y salúdame."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Y",
+      "fromMs": 10,
+      "toMs": 260,
+      "dtwMs": 2400,
+      "p": 0.489279
+    },
+    {
+      "text": " sal",
+      "fromMs": 260,
+      "toMs": 1060,
+      "dtwMs": 2820,
+      "p": 0.494609
+    },
+    {
+      "text": "ú",
+      "fromMs": 1060,
+      "toMs": 1320,
+      "dtwMs": 2940,
+      "p": 0.95695
+    },
+    {
+      "text": "d",
+      "fromMs": 1320,
+      "toMs": 1580,
+      "dtwMs": 2980,
+      "p": 0.994793
+    },
+    {
+      "text": "ame",
+      "fromMs": 1580,
+      "toMs": 2370,
+      "dtwMs": 3180,
+      "p": 0.999703
+    },
+    {
+      "text": ".",
+      "fromMs": 2370,
+      "toMs": 3200,
+      "dtwMs": 3180,
+      "p": 0.683807
+    }
+  ]
+}

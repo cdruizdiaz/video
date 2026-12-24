@@ -1,0 +1,141 @@
+{
+  "archivo": "c0367.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4505,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4200,
+      "texto": "Buen cariño, bebé, o mi cuantico voy a pasar."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Bu",
+      "fromMs": 10,
+      "toMs": 250,
+      "dtwMs": 360,
+      "p": 0.0722477
+    },
+    {
+      "text": "en",
+      "fromMs": 250,
+      "toMs": 490,
+      "dtwMs": 420,
+      "p": 0.460231
+    },
+    {
+      "text": " car",
+      "fromMs": 490,
+      "toMs": 860,
+      "dtwMs": 700,
+      "p": 0.217357
+    },
+    {
+      "text": "i",
+      "fromMs": 860,
+      "toMs": 980,
+      "dtwMs": 900,
+      "p": 0.886462
+    },
+    {
+      "text": "ño",
+      "fromMs": 980,
+      "toMs": 1220,
+      "dtwMs": 1160,
+      "p": 0.994203
+    },
+    {
+      "text": ",",
+      "fromMs": 1220,
+      "toMs": 1460,
+      "dtwMs": 1440,
+      "p": 0.454355
+    },
+    {
+      "text": " be",
+      "fromMs": 1460,
+      "toMs": 1710,
+      "dtwMs": 1560,
+      "p": 0.875195
+    },
+    {
+      "text": "bé",
+      "fromMs": 1710,
+      "toMs": 2000,
+      "dtwMs": 1840,
+      "p": 0.839608
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2240,
+      "dtwMs": 2300,
+      "p": 0.699825
+    },
+    {
+      "text": " o",
+      "fromMs": 2240,
+      "toMs": 2360,
+      "dtwMs": 2520,
+      "p": 0.207072
+    },
+    {
+      "text": " mi",
+      "fromMs": 2360,
+      "toMs": 2600,
+      "dtwMs": 2640,
+      "p": 0.601927
+    },
+    {
+      "text": " cu",
+      "fromMs": 2600,
+      "toMs": 2840,
+      "dtwMs": 2920,
+      "p": 0.25377
+    },
+    {
+      "text": "ant",
+      "fromMs": 2840,
+      "toMs": 3200,
+      "dtwMs": 3100,
+      "p": 0.539925
+    },
+    {
+      "text": "ico",
+      "fromMs": 3200,
+      "toMs": 3600,
+      "dtwMs": 3480,
+      "p": 0.388189
+    },
+    {
+      "text": " voy",
+      "fromMs": 3600,
+      "toMs": 3750,
+      "dtwMs": 3960,
+      "p": 0.412115
+    },
+    {
+      "text": " a",
+      "fromMs": 3750,
+      "toMs": 3800,
+      "dtwMs": 4080,
+      "p": 0.910319
+    },
+    {
+      "text": " pasar",
+      "fromMs": 3800,
+      "toMs": 4040,
+      "dtwMs": 4180,
+      "p": 0.156529
+    },
+    {
+      "text": ".",
+      "fromMs": 4040,
+      "toMs": 4200,
+      "dtwMs": 4180,
+      "p": 0.528108
+    }
+  ]
+}

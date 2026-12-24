@@ -1,0 +1,289 @@
+{
+  "archivo": "c0331.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 10010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "Con la ómula placa, ¿no?"
+    },
+    {
+      "desdeMs": 2000,
+      "hastaMs": 4000,
+      "texto": "¿De acuerdo con la ómula placa?"
+    },
+    {
+      "desdeMs": 4000,
+      "hastaMs": 6000,
+      "texto": "No, yo no sé."
+    },
+    {
+      "desdeMs": 6000,
+      "hastaMs": 10000,
+      "texto": "Aquí es solicitado a mi parte."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Con",
+      "fromMs": 10,
+      "toMs": 400,
+      "dtwMs": 400,
+      "p": 0.0326909
+    },
+    {
+      "text": " la",
+      "fromMs": 400,
+      "toMs": 660,
+      "dtwMs": 560,
+      "p": 0.427163
+    },
+    {
+      "text": " ó",
+      "fromMs": 660,
+      "toMs": 790,
+      "dtwMs": 680,
+      "p": 0.285293
+    },
+    {
+      "text": "m",
+      "fromMs": 790,
+      "toMs": 920,
+      "dtwMs": 740,
+      "p": 0.428698
+    },
+    {
+      "text": "ula",
+      "fromMs": 920,
+      "toMs": 1310,
+      "dtwMs": 860,
+      "p": 0.669905
+    },
+    {
+      "text": " pl",
+      "fromMs": 1310,
+      "toMs": 1570,
+      "dtwMs": 1040,
+      "p": 0.381878
+    },
+    {
+      "text": "aca",
+      "fromMs": 1570,
+      "toMs": 2000,
+      "dtwMs": 1160,
+      "p": 0.985834
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 1260,
+      "p": 0.328268
+    },
+    {
+      "text": " ¿",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 2000,
+      "p": 0.250468
+    },
+    {
+      "text": "no",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 2120,
+      "p": 0.445738
+    },
+    {
+      "text": "?",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 2120,
+      "p": 0.846989
+    },
+    {
+      "text": " ¿",
+      "fromMs": 2010,
+      "toMs": 2080,
+      "dtwMs": 2120,
+      "p": 0.286791
+    },
+    {
+      "text": "De",
+      "fromMs": 2080,
+      "toMs": 2230,
+      "dtwMs": 2120,
+      "p": 0.0702618
+    },
+    {
+      "text": " acuerdo",
+      "fromMs": 2230,
+      "toMs": 2780,
+      "dtwMs": 2600,
+      "p": 0.0772071
+    },
+    {
+      "text": " con",
+      "fromMs": 2780,
+      "toMs": 3020,
+      "dtwMs": 3020,
+      "p": 0.198228
+    },
+    {
+      "text": " la",
+      "fromMs": 3020,
+      "toMs": 3180,
+      "dtwMs": 3260,
+      "p": 0.444529
+    },
+    {
+      "text": " ó",
+      "fromMs": 3180,
+      "toMs": 3260,
+      "dtwMs": 3260,
+      "p": 0.611385
+    },
+    {
+      "text": "m",
+      "fromMs": 3260,
+      "toMs": 3330,
+      "dtwMs": 3260,
+      "p": 0.903534
+    },
+    {
+      "text": "ula",
+      "fromMs": 3330,
+      "toMs": 3560,
+      "dtwMs": 3260,
+      "p": 0.992835
+    },
+    {
+      "text": " pl",
+      "fromMs": 3560,
+      "toMs": 3720,
+      "dtwMs": 3360,
+      "p": 0.355167
+    },
+    {
+      "text": "aca",
+      "fromMs": 3720,
+      "toMs": 4000,
+      "dtwMs": 3360,
+      "p": 0.997737
+    },
+    {
+      "text": "?",
+      "fromMs": 4000,
+      "toMs": 4000,
+      "dtwMs": 3380,
+      "p": 0.828339
+    },
+    {
+      "text": " No",
+      "fromMs": 4010,
+      "toMs": 4400,
+      "dtwMs": 4160,
+      "p": 0.254542
+    },
+    {
+      "text": ",",
+      "fromMs": 4400,
+      "toMs": 4790,
+      "dtwMs": 4300,
+      "p": 0.643724
+    },
+    {
+      "text": " yo",
+      "fromMs": 4790,
+      "toMs": 5190,
+      "dtwMs": 4500,
+      "p": 0.590694
+    },
+    {
+      "text": " no",
+      "fromMs": 5190,
+      "toMs": 5590,
+      "dtwMs": 4840,
+      "p": 0.169294
+    },
+    {
+      "text": " sé",
+      "fromMs": 5590,
+      "toMs": 6000,
+      "dtwMs": 5240,
+      "p": 0.377539
+    },
+    {
+      "text": ".",
+      "fromMs": 6000,
+      "toMs": 6000,
+      "dtwMs": 5700,
+      "p": 0.574385
+    },
+    {
+      "text": " Aquí",
+      "fromMs": 6010,
+      "toMs": 6500,
+      "dtwMs": 6720,
+      "p": 0.0261075
+    },
+    {
+      "text": " es",
+      "fromMs": 6500,
+      "toMs": 6750,
+      "dtwMs": 6980,
+      "p": 0.364833
+    },
+    {
+      "text": " solic",
+      "fromMs": 6750,
+      "toMs": 7370,
+      "dtwMs": 7220,
+      "p": 0.402323
+    },
+    {
+      "text": "it",
+      "fromMs": 7370,
+      "toMs": 7610,
+      "dtwMs": 7420,
+      "p": 0.922812
+    },
+    {
+      "text": "ado",
+      "fromMs": 7610,
+      "toMs": 8000,
+      "dtwMs": 7580,
+      "p": 0.973307
+    },
+    {
+      "text": " a",
+      "fromMs": 8000,
+      "toMs": 8250,
+      "dtwMs": 7780,
+      "p": 0.56513
+    },
+    {
+      "text": " mi",
+      "fromMs": 8250,
+      "toMs": 8750,
+      "dtwMs": 7900,
+      "p": 0.359852
+    },
+    {
+      "text": " parte",
+      "fromMs": 8750,
+      "toMs": 10000,
+      "dtwMs": 8200,
+      "p": 0.219113
+    },
+    {
+      "text": ".",
+      "fromMs": 10000,
+      "toMs": 10000,
+      "dtwMs": 9100,
+      "p": 0.578635
+    }
+  ]
+}

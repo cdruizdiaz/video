@@ -1,0 +1,78 @@
+{
+  "archivo": "c0356.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 13420,
+      "texto": "¡Gracias por ver el video!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 560,
+      "dtwMs": 420,
+      "p": 0.413111
+    },
+    {
+      "text": "G",
+      "fromMs": 560,
+      "toMs": 1110,
+      "dtwMs": 420,
+      "p": 0.13211
+    },
+    {
+      "text": "rac",
+      "fromMs": 1110,
+      "toMs": 2780,
+      "dtwMs": 580,
+      "p": 0.95683
+    },
+    {
+      "text": "ias",
+      "fromMs": 2780,
+      "toMs": 4450,
+      "dtwMs": 620,
+      "p": 0.996603
+    },
+    {
+      "text": " por",
+      "fromMs": 4450,
+      "toMs": 6120,
+      "dtwMs": 1000,
+      "p": 0.353621
+    },
+    {
+      "text": " ver",
+      "fromMs": 6120,
+      "toMs": 7790,
+      "dtwMs": 1180,
+      "p": 0.776885
+    },
+    {
+      "text": " el",
+      "fromMs": 7790,
+      "toMs": 8910,
+      "dtwMs": 1340,
+      "p": 0.890098
+    },
+    {
+      "text": " video",
+      "fromMs": 8910,
+      "toMs": 11700,
+      "dtwMs": 4480,
+      "p": 0.89219
+    },
+    {
+      "text": "!",
+      "fromMs": 11700,
+      "toMs": 13420,
+      "dtwMs": 4600,
+      "p": 0.98053
+    }
+  ]
+}

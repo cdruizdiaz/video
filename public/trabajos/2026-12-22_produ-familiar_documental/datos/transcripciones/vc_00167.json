@@ -1,0 +1,118 @@
+{
+  "archivo": "vc_00167.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8032,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3680,
+      "texto": "Que hermosa que tal."
+    },
+    {
+      "desdeMs": 4640,
+      "hastaMs": 6140,
+      "texto": "Viste o el dinosaurio."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Que",
+      "fromMs": 10,
+      "toMs": 980,
+      "dtwMs": 2780,
+      "p": 0.0591566
+    },
+    {
+      "text": " her",
+      "fromMs": 980,
+      "toMs": 1960,
+      "dtwMs": 2920,
+      "p": 0.99079
+    },
+    {
+      "text": "mos",
+      "fromMs": 1960,
+      "toMs": 2940,
+      "dtwMs": 3140,
+      "p": 0.994799
+    },
+    {
+      "text": "a",
+      "fromMs": 2940,
+      "toMs": 3280,
+      "dtwMs": 3300,
+      "p": 0.994133
+    },
+    {
+      "text": " que",
+      "fromMs": 3280,
+      "toMs": 3410,
+      "dtwMs": 3440,
+      "p": 0.66473
+    },
+    {
+      "text": " tal",
+      "fromMs": 3410,
+      "toMs": 3540,
+      "dtwMs": 3660,
+      "p": 0.496363
+    },
+    {
+      "text": ".",
+      "fromMs": 3540,
+      "toMs": 3680,
+      "dtwMs": 4540,
+      "p": 0.261569
+    },
+    {
+      "text": " V",
+      "fromMs": 4640,
+      "toMs": 4640,
+      "dtwMs": 4960,
+      "p": 0.197179
+    },
+    {
+      "text": "iste",
+      "fromMs": 4640,
+      "toMs": 4640,
+      "dtwMs": 5140,
+      "p": 0.983798
+    },
+    {
+      "text": " o",
+      "fromMs": 4640,
+      "toMs": 4640,
+      "dtwMs": 5320,
+      "p": 0.384013
+    },
+    {
+      "text": " el",
+      "fromMs": 4640,
+      "toMs": 4640,
+      "dtwMs": 5440,
+      "p": 0.575675
+    },
+    {
+      "text": " dinosaur",
+      "fromMs": 4650,
+      "toMs": 5520,
+      "dtwMs": 5740,
+      "p": 0.899466
+    },
+    {
+      "text": "io",
+      "fromMs": 5520,
+      "toMs": 5750,
+      "dtwMs": 6120,
+      "p": 0.999773
+    },
+    {
+      "text": ".",
+      "fromMs": 5750,
+      "toMs": 6140,
+      "dtwMs": 6120,
+      "p": 0.89863
+    }
+  ]
+}

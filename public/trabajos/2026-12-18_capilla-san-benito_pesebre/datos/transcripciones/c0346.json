@@ -1,0 +1,134 @@
+{
+  "archivo": "c0346.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4005,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3980,
+      "texto": "Mire, mi mujer está por dar a luz y nacerá en cualquier momento."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Mire",
+      "fromMs": 70,
+      "toMs": 360,
+      "dtwMs": 360,
+      "p": 0.888498
+    },
+    {
+      "text": ",",
+      "fromMs": 360,
+      "toMs": 540,
+      "dtwMs": 480,
+      "p": 0.906698
+    },
+    {
+      "text": " mi",
+      "fromMs": 540,
+      "toMs": 720,
+      "dtwMs": 580,
+      "p": 0.991064
+    },
+    {
+      "text": " mujer",
+      "fromMs": 720,
+      "toMs": 1150,
+      "dtwMs": 960,
+      "p": 0.999493
+    },
+    {
+      "text": " está",
+      "fromMs": 1170,
+      "toMs": 1530,
+      "dtwMs": 1620,
+      "p": 0.981718
+    },
+    {
+      "text": " por",
+      "fromMs": 1580,
+      "toMs": 1800,
+      "dtwMs": 1920,
+      "p": 0.982545
+    },
+    {
+      "text": " dar",
+      "fromMs": 1800,
+      "toMs": 2070,
+      "dtwMs": 2060,
+      "p": 0.897539
+    },
+    {
+      "text": " a",
+      "fromMs": 2070,
+      "toMs": 2160,
+      "dtwMs": 2220,
+      "p": 0.731838
+    },
+    {
+      "text": " luz",
+      "fromMs": 2160,
+      "toMs": 2460,
+      "dtwMs": 2460,
+      "p": 0.708313
+    },
+    {
+      "text": " y",
+      "fromMs": 2460,
+      "toMs": 2520,
+      "dtwMs": 3020,
+      "p": 0.689191
+    },
+    {
+      "text": " n",
+      "fromMs": 2520,
+      "toMs": 2580,
+      "dtwMs": 3100,
+      "p": 0.99264
+    },
+    {
+      "text": "acer",
+      "fromMs": 2580,
+      "toMs": 2820,
+      "dtwMs": 3240,
+      "p": 0.998548
+    },
+    {
+      "text": "á",
+      "fromMs": 2830,
+      "toMs": 2830,
+      "dtwMs": 3380,
+      "p": 0.999146
+    },
+    {
+      "text": " en",
+      "fromMs": 2920,
+      "toMs": 3000,
+      "dtwMs": 3480,
+      "p": 0.994687
+    },
+    {
+      "text": " cualquier",
+      "fromMs": 3000,
+      "toMs": 3540,
+      "dtwMs": 3700,
+      "p": 0.998668
+    },
+    {
+      "text": " momento",
+      "fromMs": 3540,
+      "toMs": 3980,
+      "dtwMs": 3960,
+      "p": 0.878718
+    },
+    {
+      "text": ".",
+      "fromMs": 3980,
+      "toMs": 3980,
+      "dtwMs": 3960,
+      "p": 0.865266
+    }
+  ]
+}

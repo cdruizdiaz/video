@@ -1,0 +1,52 @@
+[
+ {
+  "palabra": "A",
+  "ini": 0.46,
+  "fin": 0.48
+ },
+ {
+  "palabra": "los",
+  "ini": 0.5,
+  "fin": 0.56
+ },
+ {
+  "palabra": "tres",
+  "ini": 0.6,
+  "fin": 0.72
+ },
+ {
+  "palabra": "Una,",
+  "ini": 1.88,
+  "fin": 2.1
+ },
+ {
+  "palabra": "dos,",
+  "ini": 2.34,
+  "fin": 2.56
+ },
+ {
+  "palabra": "tres",
+  "ini": 2.78,
+  "fin": 2.96
+ },
+ {
+  "palabra": "¡Familia,",
+  "ini": 3.28,
+  "fin": 3.82
+ },
+ {
+  "palabra": "lo",
+  "ini": 4.0,
+  "fin": 4.04
+ },
+ {
+  "palabra": "creo",
+  "ini": 4.1,
+  "fin": 4.36
+ },
+ {
+  "palabra": "mucho!",
+  "ini": 4.5,
+  "fin": 5.0
+ }
+]

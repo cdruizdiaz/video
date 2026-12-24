@@ -1,0 +1,222 @@
+{
+  "archivo": "IMG_9647.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 6468,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1529
+      ],
+      [
+        2399,
+        6468
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1280,
+      "texto": "Ah, Serpi"
+    },
+    {
+      "desdeMs": 1280,
+      "hastaMs": 4150,
+      "texto": "Seri, ¿por qué tenés dos relojes?"
+    },
+    {
+      "desdeMs": 5430,
+      "hastaMs": 6468,
+      "texto": "Y ahí no, y ahí haces..."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Ah",
+      "fromMs": 0,
+      "toMs": 280,
+      "dtwMs": 880,
+      "p": 0.488167
+    },
+    {
+      "text": ",",
+      "fromMs": 280,
+      "toMs": 560,
+      "dtwMs": 940,
+      "p": 0.892044
+    },
+    {
+      "text": " Ser",
+      "fromMs": 620,
+      "toMs": 980,
+      "dtwMs": 1060,
+      "p": 0.839583
+    },
+    {
+      "text": "pi",
+      "fromMs": 980,
+      "toMs": 1280,
+      "dtwMs": 1220,
+      "p": 0.797355
+    },
+    {
+      "text": " Ser",
+      "fromMs": 1280,
+      "toMs": 2590,
+      "dtwMs": 2730,
+      "p": 0.579202
+    },
+    {
+      "text": "i",
+      "fromMs": 2610,
+      "toMs": 2850,
+      "dtwMs": 2830,
+      "p": 0.6693
+    },
+    {
+      "text": ",",
+      "fromMs": 2850,
+      "toMs": 2930,
+      "dtwMs": 2990,
+      "p": 0.948425
+    },
+    {
+      "text": " ¿",
+      "fromMs": 2940,
+      "toMs": 2980,
+      "dtwMs": 3130,
+      "p": 0.952832
+    },
+    {
+      "text": "por",
+      "fromMs": 2980,
+      "toMs": 3120,
+      "dtwMs": 3150,
+      "p": 0.997242
+    },
+    {
+      "text": " qué",
+      "fromMs": 3120,
+      "toMs": 3180,
+      "dtwMs": 3250,
+      "p": 0.999643
+    },
+    {
+      "text": " ten",
+      "fromMs": 3250,
+      "toMs": 3370,
+      "dtwMs": 3450,
+      "p": 0.898282
+    },
+    {
+      "text": "és",
+      "fromMs": 3490,
+      "toMs": 3490,
+      "dtwMs": 3530,
+      "p": 0.998649
+    },
+    {
+      "text": " dos",
+      "fromMs": 3630,
+      "toMs": 3630,
+      "dtwMs": 3650,
+      "p": 0.973708
+    },
+    {
+      "text": " re",
+      "fromMs": 3670,
+      "toMs": 3720,
+      "dtwMs": 3810,
+      "p": 0.997402
+    },
+    {
+      "text": "lo",
+      "fromMs": 3720,
+      "toMs": 3810,
+      "dtwMs": 3890,
+      "p": 0.999979
+    },
+    {
+      "text": "jes",
+      "fromMs": 3850,
+      "toMs": 3950,
+      "dtwMs": 4130,
+      "p": 0.999802
+    },
+    {
+      "text": "?",
+      "fromMs": 3950,
+      "toMs": 4150,
+      "dtwMs": 4730,
+      "p": 0.999155
+    },
+    {
+      "text": " Y",
+      "fromMs": 5430,
+      "toMs": 4430,
+      "dtwMs": 5510,
+      "p": 0.919988
+    },
+    {
+      "text": " ahí",
+      "fromMs": 5430,
+      "toMs": 5270,
+      "dtwMs": 5690,
+      "p": 0.999295
+    },
+    {
+      "text": " no",
+      "fromMs": 5430,
+      "toMs": 5850,
+      "dtwMs": 5810,
+      "p": 0.930424
+    },
+    {
+      "text": ",",
+      "fromMs": 5850,
+      "toMs": 5960,
+      "dtwMs": 5910,
+      "p": 0.948156
+    },
+    {
+      "text": " y",
+      "fromMs": 5960,
+      "toMs": 6010,
+      "dtwMs": 5990,
+      "p": 0.961107
+    },
+    {
+      "text": " ahí",
+      "fromMs": 6050,
+      "toMs": 6130,
+      "dtwMs": 6070,
+      "p": 0.99838
+    },
+    {
+      "text": " ha",
+      "fromMs": 6190,
+      "toMs": 6280,
+      "dtwMs": 6210,
+      "p": 0.953697
+    },
+    {
+      "text": "ces",
+      "fromMs": 6280,
+      "toMs": 6468,
+      "dtwMs": 6290,
+      "p": 0.999457
+    },
+    {
+      "text": "...",
+      "fromMs": 6468,
+      "toMs": 6468,
+      "dtwMs": 6450,
+      "p": 0.646213
+    }
+  ]
+}

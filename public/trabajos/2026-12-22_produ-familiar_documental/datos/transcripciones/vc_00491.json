@@ -1,0 +1,102 @@
+{
+  "archivo": "vc_00491.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3008,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1380,
+      "texto": "Tomando los dos"
+    },
+    {
+      "desdeMs": 1380,
+      "hastaMs": 2580,
+      "texto": "Cada uno con su ADL"
+    },
+    {
+      "desdeMs": 2580,
+      "hastaMs": 2920,
+      "texto": "Claro"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Tom",
+      "fromMs": 0,
+      "toMs": 310,
+      "dtwMs": 860,
+      "p": 0.533388
+    },
+    {
+      "text": "ando",
+      "fromMs": 310,
+      "toMs": 730,
+      "dtwMs": 1040,
+      "p": 0.817982
+    },
+    {
+      "text": " los",
+      "fromMs": 750,
+      "toMs": 1040,
+      "dtwMs": 1180,
+      "p": 0.975058
+    },
+    {
+      "text": " dos",
+      "fromMs": 1040,
+      "toMs": 1340,
+      "dtwMs": 1320,
+      "p": 0.970019
+    },
+    {
+      "text": " Cada",
+      "fromMs": 1380,
+      "toMs": 1680,
+      "dtwMs": 1680,
+      "p": 0.951618
+    },
+    {
+      "text": " uno",
+      "fromMs": 1680,
+      "toMs": 1900,
+      "dtwMs": 1920,
+      "p": 0.999012
+    },
+    {
+      "text": " con",
+      "fromMs": 1920,
+      "toMs": 2110,
+      "dtwMs": 2080,
+      "p": 0.989351
+    },
+    {
+      "text": " su",
+      "fromMs": 2130,
+      "toMs": 2270,
+      "dtwMs": 2180,
+      "p": 0.948985
+    },
+    {
+      "text": " AD",
+      "fromMs": 2270,
+      "toMs": 2440,
+      "dtwMs": 2380,
+      "p": 0.146068
+    },
+    {
+      "text": "L",
+      "fromMs": 2440,
+      "toMs": 2580,
+      "dtwMs": 2580,
+      "p": 0.612301
+    },
+    {
+      "text": " Claro",
+      "fromMs": 2580,
+      "toMs": 2920,
+      "dtwMs": 2900,
+      "p": 0.944553
+    }
+  ]
+}

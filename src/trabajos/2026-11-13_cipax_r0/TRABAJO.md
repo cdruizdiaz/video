@@ -62,6 +62,8 @@
 ## Entregas
 | Archivo (`out/2026-11-13_cipax_r0/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
+| `r0-placa-oscura_9x16_v1.mp4` | 2026-11-19 | Placa final sola (la del borrador B), 4 s, con su música y el sonido del logo. Composición `cipax-r0-placa`. −14 LUFS, sin glitches |
+| `r0-placa-clara_9x16_v1.mp4` | 2026-11-19 | Misma placa en versión clara: fondo blanco con brillos suaves, logo oscuro + azul (versión clara del manual), lema oscuro. `cipax-r0-placa-clara` (prop `placa.tema: "claro"` de `PlacaCipax`) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-11-13_cipax_r0/` desde `C:/Videos/archivo/2026-11-13_cipax_r0/` (si el trabajo está cerrado).

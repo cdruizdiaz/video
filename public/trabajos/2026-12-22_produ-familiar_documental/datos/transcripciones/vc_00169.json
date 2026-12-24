@@ -1,0 +1,162 @@
+{
+  "archivo": "vc_00169.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 18048,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5580,
+      "texto": "A la vista a la cámara. Unas palabras a la cámara. Decide algo a la cámara."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " A",
+      "fromMs": 10,
+      "toMs": 30,
+      "dtwMs": 100,
+      "p": 0.232208
+    },
+    {
+      "text": " la",
+      "fromMs": 30,
+      "toMs": 100,
+      "dtwMs": 120,
+      "p": 0.975364
+    },
+    {
+      "text": " vista",
+      "fromMs": 100,
+      "toMs": 280,
+      "dtwMs": 280,
+      "p": 0.643006
+    },
+    {
+      "text": " a",
+      "fromMs": 280,
+      "toMs": 310,
+      "dtwMs": 440,
+      "p": 0.99218
+    },
+    {
+      "text": " la",
+      "fromMs": 310,
+      "toMs": 380,
+      "dtwMs": 480,
+      "p": 1
+    },
+    {
+      "text": " cámara",
+      "fromMs": 380,
+      "toMs": 600,
+      "dtwMs": 800,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 600,
+      "toMs": 760,
+      "dtwMs": 1140,
+      "p": 0.996307
+    },
+    {
+      "text": " Un",
+      "fromMs": 760,
+      "toMs": 970,
+      "dtwMs": 2460,
+      "p": 0.920681
+    },
+    {
+      "text": "as",
+      "fromMs": 970,
+      "toMs": 1170,
+      "dtwMs": 2560,
+      "p": 1
+    },
+    {
+      "text": " palabras",
+      "fromMs": 1170,
+      "toMs": 2000,
+      "dtwMs": 2860,
+      "p": 1
+    },
+    {
+      "text": " a",
+      "fromMs": 2000,
+      "toMs": 2100,
+      "dtwMs": 3060,
+      "p": 1
+    },
+    {
+      "text": " la",
+      "fromMs": 2100,
+      "toMs": 2310,
+      "dtwMs": 3140,
+      "p": 1
+    },
+    {
+      "text": " cámara",
+      "fromMs": 2310,
+      "toMs": 2930,
+      "dtwMs": 3380,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 2930,
+      "toMs": 3240,
+      "dtwMs": 4460,
+      "p": 1
+    },
+    {
+      "text": " Dec",
+      "fromMs": 3240,
+      "toMs": 3550,
+      "dtwMs": 4860,
+      "p": 0.999195
+    },
+    {
+      "text": "ide",
+      "fromMs": 3550,
+      "toMs": 3860,
+      "dtwMs": 5000,
+      "p": 0.95812
+    },
+    {
+      "text": " algo",
+      "fromMs": 3860,
+      "toMs": 4270,
+      "dtwMs": 5160,
+      "p": 1
+    },
+    {
+      "text": " a",
+      "fromMs": 4270,
+      "toMs": 4370,
+      "dtwMs": 5240,
+      "p": 1
+    },
+    {
+      "text": " la",
+      "fromMs": 4370,
+      "toMs": 4580,
+      "dtwMs": 5300,
+      "p": 1
+    },
+    {
+      "text": " cámara",
+      "fromMs": 4580,
+      "toMs": 5200,
+      "dtwMs": 5560,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 5200,
+      "toMs": 5580,
+      "dtwMs": 5560,
+      "p": 1
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "archivo": "IMG_0252.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3833,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1886
+      ],
+      [
+        3583,
+        3833
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3833,
+      "texto": "sin todo eso."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " sin",
+      "fromMs": 0,
+      "toMs": 730,
+      "dtwMs": 780,
+      "p": 0.086652
+    },
+    {
+      "text": " todo",
+      "fromMs": 730,
+      "toMs": 1690,
+      "dtwMs": 1600,
+      "p": 0.755092
+    },
+    {
+      "text": " eso",
+      "fromMs": 1690,
+      "toMs": 1880,
+      "dtwMs": 1760,
+      "p": 0.881177
+    },
+    {
+      "text": ".",
+      "fromMs": 3833,
+      "toMs": 3833,
+      "dtwMs": 3817,
+      "p": 0.613288
+    }
+  ]
+}

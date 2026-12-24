@@ -1,0 +1,60 @@
+{
+ "texto": "son un dulce de leche Si esto no nos consigue clientes…",
+ "palabras": [
+  {
+   "palabra": "son",
+   "ini": 199.62,
+   "fin": 199.98
+  },
+  {
+   "palabra": "un",
+   "ini": 200.06,
+   "fin": 200.1
+  },
+  {
+   "palabra": "dulce",
+   "ini": 200.22,
+   "fin": 200.48
+  },
+  {
+   "palabra": "de",
+   "ini": 200.52,
+   "fin": 200.56
+  },
+  {
+   "palabra": "leche",
+   "ini": 200.58,
+   "fin": 200.72
+  },
+  {
+   "palabra": "Si",
+   "ini": 200.74,
+   "fin": 200.78
+  },
+  {
+   "palabra": "esto",
+   "ini": 200.82,
+   "fin": 200.96
+  },
+  {
+   "palabra": "no",
+   "ini": 202.42,
+   "fin": 202.52
+  },
+  {
+   "palabra": "nos",
+   "ini": 202.6,
+   "fin": 202.66
+  },
+  {
+   "palabra": "consigue",
+   "ini": 202.74,
+   "fin": 204.56
+  },
+  {
+   "palabra": "clientes…",
+   "ini": 204.74,
+   "fin": 205.24
+  }
+ ]
+}

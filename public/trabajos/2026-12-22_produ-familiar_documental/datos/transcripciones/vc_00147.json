@@ -1,0 +1,167 @@
+{
+  "archivo": "vc_00147.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11040,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 400,
+      "texto": "Hola."
+    },
+    {
+      "desdeMs": 4080,
+      "hastaMs": 9100,
+      "texto": "Yo tengo hijos, pero no me lo dejan, no me lo reconozcan."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Hola",
+      "fromMs": 20,
+      "toMs": 220,
+      "dtwMs": 420,
+      "p": 0.582684
+    },
+    {
+      "text": ".",
+      "fromMs": 220,
+      "toMs": 400,
+      "dtwMs": 900,
+      "p": 0.6102
+    },
+    {
+      "text": " Yo",
+      "fromMs": 4080,
+      "toMs": 4080,
+      "dtwMs": 4420,
+      "p": 0.32925
+    },
+    {
+      "text": " tengo",
+      "fromMs": 4080,
+      "toMs": 4080,
+      "dtwMs": 4640,
+      "p": 0.840453
+    },
+    {
+      "text": " hijos",
+      "fromMs": 4080,
+      "toMs": 4080,
+      "dtwMs": 7480,
+      "p": 0.997272
+    },
+    {
+      "text": ",",
+      "fromMs": 4080,
+      "toMs": 4080,
+      "dtwMs": 7620,
+      "p": 0.937394
+    },
+    {
+      "text": " pero",
+      "fromMs": 4100,
+      "toMs": 5010,
+      "dtwMs": 7680,
+      "p": 0.989242
+    },
+    {
+      "text": " no",
+      "fromMs": 5010,
+      "toMs": 5520,
+      "dtwMs": 7860,
+      "p": 0.999155
+    },
+    {
+      "text": " me",
+      "fromMs": 5520,
+      "toMs": 6030,
+      "dtwMs": 8040,
+      "p": 0.978806
+    },
+    {
+      "text": " lo",
+      "fromMs": 6030,
+      "toMs": 6540,
+      "dtwMs": 8040,
+      "p": 0.40324
+    },
+    {
+      "text": " de",
+      "fromMs": 6540,
+      "toMs": 7050,
+      "dtwMs": 8120,
+      "p": 0.739151
+    },
+    {
+      "text": "jan",
+      "fromMs": 7050,
+      "toMs": 7820,
+      "dtwMs": 8380,
+      "p": 0.724459
+    },
+    {
+      "text": ",",
+      "fromMs": 7820,
+      "toMs": 8400,
+      "dtwMs": 8420,
+      "p": 0.187719
+    },
+    {
+      "text": " no",
+      "fromMs": 8400,
+      "toMs": 8470,
+      "dtwMs": 8580,
+      "p": 0.965011
+    },
+    {
+      "text": " me",
+      "fromMs": 8470,
+      "toMs": 8540,
+      "dtwMs": 8660,
+      "p": 0.998772
+    },
+    {
+      "text": " lo",
+      "fromMs": 8540,
+      "toMs": 8610,
+      "dtwMs": 8720,
+      "p": 0.91526
+    },
+    {
+      "text": " rec",
+      "fromMs": 8610,
+      "toMs": 8720,
+      "dtwMs": 8880,
+      "p": 0.794672
+    },
+    {
+      "text": "ono",
+      "fromMs": 8720,
+      "toMs": 8830,
+      "dtwMs": 8980,
+      "p": 0.997111
+    },
+    {
+      "text": "z",
+      "fromMs": 8830,
+      "toMs": 8860,
+      "dtwMs": 9080,
+      "p": 0.799391
+    },
+    {
+      "text": "can",
+      "fromMs": 8860,
+      "toMs": 8970,
+      "dtwMs": 9080,
+      "p": 0.843145
+    },
+    {
+      "text": ".",
+      "fromMs": 8970,
+      "toMs": 9100,
+      "dtwMs": 9080,
+      "p": 0.998506
+    }
+  ]
+}

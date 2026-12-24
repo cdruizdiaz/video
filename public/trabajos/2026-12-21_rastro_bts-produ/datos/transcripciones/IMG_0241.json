@@ -1,0 +1,117 @@
+{
+  "archivo": "IMG_0241.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3367,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        579,
+        3367
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 579,
+      "hastaMs": 3359,
+      "texto": "cpēc, cēc, cēc."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 599,
+      "toMs": 779,
+      "dtwMs": 3099,
+      "p": 0.998091
+    },
+    {
+      "text": "p",
+      "fromMs": 779,
+      "toMs": 969,
+      "dtwMs": 3179,
+      "p": 0.127355
+    },
+    {
+      "text": "ē",
+      "fromMs": 969,
+      "toMs": 1159,
+      "dtwMs": 3299,
+      "p": 0.967824
+    },
+    {
+      "text": "c",
+      "fromMs": 1159,
+      "toMs": 1349,
+      "dtwMs": 3299,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 1349,
+      "toMs": 1739,
+      "dtwMs": 3339,
+      "p": 0.907331
+    },
+    {
+      "text": " c",
+      "fromMs": 1739,
+      "toMs": 1939,
+      "dtwMs": 3339,
+      "p": 0.999569
+    },
+    {
+      "text": "ē",
+      "fromMs": 1939,
+      "toMs": 2129,
+      "dtwMs": 3339,
+      "p": 0.999954
+    },
+    {
+      "text": "c",
+      "fromMs": 2129,
+      "toMs": 2319,
+      "dtwMs": 3339,
+      "p": 0.946427
+    },
+    {
+      "text": ",",
+      "fromMs": 2319,
+      "toMs": 2709,
+      "dtwMs": 3339,
+      "p": 0.992532
+    },
+    {
+      "text": " c",
+      "fromMs": 2709,
+      "toMs": 2909,
+      "dtwMs": 3339,
+      "p": 0.999504
+    },
+    {
+      "text": "ē",
+      "fromMs": 2909,
+      "toMs": 3099,
+      "dtwMs": 3339,
+      "p": 1
+    },
+    {
+      "text": "c",
+      "fromMs": 3099,
+      "toMs": 3359,
+      "dtwMs": 3339,
+      "p": 0.999947
+    },
+    {
+      "text": ".",
+      "fromMs": 3359,
+      "toMs": 3359,
+      "dtwMs": 3339,
+      "p": 0.171495
+    }
+  ]
+}

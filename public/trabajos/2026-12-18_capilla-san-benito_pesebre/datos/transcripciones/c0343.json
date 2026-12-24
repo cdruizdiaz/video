@@ -1,0 +1,134 @@
+{
+  "archivo": "c0343.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7220,
+      "texto": "...que llano y salveza, secándose las lágrimas."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ...",
+      "fromMs": 0,
+      "toMs": 980,
+      "dtwMs": 140,
+      "p": 0.0883856
+    },
+    {
+      "text": "que",
+      "fromMs": 980,
+      "toMs": 1300,
+      "dtwMs": 140,
+      "p": 0.166329
+    },
+    {
+      "text": " ll",
+      "fromMs": 1300,
+      "toMs": 1510,
+      "dtwMs": 340,
+      "p": 0.336345
+    },
+    {
+      "text": "ano",
+      "fromMs": 1510,
+      "toMs": 1830,
+      "dtwMs": 700,
+      "p": 0.288462
+    },
+    {
+      "text": " y",
+      "fromMs": 1830,
+      "toMs": 1940,
+      "dtwMs": 1280,
+      "p": 0.886431
+    },
+    {
+      "text": " sal",
+      "fromMs": 1940,
+      "toMs": 2260,
+      "dtwMs": 1680,
+      "p": 0.217954
+    },
+    {
+      "text": "ve",
+      "fromMs": 2260,
+      "toMs": 2470,
+      "dtwMs": 2000,
+      "p": 0.605444
+    },
+    {
+      "text": "za",
+      "fromMs": 2470,
+      "toMs": 2740,
+      "dtwMs": 2740,
+      "p": 0.821791
+    },
+    {
+      "text": ",",
+      "fromMs": 2740,
+      "toMs": 2760,
+      "dtwMs": 2880,
+      "p": 0.64918
+    },
+    {
+      "text": " sec",
+      "fromMs": 2760,
+      "toMs": 3430,
+      "dtwMs": 4320,
+      "p": 0.679912
+    },
+    {
+      "text": "ánd",
+      "fromMs": 3430,
+      "toMs": 4090,
+      "dtwMs": 4620,
+      "p": 0.900337
+    },
+    {
+      "text": "ose",
+      "fromMs": 4170,
+      "toMs": 4750,
+      "dtwMs": 5300,
+      "p": 0.999047
+    },
+    {
+      "text": " las",
+      "fromMs": 4750,
+      "toMs": 5420,
+      "dtwMs": 6000,
+      "p": 0.99681
+    },
+    {
+      "text": " lá",
+      "fromMs": 5420,
+      "toMs": 5860,
+      "dtwMs": 6300,
+      "p": 0.239719
+    },
+    {
+      "text": "gr",
+      "fromMs": 5860,
+      "toMs": 6300,
+      "dtwMs": 6700,
+      "p": 0.62007
+    },
+    {
+      "text": "imas",
+      "fromMs": 6300,
+      "toMs": 7220,
+      "dtwMs": 7200,
+      "p": 0.992371
+    },
+    {
+      "text": ".",
+      "fromMs": 7220,
+      "toMs": 7220,
+      "dtwMs": 7200,
+      "p": 0.467609
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "archivo": "IMG_4193.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 10807,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1000,
+      "texto": "Gracias."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Gracias",
+      "fromMs": 0,
+      "toMs": 700,
+      "dtwMs": 360,
+      "p": 0.184492
+    },
+    {
+      "text": ".",
+      "fromMs": 700,
+      "toMs": 1000,
+      "dtwMs": 980,
+      "p": 0.92481
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "archivo": "c0355.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 28030,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2200,
+      "texto": "Oro, mirra e incienso."
+    },
+    {
+      "desdeMs": 3200,
+      "hastaMs": 7600,
+      "texto": "La estrella que habían visto del oriente iba delante de ellos,"
+    },
+    {
+      "desdeMs": 8260,
+      "hastaMs": 12300,
+      "texto": "hasta que por fin se detuvo sobre el lugar donde estaba el mundo."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " O",
+      "fromMs": 10,
+      "toMs": 100,
+      "dtwMs": 160,
+      "p": 0.651547
+    },
+    {
+      "text": "ro",
+      "fromMs": 100,
+      "toMs": 290,
+      "dtwMs": 380,
+      "p": 0.998675
+    },
+    {
+      "text": ",",
+      "fromMs": 290,
+      "toMs": 480,
+      "dtwMs": 880,
+      "p": 0.996864
+    },
+    {
+      "text": " mir",
+      "fromMs": 480,
+      "toMs": 780,
+      "dtwMs": 1100,
+      "p": 0.597616
+    },
+    {
+      "text": "ra",
+      "fromMs": 790,
+      "toMs": 970,
+      "dtwMs": 1280,
+      "p": 0.652482
+    },
+    {
+      "text": " e",
+      "fromMs": 970,
+      "toMs": 1070,
+      "dtwMs": 1580,
+      "p": 0.986353
+    },
+    {
+      "text": " in",
+      "fromMs": 1070,
+      "toMs": 1270,
+      "dtwMs": 1720,
+      "p": 0.985165
+    },
+    {
+      "text": "ci",
+      "fromMs": 1270,
+      "toMs": 1460,
+      "dtwMs": 1840,
+      "p": 0.998593
+    },
+    {
+      "text": "en",
+      "fromMs": 1460,
+      "toMs": 1650,
+      "dtwMs": 1960,
+      "p": 0.999355
+    },
+    {
+      "text": "so",
+      "fromMs": 1650,
+      "toMs": 1840,
+      "dtwMs": 2160,
+      "p": 0.999903
+    },
+    {
+      "text": ".",
+      "fromMs": 1840,
+      "toMs": 2200,
+      "dtwMs": 2580,
+      "p": 0.818947
+    },
+    {
+      "text": " La",
+      "fromMs": 3200,
+      "toMs": 3200,
+      "dtwMs": 3360,
+      "p": 0.999718
+    },
+    {
+      "text": " estre",
+      "fromMs": 3200,
+      "toMs": 3200,
+      "dtwMs": 3620,
+      "p": 0.999266
+    },
+    {
+      "text": "lla",
+      "fromMs": 3200,
+      "toMs": 3200,
+      "dtwMs": 3960,
+      "p": 0.999399
+    },
+    {
+      "text": " que",
+      "fromMs": 3210,
+      "toMs": 3460,
+      "dtwMs": 4240,
+      "p": 0.980234
+    },
+    {
+      "text": " habían",
+      "fromMs": 3460,
+      "toMs": 4050,
+      "dtwMs": 4480,
+      "p": 0.959325
+    },
+    {
+      "text": " visto",
+      "fromMs": 4050,
+      "toMs": 4540,
+      "dtwMs": 4800,
+      "p": 0.999788
+    },
+    {
+      "text": " del",
+      "fromMs": 4540,
+      "toMs": 4830,
+      "dtwMs": 4980,
+      "p": 0.47469
+    },
+    {
+      "text": " or",
+      "fromMs": 4830,
+      "toMs": 5020,
+      "dtwMs": 5200,
+      "p": 0.635182
+    },
+    {
+      "text": "iente",
+      "fromMs": 5020,
+      "toMs": 5550,
+      "dtwMs": 5560,
+      "p": 0.999916
+    },
+    {
+      "text": " iba",
+      "fromMs": 5550,
+      "toMs": 5890,
+      "dtwMs": 6480,
+      "p": 0.543376
+    },
+    {
+      "text": " del",
+      "fromMs": 5890,
+      "toMs": 6220,
+      "dtwMs": 6700,
+      "p": 0.975444
+    },
+    {
+      "text": "ante",
+      "fromMs": 6460,
+      "toMs": 6660,
+      "dtwMs": 6960,
+      "p": 0.999775
+    },
+    {
+      "text": " de",
+      "fromMs": 6660,
+      "toMs": 6880,
+      "dtwMs": 7120,
+      "p": 0.998934
+    },
+    {
+      "text": " ellos",
+      "fromMs": 6880,
+      "toMs": 7460,
+      "dtwMs": 7460,
+      "p": 0.997236
+    },
+    {
+      "text": ",",
+      "fromMs": 7460,
+      "toMs": 7600,
+      "dtwMs": 7920,
+      "p": 0.579661
+    },
+    {
+      "text": " hasta",
+      "fromMs": 8260,
+      "toMs": 8260,
+      "dtwMs": 8460,
+      "p": 0.99967
+    },
+    {
+      "text": " que",
+      "fromMs": 8270,
+      "toMs": 8270,
+      "dtwMs": 8600,
+      "p": 0.999992
+    },
+    {
+      "text": " por",
+      "fromMs": 8270,
+      "toMs": 8520,
+      "dtwMs": 8880,
+      "p": 0.999754
+    },
+    {
+      "text": " fin",
+      "fromMs": 8520,
+      "toMs": 8760,
+      "dtwMs": 9080,
+      "p": 0.999708
+    },
+    {
+      "text": " se",
+      "fromMs": 8760,
+      "toMs": 8940,
+      "dtwMs": 9240,
+      "p": 0.999962
+    },
+    {
+      "text": " det",
+      "fromMs": 8940,
+      "toMs": 9190,
+      "dtwMs": 9480,
+      "p": 0.999733
+    },
+    {
+      "text": "uvo",
+      "fromMs": 9190,
+      "toMs": 9440,
+      "dtwMs": 9780,
+      "p": 0.99996
+    },
+    {
+      "text": " sobre",
+      "fromMs": 9440,
+      "toMs": 9860,
+      "dtwMs": 10720,
+      "p": 0.999256
+    },
+    {
+      "text": " el",
+      "fromMs": 9860,
+      "toMs": 10030,
+      "dtwMs": 10860,
+      "p": 0.99858
+    },
+    {
+      "text": " lugar",
+      "fromMs": 10030,
+      "toMs": 10450,
+      "dtwMs": 11120,
+      "p": 0.999626
+    },
+    {
+      "text": " donde",
+      "fromMs": 10450,
+      "toMs": 10870,
+      "dtwMs": 11380,
+      "p": 0.997676
+    },
+    {
+      "text": " estaba",
+      "fromMs": 10870,
+      "toMs": 11380,
+      "dtwMs": 11780,
+      "p": 0.859771
+    },
+    {
+      "text": " el",
+      "fromMs": 11520,
+      "toMs": 11550,
+      "dtwMs": 11980,
+      "p": 0.937337
+    },
+    {
+      "text": " mundo",
+      "fromMs": 11560,
+      "toMs": 11970,
+      "dtwMs": 12260,
+      "p": 0.913924
+    },
+    {
+      "text": ".",
+      "fromMs": 11970,
+      "toMs": 12300,
+      "dtwMs": 12280,
+      "p": 0.999907
+    }
+  ]
+}

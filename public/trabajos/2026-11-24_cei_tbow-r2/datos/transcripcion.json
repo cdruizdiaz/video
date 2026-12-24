@@ -1,0 +1,809 @@
+{
+  "archivo": "r2_16k.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 73839,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2800,
+      "texto": "I think we are outgrowing this place"
+    },
+    {
+      "desdeMs": 2800,
+      "hastaMs": 4100,
+      "texto": "You think?"
+    },
+    {
+      "desdeMs": 4800,
+      "hastaMs": 9500,
+      "texto": "Ow! Stop! Stop! Move! There's no room!"
+    },
+    {
+      "desdeMs": 10500,
+      "hastaMs": 13500,
+      "texto": "Good news class! We're moving!"
+    },
+    {
+      "desdeMs": 13500,
+      "hastaMs": 15000,
+      "texto": "Really?"
+    },
+    {
+      "desdeMs": 16500,
+      "hastaMs": 19800,
+      "texto": "Ok, can anyone tell me what the new building should have?"
+    },
+    {
+      "desdeMs": 19800,
+      "hastaMs": 21300,
+      "texto": "Lots of rooms"
+    },
+    {
+      "desdeMs": 21300,
+      "hastaMs": 23300,
+      "texto": "And they should have unique names"
+    },
+    {
+      "desdeMs": 23300,
+      "hastaMs": 24800,
+      "texto": "And interacting screens"
+    },
+    {
+      "desdeMs": 24800,
+      "hastaMs": 26000,
+      "texto": "For movies"
+    },
+    {
+      "desdeMs": 26500,
+      "hastaMs": 28000,
+      "texto": "And learning too"
+    },
+    {
+      "desdeMs": 28000,
+      "hastaMs": 30500,
+      "texto": "Wait, can we have tablets too?"
+    },
+    {
+      "desdeMs": 30500,
+      "hastaMs": 32500,
+      "texto": "A chocolate fountain"
+    },
+    {
+      "desdeMs": 35500,
+      "hastaMs": 37000,
+      "texto": "We can make that happen"
+    },
+    {
+      "desdeMs": 37000,
+      "hastaMs": 38500,
+      "texto": "Except the chocolate fountain"
+    },
+    {
+      "desdeMs": 38500,
+      "hastaMs": 40500,
+      "texto": "That's wrong"
+    },
+    {
+      "desdeMs": 58000,
+      "hastaMs": 73840,
+      "texto": "Wow! They actually built it. You asked, we built it."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " I",
+      "fromMs": 20,
+      "toMs": 50,
+      "dtwMs": 240,
+      "p": 0.959065
+    },
+    {
+      "text": " think",
+      "fromMs": 110,
+      "toMs": 550,
+      "dtwMs": 520,
+      "p": 0.996576
+    },
+    {
+      "text": " we",
+      "fromMs": 550,
+      "toMs": 730,
+      "dtwMs": 720,
+      "p": 0.989566
+    },
+    {
+      "text": " are",
+      "fromMs": 730,
+      "toMs": 1010,
+      "dtwMs": 860,
+      "p": 0.919602
+    },
+    {
+      "text": " out",
+      "fromMs": 1010,
+      "toMs": 1290,
+      "dtwMs": 1100,
+      "p": 0.987558
+    },
+    {
+      "text": "gr",
+      "fromMs": 1290,
+      "toMs": 1470,
+      "dtwMs": 1300,
+      "p": 0.867206
+    },
+    {
+      "text": "owing",
+      "fromMs": 1470,
+      "toMs": 1820,
+      "dtwMs": 1500,
+      "p": 0.999235
+    },
+    {
+      "text": " this",
+      "fromMs": 1940,
+      "toMs": 2300,
+      "dtwMs": 1840,
+      "p": 0.962233
+    },
+    {
+      "text": " place",
+      "fromMs": 2300,
+      "toMs": 2630,
+      "dtwMs": 2320,
+      "p": 0.994925
+    },
+    {
+      "text": " You",
+      "fromMs": 2910,
+      "toMs": 3250,
+      "dtwMs": 3140,
+      "p": 0.821723
+    },
+    {
+      "text": " think",
+      "fromMs": 3250,
+      "toMs": 4000,
+      "dtwMs": 3580,
+      "p": 0.989253
+    },
+    {
+      "text": "?",
+      "fromMs": 4000,
+      "toMs": 4100,
+      "dtwMs": 4900,
+      "p": 0.873128
+    },
+    {
+      "text": " Ow",
+      "fromMs": 4910,
+      "toMs": 5500,
+      "dtwMs": 5120,
+      "p": 0.578479
+    },
+    {
+      "text": "!",
+      "fromMs": 5500,
+      "toMs": 5730,
+      "dtwMs": 5420,
+      "p": 0.617402
+    },
+    {
+      "text": " Stop",
+      "fromMs": 5730,
+      "toMs": 6050,
+      "dtwMs": 5880,
+      "p": 0.591265
+    },
+    {
+      "text": "!",
+      "fromMs": 6050,
+      "toMs": 6300,
+      "dtwMs": 6220,
+      "p": 0.675
+    },
+    {
+      "text": " Stop",
+      "fromMs": 6300,
+      "toMs": 6620,
+      "dtwMs": 6540,
+      "p": 0.920645
+    },
+    {
+      "text": "!",
+      "fromMs": 6740,
+      "toMs": 7000,
+      "dtwMs": 6940,
+      "p": 0.974723
+    },
+    {
+      "text": " Move",
+      "fromMs": 7000,
+      "toMs": 7310,
+      "dtwMs": 7340,
+      "p": 0.936809
+    },
+    {
+      "text": "!",
+      "fromMs": 7500,
+      "toMs": 7760,
+      "dtwMs": 7820,
+      "p": 0.978558
+    },
+    {
+      "text": " There",
+      "fromMs": 7830,
+      "toMs": 8400,
+      "dtwMs": 8320,
+      "p": 0.575514
+    },
+    {
+      "text": "'s",
+      "fromMs": 8400,
+      "toMs": 8560,
+      "dtwMs": 8400,
+      "p": 0.858056
+    },
+    {
+      "text": " no",
+      "fromMs": 8680,
+      "toMs": 8890,
+      "dtwMs": 8580,
+      "p": 0.987992
+    },
+    {
+      "text": " room",
+      "fromMs": 8890,
+      "toMs": 9400,
+      "dtwMs": 9080,
+      "p": 0.997552
+    },
+    {
+      "text": "!",
+      "fromMs": 9400,
+      "toMs": 9490,
+      "dtwMs": 10000,
+      "p": 0.715253
+    },
+    {
+      "text": " Good",
+      "fromMs": 10500,
+      "toMs": 10500,
+      "dtwMs": 10760,
+      "p": 0.993613
+    },
+    {
+      "text": " news",
+      "fromMs": 10520,
+      "toMs": 10680,
+      "dtwMs": 11080,
+      "p": 0.924805
+    },
+    {
+      "text": " class",
+      "fromMs": 10680,
+      "toMs": 11420,
+      "dtwMs": 11460,
+      "p": 0.516516
+    },
+    {
+      "text": "!",
+      "fromMs": 11420,
+      "toMs": 11860,
+      "dtwMs": 11660,
+      "p": 0.537578
+    },
+    {
+      "text": " We",
+      "fromMs": 11860,
+      "toMs": 12150,
+      "dtwMs": 11800,
+      "p": 0.990456
+    },
+    {
+      "text": "'re",
+      "fromMs": 12150,
+      "toMs": 12590,
+      "dtwMs": 11880,
+      "p": 0.893417
+    },
+    {
+      "text": " moving",
+      "fromMs": 12590,
+      "toMs": 13010,
+      "dtwMs": 12340,
+      "p": 0.988029
+    },
+    {
+      "text": "!",
+      "fromMs": 13500,
+      "toMs": 13500,
+      "dtwMs": 13560,
+      "p": 0.935483
+    },
+    {
+      "text": " Really",
+      "fromMs": 13610,
+      "toMs": 14500,
+      "dtwMs": 14100,
+      "p": 0.922799
+    },
+    {
+      "text": "?",
+      "fromMs": 14500,
+      "toMs": 15000,
+      "dtwMs": 14520,
+      "p": 0.779625
+    },
+    {
+      "text": " Ok",
+      "fromMs": 16500,
+      "toMs": 16500,
+      "dtwMs": 16820,
+      "p": 0.350416
+    },
+    {
+      "text": ",",
+      "fromMs": 16500,
+      "toMs": 16500,
+      "dtwMs": 17080,
+      "p": 0.681975
+    },
+    {
+      "text": " can",
+      "fromMs": 16500,
+      "toMs": 16500,
+      "dtwMs": 17280,
+      "p": 0.982658
+    },
+    {
+      "text": " anyone",
+      "fromMs": 16500,
+      "toMs": 16500,
+      "dtwMs": 17580,
+      "p": 0.967687
+    },
+    {
+      "text": " tell",
+      "fromMs": 16520,
+      "toMs": 16550,
+      "dtwMs": 17840,
+      "p": 0.994277
+    },
+    {
+      "text": " me",
+      "fromMs": 16610,
+      "toMs": 16800,
+      "dtwMs": 18040,
+      "p": 0.996187
+    },
+    {
+      "text": " what",
+      "fromMs": 16800,
+      "toMs": 17180,
+      "dtwMs": 18240,
+      "p": 0.986513
+    },
+    {
+      "text": " the",
+      "fromMs": 17180,
+      "toMs": 17460,
+      "dtwMs": 18360,
+      "p": 0.925533
+    },
+    {
+      "text": " new",
+      "fromMs": 17460,
+      "toMs": 17740,
+      "dtwMs": 18480,
+      "p": 0.990783
+    },
+    {
+      "text": " building",
+      "fromMs": 17740,
+      "toMs": 18500,
+      "dtwMs": 18780,
+      "p": 0.929966
+    },
+    {
+      "text": " should",
+      "fromMs": 18500,
+      "toMs": 19000,
+      "dtwMs": 19040,
+      "p": 0.995522
+    },
+    {
+      "text": " have",
+      "fromMs": 19090,
+      "toMs": 19480,
+      "dtwMs": 19440,
+      "p": 0.998942
+    },
+    {
+      "text": "?",
+      "fromMs": 19530,
+      "toMs": 19780,
+      "dtwMs": 19780,
+      "p": 0.974573
+    },
+    {
+      "text": " Lots",
+      "fromMs": 19910,
+      "toMs": 20340,
+      "dtwMs": 20100,
+      "p": 0.923386
+    },
+    {
+      "text": " of",
+      "fromMs": 20340,
+      "toMs": 20610,
+      "dtwMs": 20300,
+      "p": 0.995997
+    },
+    {
+      "text": " rooms",
+      "fromMs": 20610,
+      "toMs": 21300,
+      "dtwMs": 20700,
+      "p": 0.977642
+    },
+    {
+      "text": " And",
+      "fromMs": 21320,
+      "toMs": 21510,
+      "dtwMs": 21440,
+      "p": 0.856366
+    },
+    {
+      "text": " they",
+      "fromMs": 21510,
+      "toMs": 21790,
+      "dtwMs": 21600,
+      "p": 0.966011
+    },
+    {
+      "text": " should",
+      "fromMs": 21790,
+      "toMs": 22210,
+      "dtwMs": 21800,
+      "p": 0.989089
+    },
+    {
+      "text": " have",
+      "fromMs": 22210,
+      "toMs": 22490,
+      "dtwMs": 22200,
+      "p": 0.994641
+    },
+    {
+      "text": " unique",
+      "fromMs": 22490,
+      "toMs": 22910,
+      "dtwMs": 22540,
+      "p": 0.968573
+    },
+    {
+      "text": " names",
+      "fromMs": 22910,
+      "toMs": 23300,
+      "dtwMs": 23020,
+      "p": 0.998045
+    },
+    {
+      "text": " And",
+      "fromMs": 23320,
+      "toMs": 23510,
+      "dtwMs": 23640,
+      "p": 0.751666
+    },
+    {
+      "text": " interacting",
+      "fromMs": 23510,
+      "toMs": 24290,
+      "dtwMs": 23940,
+      "p": 0.148355
+    },
+    {
+      "text": " screens",
+      "fromMs": 24290,
+      "toMs": 24800,
+      "dtwMs": 24640,
+      "p": 0.947305
+    },
+    {
+      "text": " For",
+      "fromMs": 24820,
+      "toMs": 25200,
+      "dtwMs": 25060,
+      "p": 0.67675
+    },
+    {
+      "text": " movies",
+      "fromMs": 25200,
+      "toMs": 26000,
+      "dtwMs": 25620,
+      "p": 0.94709
+    },
+    {
+      "text": " And",
+      "fromMs": 26500,
+      "toMs": 26500,
+      "dtwMs": 26820,
+      "p": 0.938741
+    },
+    {
+      "text": " learning",
+      "fromMs": 26610,
+      "toMs": 27540,
+      "dtwMs": 27160,
+      "p": 0.976037
+    },
+    {
+      "text": " too",
+      "fromMs": 27570,
+      "toMs": 28000,
+      "dtwMs": 27540,
+      "p": 0.560836
+    },
+    {
+      "text": " Wait",
+      "fromMs": 28110,
+      "toMs": 28500,
+      "dtwMs": 28420,
+      "p": 0.97465
+    },
+    {
+      "text": ",",
+      "fromMs": 28500,
+      "toMs": 28640,
+      "dtwMs": 28760,
+      "p": 0.421772
+    },
+    {
+      "text": " can",
+      "fromMs": 28640,
+      "toMs": 28850,
+      "dtwMs": 28960,
+      "p": 0.986503
+    },
+    {
+      "text": " we",
+      "fromMs": 28850,
+      "toMs": 28990,
+      "dtwMs": 29080,
+      "p": 0.791619
+    },
+    {
+      "text": " have",
+      "fromMs": 28990,
+      "toMs": 29270,
+      "dtwMs": 29260,
+      "p": 0.989967
+    },
+    {
+      "text": " tablets",
+      "fromMs": 29270,
+      "toMs": 29740,
+      "dtwMs": 29600,
+      "p": 0.907941
+    },
+    {
+      "text": " too",
+      "fromMs": 29750,
+      "toMs": 30000,
+      "dtwMs": 29980,
+      "p": 0.957918
+    },
+    {
+      "text": "?",
+      "fromMs": 30000,
+      "toMs": 30470,
+      "dtwMs": 30560,
+      "p": 0.976877
+    },
+    {
+      "text": " A",
+      "fromMs": 30520,
+      "toMs": 30550,
+      "dtwMs": 31380,
+      "p": 0.723824
+    },
+    {
+      "text": " chocolate",
+      "fromMs": 30610,
+      "toMs": 31590,
+      "dtwMs": 31620,
+      "p": 0.780998
+    },
+    {
+      "text": " fountain",
+      "fromMs": 31590,
+      "toMs": 32500,
+      "dtwMs": 31960,
+      "p": 0.986277
+    },
+    {
+      "text": " We",
+      "fromMs": 35500,
+      "toMs": 35500,
+      "dtwMs": 35560,
+      "p": 0.970134
+    },
+    {
+      "text": " can",
+      "fromMs": 35500,
+      "toMs": 35500,
+      "dtwMs": 35740,
+      "p": 0.89018
+    },
+    {
+      "text": " make",
+      "fromMs": 35500,
+      "toMs": 35500,
+      "dtwMs": 36040,
+      "p": 0.993187
+    },
+    {
+      "text": " that",
+      "fromMs": 35520,
+      "toMs": 35560,
+      "dtwMs": 36260,
+      "p": 0.995773
+    },
+    {
+      "text": " happen",
+      "fromMs": 35610,
+      "toMs": 37000,
+      "dtwMs": 36840,
+      "p": 0.996652
+    },
+    {
+      "text": " Except",
+      "fromMs": 37020,
+      "toMs": 37340,
+      "dtwMs": 37460,
+      "p": 0.895072
+    },
+    {
+      "text": " the",
+      "fromMs": 37340,
+      "toMs": 37510,
+      "dtwMs": 37680,
+      "p": 0.664349
+    },
+    {
+      "text": " chocolate",
+      "fromMs": 37510,
+      "toMs": 38020,
+      "dtwMs": 37960,
+      "p": 0.989359
+    },
+    {
+      "text": " fountain",
+      "fromMs": 38020,
+      "toMs": 38500,
+      "dtwMs": 38360,
+      "p": 0.994877
+    },
+    {
+      "text": " That",
+      "fromMs": 38610,
+      "toMs": 39220,
+      "dtwMs": 38680,
+      "p": 0.823076
+    },
+    {
+      "text": "'s",
+      "fromMs": 39220,
+      "toMs": 39570,
+      "dtwMs": 38880,
+      "p": 0.737053
+    },
+    {
+      "text": " wrong",
+      "fromMs": 39580,
+      "toMs": 40500,
+      "dtwMs": 39040,
+      "p": 0.378157
+    },
+    {
+      "text": " Wow",
+      "fromMs": 58110,
+      "toMs": 60470,
+      "dtwMs": 63240,
+      "p": 0.779877
+    },
+    {
+      "text": "!",
+      "fromMs": 60480,
+      "toMs": 63000,
+      "dtwMs": 63860,
+      "p": 0.42243
+    },
+    {
+      "text": " They",
+      "fromMs": 63000,
+      "toMs": 63390,
+      "dtwMs": 64040,
+      "p": 0.984395
+    },
+    {
+      "text": " actually",
+      "fromMs": 63400,
+      "toMs": 64190,
+      "dtwMs": 64480,
+      "p": 0.999981
+    },
+    {
+      "text": " built",
+      "fromMs": 64190,
+      "toMs": 64690,
+      "dtwMs": 64860,
+      "p": 0.714485
+    },
+    {
+      "text": " it",
+      "fromMs": 64690,
+      "toMs": 64860,
+      "dtwMs": 65160,
+      "p": 0.999941
+    },
+    {
+      "text": ".",
+      "fromMs": 65020,
+      "toMs": 65200,
+      "dtwMs": 65600,
+      "p": 0.416611
+    },
+    {
+      "text": " You",
+      "fromMs": 65200,
+      "toMs": 66370,
+      "dtwMs": 66440,
+      "p": 0.609101
+    },
+    {
+      "text": " asked",
+      "fromMs": 66370,
+      "toMs": 68330,
+      "dtwMs": 66960,
+      "p": 0.691704
+    },
+    {
+      "text": ",",
+      "fromMs": 68410,
+      "toMs": 69110,
+      "dtwMs": 67200,
+      "p": 0.347416
+    },
+    {
+      "text": " we",
+      "fromMs": 69110,
+      "toMs": 69890,
+      "dtwMs": 67480,
+      "p": 0.995794
+    },
+    {
+      "text": " built",
+      "fromMs": 69890,
+      "toMs": 71850,
+      "dtwMs": 67740,
+      "p": 0.996614
+    },
+    {
+      "text": " it",
+      "fromMs": 71850,
+      "toMs": 72630,
+      "dtwMs": 68080,
+      "p": 0.999992
+    },
+    {
+      "text": ".",
+      "fromMs": 72630,
+      "toMs": 73840,
+      "dtwMs": 68900,
+      "p": 0.82782
+    }
+  ]
+}

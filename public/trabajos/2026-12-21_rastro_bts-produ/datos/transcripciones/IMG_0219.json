@@ -1,0 +1,71 @@
+{
+  "archivo": "IMG_0219.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 2917,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2920,
+      "texto": "hoy produccion para rastro"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " hoy",
+      "fromMs": 0,
+      "toMs": 350,
+      "dtwMs": 1180,
+      "p": 0.280127
+    },
+    {
+      "text": " produ",
+      "fromMs": 600,
+      "toMs": 790,
+      "dtwMs": 1540,
+      "p": 0.171642
+    },
+    {
+      "text": "cc",
+      "fromMs": 1030,
+      "toMs": 1230,
+      "dtwMs": 1660,
+      "p": 0.889236
+    },
+    {
+      "text": "ion",
+      "fromMs": 1290,
+      "toMs": 1590,
+      "dtwMs": 1720,
+      "p": 0.879456
+    },
+    {
+      "text": " para",
+      "fromMs": 1660,
+      "toMs": 2140,
+      "dtwMs": 1880,
+      "p": 0.943039
+    },
+    {
+      "text": " r",
+      "fromMs": 2140,
+      "toMs": 2260,
+      "dtwMs": 2020,
+      "p": 0.749562
+    },
+    {
+      "text": "ast",
+      "fromMs": 2260,
+      "toMs": 2640,
+      "dtwMs": 2140,
+      "p": 0.991448
+    },
+    {
+      "text": "ro",
+      "fromMs": 2640,
+      "toMs": 2910,
+      "dtwMs": 2220,
+      "p": 0.924369
+    }
+  ]
+}

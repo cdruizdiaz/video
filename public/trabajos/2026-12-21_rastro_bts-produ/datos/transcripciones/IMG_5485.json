@@ -1,0 +1,64 @@
+{
+  "archivo": "IMG_5485.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7002,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 7000,
+      "texto": "estamos todas listas menos paula"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " estamos",
+      "fromMs": 240,
+      "toMs": 460,
+      "dtwMs": 380,
+      "p": 0.246761
+    },
+    {
+      "text": " todas",
+      "fromMs": 530,
+      "toMs": 810,
+      "dtwMs": 600,
+      "p": 0.73595
+    },
+    {
+      "text": " list",
+      "fromMs": 960,
+      "toMs": 1190,
+      "dtwMs": 920,
+      "p": 0.990133
+    },
+    {
+      "text": "as",
+      "fromMs": 1190,
+      "toMs": 1290,
+      "dtwMs": 1200,
+      "p": 0.994127
+    },
+    {
+      "text": " menos",
+      "fromMs": 1430,
+      "toMs": 4170,
+      "dtwMs": 1820,
+      "p": 0.518982
+    },
+    {
+      "text": " pa",
+      "fromMs": 4170,
+      "toMs": 5310,
+      "dtwMs": 2260,
+      "p": 0.634575
+    },
+    {
+      "text": "ula",
+      "fromMs": 5310,
+      "toMs": 7000,
+      "dtwMs": 2460,
+      "p": 0.897915
+    }
+  ]
+}

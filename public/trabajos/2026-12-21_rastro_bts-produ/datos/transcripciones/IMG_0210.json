@@ -1,0 +1,186 @@
+{
+  "archivo": "IMG_0210.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9662,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        4399
+      ],
+      [
+        5031,
+        7180
+      ],
+      [
+        7793,
+        9662
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5053,
+      "texto": "listo, va, va, hoy tenemos día de producción para rastro, vamos"
+    },
+    {
+      "desdeMs": 5053,
+      "hastaMs": 9662,
+      "texto": "a grabar"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " list",
+      "fromMs": 130,
+      "toMs": 400,
+      "dtwMs": 300,
+      "p": 0.140705
+    },
+    {
+      "text": "o",
+      "fromMs": 400,
+      "toMs": 500,
+      "dtwMs": 380,
+      "p": 0.938168
+    },
+    {
+      "text": ",",
+      "fromMs": 500,
+      "toMs": 580,
+      "dtwMs": 700,
+      "p": 0.299911
+    },
+    {
+      "text": " va",
+      "fromMs": 830,
+      "toMs": 900,
+      "dtwMs": 700,
+      "p": 0.64153
+    },
+    {
+      "text": ",",
+      "fromMs": 900,
+      "toMs": 950,
+      "dtwMs": 700,
+      "p": 0.474514
+    },
+    {
+      "text": " va",
+      "fromMs": 1070,
+      "toMs": 1260,
+      "dtwMs": 1260,
+      "p": 0.557164
+    },
+    {
+      "text": ",",
+      "fromMs": 1260,
+      "toMs": 1450,
+      "dtwMs": 1260,
+      "p": 0.29866
+    },
+    {
+      "text": " hoy",
+      "fromMs": 1630,
+      "toMs": 1760,
+      "dtwMs": 1760,
+      "p": 0.712875
+    },
+    {
+      "text": " tenemos",
+      "fromMs": 1880,
+      "toMs": 2090,
+      "dtwMs": 2060,
+      "p": 0.910415
+    },
+    {
+      "text": " día",
+      "fromMs": 2090,
+      "toMs": 2230,
+      "dtwMs": 2260,
+      "p": 0.73072
+    },
+    {
+      "text": " de",
+      "fromMs": 2230,
+      "toMs": 2320,
+      "dtwMs": 2380,
+      "p": 0.986283
+    },
+    {
+      "text": " producción",
+      "fromMs": 2320,
+      "toMs": 2800,
+      "dtwMs": 2720,
+      "p": 0.902796
+    },
+    {
+      "text": " para",
+      "fromMs": 2800,
+      "toMs": 3000,
+      "dtwMs": 2960,
+      "p": 0.945593
+    },
+    {
+      "text": " r",
+      "fromMs": 3000,
+      "toMs": 3050,
+      "dtwMs": 3100,
+      "p": 0.722618
+    },
+    {
+      "text": "ast",
+      "fromMs": 3050,
+      "toMs": 3140,
+      "dtwMs": 3220,
+      "p": 0.987916
+    },
+    {
+      "text": "ro",
+      "fromMs": 3220,
+      "toMs": 3310,
+      "dtwMs": 3320,
+      "p": 0.729763
+    },
+    {
+      "text": ",",
+      "fromMs": 3420,
+      "toMs": 3610,
+      "dtwMs": 3420,
+      "p": 0.601387
+    },
+    {
+      "text": " vamos",
+      "fromMs": 3690,
+      "toMs": 5053,
+      "dtwMs": 3640,
+      "p": 0.894681
+    },
+    {
+      "text": " a",
+      "fromMs": 5183,
+      "toMs": 5623,
+      "dtwMs": 6993,
+      "p": 0.240004
+    },
+    {
+      "text": " grab",
+      "fromMs": 5903,
+      "toMs": 8416,
+      "dtwMs": 9446,
+      "p": 0.985745
+    },
+    {
+      "text": "ar",
+      "fromMs": 8416,
+      "toMs": 9636,
+      "dtwMs": 9606,
+      "p": 0.981783
+    }
+  ]
+}

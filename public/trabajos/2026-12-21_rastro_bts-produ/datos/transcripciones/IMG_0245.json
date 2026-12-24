@@ -1,0 +1,50 @@
+{
+  "archivo": "IMG_0245.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 1332,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1340,
+      "texto": "para que vuelva."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " para",
+      "fromMs": 180,
+      "toMs": 410,
+      "dtwMs": 300,
+      "p": 0.562288
+    },
+    {
+      "text": " que",
+      "fromMs": 410,
+      "toMs": 710,
+      "dtwMs": 600,
+      "p": 0.886717
+    },
+    {
+      "text": " vuel",
+      "fromMs": 710,
+      "toMs": 1110,
+      "dtwMs": 760,
+      "p": 0.963892
+    },
+    {
+      "text": "va",
+      "fromMs": 1110,
+      "toMs": 1300,
+      "dtwMs": 880,
+      "p": 0.82633
+    },
+    {
+      "text": ".",
+      "fromMs": 1330,
+      "toMs": 1330,
+      "dtwMs": 1100,
+      "p": 0.765772
+    }
+  ]
+}

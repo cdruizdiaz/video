@@ -1,0 +1,90 @@
+{
+  "archivo": "IMG_0247.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9068,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        3184,
+        5247
+      ],
+      [
+        6682,
+        7212
+      ],
+      [
+        8132,
+        9068
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 3184,
+      "hastaMs": 9068,
+      "texto": "nada, va a hacer muy genial."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " nada",
+      "fromMs": 3184,
+      "toMs": 3544,
+      "dtwMs": 3904,
+      "p": 0.110358
+    },
+    {
+      "text": ",",
+      "fromMs": 3544,
+      "toMs": 3604,
+      "dtwMs": 3984,
+      "p": 0.797272
+    },
+    {
+      "text": " va",
+      "fromMs": 3794,
+      "toMs": 3904,
+      "dtwMs": 4084,
+      "p": 0.386308
+    },
+    {
+      "text": " a",
+      "fromMs": 3904,
+      "toMs": 3994,
+      "dtwMs": 4104,
+      "p": 0.818361
+    },
+    {
+      "text": " hacer",
+      "fromMs": 3994,
+      "toMs": 4434,
+      "dtwMs": 4144,
+      "p": 0.324117
+    },
+    {
+      "text": " muy",
+      "fromMs": 4444,
+      "toMs": 4714,
+      "dtwMs": 4704,
+      "p": 0.880197
+    },
+    {
+      "text": " genial",
+      "fromMs": 4714,
+      "toMs": 5064,
+      "dtwMs": 4884,
+      "p": 0.760309
+    },
+    {
+      "text": ".",
+      "fromMs": 6682,
+      "toMs": 9060,
+      "dtwMs": 5244,
+      "p": 0.542634
+    }
+  ]
+}

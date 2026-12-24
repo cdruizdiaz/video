@@ -1,0 +1,246 @@
+{
+  "archivo": "c0364.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 11015,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 10600,
+      "texto": "Y siempre junto a María y José, nunca tiene que faltar en nuestra vida el deseo de nuestro corazón, la Virgen y el glorioso San José."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Y",
+      "fromMs": 10,
+      "toMs": 120,
+      "dtwMs": 1040,
+      "p": 0.238265
+    },
+    {
+      "text": " siempre",
+      "fromMs": 120,
+      "toMs": 950,
+      "dtwMs": 1440,
+      "p": 0.993102
+    },
+    {
+      "text": " junto",
+      "fromMs": 980,
+      "toMs": 1560,
+      "dtwMs": 1820,
+      "p": 0.955436
+    },
+    {
+      "text": " a",
+      "fromMs": 1560,
+      "toMs": 1680,
+      "dtwMs": 1980,
+      "p": 0.977836
+    },
+    {
+      "text": " María",
+      "fromMs": 1680,
+      "toMs": 2300,
+      "dtwMs": 2280,
+      "p": 0.995442
+    },
+    {
+      "text": " y",
+      "fromMs": 2300,
+      "toMs": 2490,
+      "dtwMs": 2900,
+      "p": 0.986863
+    },
+    {
+      "text": " José",
+      "fromMs": 2490,
+      "toMs": 3260,
+      "dtwMs": 3260,
+      "p": 0.989953
+    },
+    {
+      "text": ",",
+      "fromMs": 3260,
+      "toMs": 3280,
+      "dtwMs": 3480,
+      "p": 0.256918
+    },
+    {
+      "text": " nunca",
+      "fromMs": 3280,
+      "toMs": 3700,
+      "dtwMs": 4500,
+      "p": 0.879876
+    },
+    {
+      "text": " tiene",
+      "fromMs": 3700,
+      "toMs": 4120,
+      "dtwMs": 4800,
+      "p": 0.695821
+    },
+    {
+      "text": " que",
+      "fromMs": 4120,
+      "toMs": 4370,
+      "dtwMs": 4920,
+      "p": 0.999306
+    },
+    {
+      "text": " falt",
+      "fromMs": 4370,
+      "toMs": 4700,
+      "dtwMs": 5200,
+      "p": 0.76922
+    },
+    {
+      "text": "ar",
+      "fromMs": 4700,
+      "toMs": 4860,
+      "dtwMs": 5320,
+      "p": 0.998631
+    },
+    {
+      "text": " en",
+      "fromMs": 4860,
+      "toMs": 5020,
+      "dtwMs": 5440,
+      "p": 0.845404
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 5020,
+      "toMs": 5600,
+      "dtwMs": 5680,
+      "p": 0.996356
+    },
+    {
+      "text": " vida",
+      "fromMs": 5610,
+      "toMs": 5980,
+      "dtwMs": 5960,
+      "p": 0.99878
+    },
+    {
+      "text": " el",
+      "fromMs": 5980,
+      "toMs": 6090,
+      "dtwMs": 6180,
+      "p": 0.723576
+    },
+    {
+      "text": " dese",
+      "fromMs": 6090,
+      "toMs": 6310,
+      "dtwMs": 6420,
+      "p": 0.272462
+    },
+    {
+      "text": "o",
+      "fromMs": 6310,
+      "toMs": 6360,
+      "dtwMs": 6540,
+      "p": 0.986581
+    },
+    {
+      "text": " de",
+      "fromMs": 6360,
+      "toMs": 6470,
+      "dtwMs": 6640,
+      "p": 0.842316
+    },
+    {
+      "text": " nuestro",
+      "fromMs": 6470,
+      "toMs": 6880,
+      "dtwMs": 6840,
+      "p": 0.996293
+    },
+    {
+      "text": " corazón",
+      "fromMs": 6880,
+      "toMs": 7460,
+      "dtwMs": 7380,
+      "p": 0.979159
+    },
+    {
+      "text": ",",
+      "fromMs": 7460,
+      "toMs": 7660,
+      "dtwMs": 8180,
+      "p": 0.843303
+    },
+    {
+      "text": " la",
+      "fromMs": 7660,
+      "toMs": 7860,
+      "dtwMs": 8480,
+      "p": 0.778768
+    },
+    {
+      "text": " Vir",
+      "fromMs": 7860,
+      "toMs": 8160,
+      "dtwMs": 8740,
+      "p": 0.99328
+    },
+    {
+      "text": "gen",
+      "fromMs": 8160,
+      "toMs": 8460,
+      "dtwMs": 9020,
+      "p": 0.999918
+    },
+    {
+      "text": " y",
+      "fromMs": 8460,
+      "toMs": 8560,
+      "dtwMs": 9380,
+      "p": 0.998426
+    },
+    {
+      "text": " el",
+      "fromMs": 8560,
+      "toMs": 8760,
+      "dtwMs": 9500,
+      "p": 0.999542
+    },
+    {
+      "text": " glor",
+      "fromMs": 8760,
+      "toMs": 9160,
+      "dtwMs": 9680,
+      "p": 0.808681
+    },
+    {
+      "text": "ioso",
+      "fromMs": 9160,
+      "toMs": 9560,
+      "dtwMs": 9920,
+      "p": 0.997385
+    },
+    {
+      "text": " San",
+      "fromMs": 9560,
+      "toMs": 9860,
+      "dtwMs": 10240,
+      "p": 0.692189
+    },
+    {
+      "text": " José",
+      "fromMs": 9860,
+      "toMs": 10260,
+      "dtwMs": 10580,
+      "p": 0.992981
+    },
+    {
+      "text": ".",
+      "fromMs": 10260,
+      "toMs": 10600,
+      "dtwMs": 10580,
+      "p": 0.962425
+    }
+  ]
+}

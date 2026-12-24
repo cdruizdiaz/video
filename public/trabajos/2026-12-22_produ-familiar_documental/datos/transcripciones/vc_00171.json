@@ -1,0 +1,312 @@
+{
+  "archivo": "vc_00171.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 12544,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 260,
+      "texto": "¿Qué estás pasando?"
+    },
+    {
+      "desdeMs": 740,
+      "hastaMs": 1060,
+      "texto": "Bien."
+    },
+    {
+      "desdeMs": 1420,
+      "hastaMs": 1840,
+      "texto": "¿Muy bien?"
+    },
+    {
+      "desdeMs": 4000,
+      "hastaMs": 4600,
+      "texto": "Y..."
+    },
+    {
+      "desdeMs": 4600,
+      "hastaMs": 5760,
+      "texto": "¿Tenías calor afuera?"
+    },
+    {
+      "desdeMs": 7200,
+      "hastaMs": 7880,
+      "texto": "No."
+    },
+    {
+      "desdeMs": 8220,
+      "hastaMs": 8420,
+      "texto": "¿No?"
+    },
+    {
+      "desdeMs": 8620,
+      "hastaMs": 8980,
+      "texto": "No."
+    },
+    {
+      "desdeMs": 9000,
+      "hastaMs": 9440,
+      "texto": "Muy bien."
+    },
+    {
+      "desdeMs": 10360,
+      "hastaMs": 10680,
+      "texto": "Choque."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 10,
+      "toMs": 10,
+      "dtwMs": 100,
+      "p": 0.265489
+    },
+    {
+      "text": "Qué",
+      "fromMs": 10,
+      "toMs": 50,
+      "dtwMs": 100,
+      "p": 0.673609
+    },
+    {
+      "text": " estás",
+      "fromMs": 50,
+      "toMs": 110,
+      "dtwMs": 100,
+      "p": 0.217362
+    },
+    {
+      "text": " pasando",
+      "fromMs": 110,
+      "toMs": 200,
+      "dtwMs": 280,
+      "p": 0.980256
+    },
+    {
+      "text": "?",
+      "fromMs": 200,
+      "toMs": 260,
+      "dtwMs": 580,
+      "p": 0.996506
+    },
+    {
+      "text": " Bien",
+      "fromMs": 740,
+      "toMs": 740,
+      "dtwMs": 1000,
+      "p": 0.945096
+    },
+    {
+      "text": ".",
+      "fromMs": 750,
+      "toMs": 1060,
+      "dtwMs": 1340,
+      "p": 0.616573
+    },
+    {
+      "text": " ¿",
+      "fromMs": 1420,
+      "toMs": 1420,
+      "dtwMs": 1500,
+      "p": 0.543074
+    },
+    {
+      "text": "M",
+      "fromMs": 1420,
+      "toMs": 1420,
+      "dtwMs": 1560,
+      "p": 0.994429
+    },
+    {
+      "text": "uy",
+      "fromMs": 1420,
+      "toMs": 1420,
+      "dtwMs": 1600,
+      "p": 0.998892
+    },
+    {
+      "text": " bien",
+      "fromMs": 1440,
+      "toMs": 1620,
+      "dtwMs": 1820,
+      "p": 0.999962
+    },
+    {
+      "text": "?",
+      "fromMs": 1620,
+      "toMs": 1840,
+      "dtwMs": 1980,
+      "p": 0.999939
+    },
+    {
+      "text": " Y",
+      "fromMs": 4000,
+      "toMs": 4000,
+      "dtwMs": 3220,
+      "p": 0.618336
+    },
+    {
+      "text": "...",
+      "fromMs": 4010,
+      "toMs": 4580,
+      "dtwMs": 3600,
+      "p": 0.993191
+    },
+    {
+      "text": " ¿",
+      "fromMs": 4610,
+      "toMs": 4650,
+      "dtwMs": 4880,
+      "p": 0.997969
+    },
+    {
+      "text": "T",
+      "fromMs": 4650,
+      "toMs": 4700,
+      "dtwMs": 4980,
+      "p": 0.986596
+    },
+    {
+      "text": "en",
+      "fromMs": 4700,
+      "toMs": 4810,
+      "dtwMs": 5080,
+      "p": 0.996757
+    },
+    {
+      "text": "ías",
+      "fromMs": 4810,
+      "toMs": 4970,
+      "dtwMs": 5180,
+      "p": 0.995192
+    },
+    {
+      "text": " calor",
+      "fromMs": 4970,
+      "toMs": 5200,
+      "dtwMs": 5420,
+      "p": 0.999754
+    },
+    {
+      "text": " af",
+      "fromMs": 5230,
+      "toMs": 5350,
+      "dtwMs": 5640,
+      "p": 0.999527
+    },
+    {
+      "text": "u",
+      "fromMs": 5350,
+      "toMs": 5400,
+      "dtwMs": 5680,
+      "p": 0.999952
+    },
+    {
+      "text": "era",
+      "fromMs": 5400,
+      "toMs": 5560,
+      "dtwMs": 5780,
+      "p": 0.999916
+    },
+    {
+      "text": "?",
+      "fromMs": 5560,
+      "toMs": 5750,
+      "dtwMs": 6120,
+      "p": 0.999975
+    },
+    {
+      "text": " No",
+      "fromMs": 7200,
+      "toMs": 7200,
+      "dtwMs": 7860,
+      "p": 0.986284
+    },
+    {
+      "text": ".",
+      "fromMs": 7210,
+      "toMs": 7860,
+      "dtwMs": 8180,
+      "p": 0.995761
+    },
+    {
+      "text": " ¿",
+      "fromMs": 8220,
+      "toMs": 8220,
+      "dtwMs": 8260,
+      "p": 0.979522
+    },
+    {
+      "text": "No",
+      "fromMs": 8220,
+      "toMs": 8220,
+      "dtwMs": 8420,
+      "p": 0.999184
+    },
+    {
+      "text": "?",
+      "fromMs": 8240,
+      "toMs": 8420,
+      "dtwMs": 8600,
+      "p": 0.999977
+    },
+    {
+      "text": " No",
+      "fromMs": 8630,
+      "toMs": 8640,
+      "dtwMs": 8940,
+      "p": 0.98487
+    },
+    {
+      "text": ".",
+      "fromMs": 8640,
+      "toMs": 8980,
+      "dtwMs": 9020,
+      "p": 0.998791
+    },
+    {
+      "text": " Muy",
+      "fromMs": 9010,
+      "toMs": 9110,
+      "dtwMs": 9200,
+      "p": 0.986502
+    },
+    {
+      "text": " bien",
+      "fromMs": 9110,
+      "toMs": 9290,
+      "dtwMs": 9400,
+      "p": 0.999945
+    },
+    {
+      "text": ".",
+      "fromMs": 9290,
+      "toMs": 9440,
+      "dtwMs": 10260,
+      "p": 0.989096
+    },
+    {
+      "text": " Cho",
+      "fromMs": 10360,
+      "toMs": 10360,
+      "dtwMs": 10520,
+      "p": 0.847663
+    },
+    {
+      "text": "que",
+      "fromMs": 10360,
+      "toMs": 10360,
+      "dtwMs": 10660,
+      "p": 0.940282
+    },
+    {
+      "text": ".",
+      "fromMs": 10370,
+      "toMs": 10680,
+      "dtwMs": 10660,
+      "p": 0.999897
+    }
+  ]
+}

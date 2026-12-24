@@ -1,0 +1,139 @@
+{
+  "archivo": "c0349.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 31535,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1780,
+      "texto": "y claramente en el reserva."
+    },
+    {
+      "desdeMs": 30000,
+      "hastaMs": 31380,
+      "texto": "¡Suscríbete al canal!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " y",
+      "fromMs": 0,
+      "toMs": 70,
+      "dtwMs": 80,
+      "p": 0.0923542
+    },
+    {
+      "text": " clar",
+      "fromMs": 70,
+      "toMs": 350,
+      "dtwMs": 100,
+      "p": 0.298632
+    },
+    {
+      "text": "amente",
+      "fromMs": 350,
+      "toMs": 770,
+      "dtwMs": 560,
+      "p": 0.999968
+    },
+    {
+      "text": " en",
+      "fromMs": 770,
+      "toMs": 910,
+      "dtwMs": 1020,
+      "p": 0.972311
+    },
+    {
+      "text": " el",
+      "fromMs": 910,
+      "toMs": 1050,
+      "dtwMs": 1180,
+      "p": 0.968169
+    },
+    {
+      "text": " reserv",
+      "fromMs": 1050,
+      "toMs": 1470,
+      "dtwMs": 1540,
+      "p": 0.403494
+    },
+    {
+      "text": "a",
+      "fromMs": 1470,
+      "toMs": 1540,
+      "dtwMs": 1760,
+      "p": 0.968437
+    },
+    {
+      "text": ".",
+      "fromMs": 1540,
+      "toMs": 1780,
+      "dtwMs": 1760,
+      "p": 0.846239
+    },
+    {
+      "text": " ¡",
+      "fromMs": 30000,
+      "toMs": 30060,
+      "dtwMs": 30900,
+      "p": 0.319921
+    },
+    {
+      "text": "S",
+      "fromMs": 30060,
+      "toMs": 30120,
+      "dtwMs": 30900,
+      "p": 0.0573425
+    },
+    {
+      "text": "us",
+      "fromMs": 30120,
+      "toMs": 30250,
+      "dtwMs": 31080,
+      "p": 0.638546
+    },
+    {
+      "text": "cr",
+      "fromMs": 30250,
+      "toMs": 30380,
+      "dtwMs": 31260,
+      "p": 0.992854
+    },
+    {
+      "text": "íb",
+      "fromMs": 30380,
+      "toMs": 30510,
+      "dtwMs": 31260,
+      "p": 0.994641
+    },
+    {
+      "text": "ete",
+      "fromMs": 30510,
+      "toMs": 30700,
+      "dtwMs": 31260,
+      "p": 0.998299
+    },
+    {
+      "text": " al",
+      "fromMs": 30700,
+      "toMs": 30830,
+      "dtwMs": 31260,
+      "p": 0.622894
+    },
+    {
+      "text": " canal",
+      "fromMs": 30830,
+      "toMs": 31150,
+      "dtwMs": 31260,
+      "p": 0.996273
+    },
+    {
+      "text": "!",
+      "fromMs": 31150,
+      "toMs": 31380,
+      "dtwMs": 31260,
+      "p": 0.986147
+    }
+  ]
+}

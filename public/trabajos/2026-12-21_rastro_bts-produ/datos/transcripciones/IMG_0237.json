@@ -1,0 +1,79 @@
+{
+  "archivo": "IMG_0237.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3600,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        2596
+      ],
+      [
+        3309,
+        3600
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3593,
+      "texto": "Paola, this is you."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Pa",
+      "fromMs": 0,
+      "toMs": 530,
+      "dtwMs": 800,
+      "p": 0.212257
+    },
+    {
+      "text": "ola",
+      "fromMs": 530,
+      "toMs": 1300,
+      "dtwMs": 940,
+      "p": 0.972239
+    },
+    {
+      "text": ",",
+      "fromMs": 1520,
+      "toMs": 1670,
+      "dtwMs": 1980,
+      "p": 0.689721
+    },
+    {
+      "text": " this",
+      "fromMs": 1670,
+      "toMs": 2330,
+      "dtwMs": 2020,
+      "p": 0.425057
+    },
+    {
+      "text": " is",
+      "fromMs": 2330,
+      "toMs": 2550,
+      "dtwMs": 2140,
+      "p": 0.931681
+    },
+    {
+      "text": " you",
+      "fromMs": 3309,
+      "toMs": 3593,
+      "dtwMs": 2320,
+      "p": 0.928553
+    },
+    {
+      "text": ".",
+      "fromMs": 3593,
+      "toMs": 3593,
+      "dtwMs": 2540,
+      "p": 0.639929
+    }
+  ]
+}

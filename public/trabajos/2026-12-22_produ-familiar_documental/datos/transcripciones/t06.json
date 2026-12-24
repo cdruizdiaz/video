@@ -1,0 +1,621 @@
+{
+  "archivo": "t06.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 35799,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6100,
+      "texto": "Leo"
+    },
+    {
+      "desdeMs": 6100,
+      "hastaMs": 9280,
+      "texto": "El legado, banda sonora"
+    },
+    {
+      "desdeMs": 9280,
+      "hastaMs": 11420,
+      "texto": "¿Qué frase, refrán, enseñanza o canción"
+    },
+    {
+      "desdeMs": 11420,
+      "hastaMs": 13300,
+      "texto": "Se te viene enseguida a la cabeza"
+    },
+    {
+      "desdeMs": 13300,
+      "hastaMs": 14640,
+      "texto": "Cuando pensás en esta familia?"
+    },
+    {
+      "desdeMs": 21580,
+      "hastaMs": 22920,
+      "texto": "Peinata, abuelo"
+    },
+    {
+      "desdeMs": 22920,
+      "hastaMs": 24840,
+      "texto": "Eso"
+    },
+    {
+      "desdeMs": 24840,
+      "hastaMs": 25620,
+      "texto": "¿Una canción?"
+    },
+    {
+      "desdeMs": 26100,
+      "hastaMs": 27220,
+      "texto": "No, pero dice"
+    },
+    {
+      "desdeMs": 27220,
+      "hastaMs": 29900,
+      "texto": "¿Qué frase, refrán, enseñanza"
+    },
+    {
+      "desdeMs": 29900,
+      "hastaMs": 30620,
+      "texto": "O canción"
+    },
+    {
+      "desdeMs": 30620,
+      "hastaMs": 34260,
+      "texto": "Esa frase siempre se la decimos a la abuela"
+    },
+    {
+      "desdeMs": 34260,
+      "hastaMs": 35800,
+      "texto": "Buenísimo"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Leo",
+      "fromMs": 0,
+      "toMs": 6100,
+      "dtwMs": 6060,
+      "p": 0.882041
+    },
+    {
+      "text": " El",
+      "fromMs": 6100,
+      "toMs": 6630,
+      "dtwMs": 8120,
+      "p": 0.861503
+    },
+    {
+      "text": " leg",
+      "fromMs": 6630,
+      "toMs": 7630,
+      "dtwMs": 8340,
+      "p": 0.977938
+    },
+    {
+      "text": "ado",
+      "fromMs": 7630,
+      "toMs": 8560,
+      "dtwMs": 8540,
+      "p": 0.999956
+    },
+    {
+      "text": ",",
+      "fromMs": 8560,
+      "toMs": 8670,
+      "dtwMs": 8680,
+      "p": 0.549158
+    },
+    {
+      "text": " banda",
+      "fromMs": 8670,
+      "toMs": 8940,
+      "dtwMs": 8840,
+      "p": 0.967554
+    },
+    {
+      "text": " son",
+      "fromMs": 8940,
+      "toMs": 9100,
+      "dtwMs": 9080,
+      "p": 0.99689
+    },
+    {
+      "text": "ora",
+      "fromMs": 9100,
+      "toMs": 9280,
+      "dtwMs": 9240,
+      "p": 0.999844
+    },
+    {
+      "text": " ¿",
+      "fromMs": 9280,
+      "toMs": 9330,
+      "dtwMs": 9400,
+      "p": 0.919698
+    },
+    {
+      "text": "Qué",
+      "fromMs": 9330,
+      "toMs": 9490,
+      "dtwMs": 9480,
+      "p": 0.980606
+    },
+    {
+      "text": " frase",
+      "fromMs": 9490,
+      "toMs": 9770,
+      "dtwMs": 9840,
+      "p": 0.99843
+    },
+    {
+      "text": ",",
+      "fromMs": 9770,
+      "toMs": 9870,
+      "dtwMs": 9980,
+      "p": 0.998744
+    },
+    {
+      "text": " refr",
+      "fromMs": 9870,
+      "toMs": 10100,
+      "dtwMs": 10160,
+      "p": 0.998357
+    },
+    {
+      "text": "án",
+      "fromMs": 10100,
+      "toMs": 10210,
+      "dtwMs": 10320,
+      "p": 0.99992
+    },
+    {
+      "text": ",",
+      "fromMs": 10210,
+      "toMs": 10320,
+      "dtwMs": 10440,
+      "p": 0.998157
+    },
+    {
+      "text": " enseñ",
+      "fromMs": 10320,
+      "toMs": 10600,
+      "dtwMs": 10640,
+      "p": 0.998397
+    },
+    {
+      "text": "anza",
+      "fromMs": 10600,
+      "toMs": 10860,
+      "dtwMs": 10860,
+      "p": 0.998515
+    },
+    {
+      "text": " o",
+      "fromMs": 10860,
+      "toMs": 10930,
+      "dtwMs": 10980,
+      "p": 0.946673
+    },
+    {
+      "text": " canción",
+      "fromMs": 10930,
+      "toMs": 11420,
+      "dtwMs": 11340,
+      "p": 0.99895
+    },
+    {
+      "text": " Se",
+      "fromMs": 11420,
+      "toMs": 11550,
+      "dtwMs": 12040,
+      "p": 0.745168
+    },
+    {
+      "text": " te",
+      "fromMs": 11550,
+      "toMs": 11660,
+      "dtwMs": 12140,
+      "p": 0.999889
+    },
+    {
+      "text": " viene",
+      "fromMs": 11670,
+      "toMs": 12010,
+      "dtwMs": 12360,
+      "p": 0.998386
+    },
+    {
+      "text": " ense",
+      "fromMs": 12010,
+      "toMs": 12290,
+      "dtwMs": 12640,
+      "p": 0.997371
+    },
+    {
+      "text": "gu",
+      "fromMs": 12290,
+      "toMs": 12420,
+      "dtwMs": 12740,
+      "p": 0.999926
+    },
+    {
+      "text": "ida",
+      "fromMs": 12420,
+      "toMs": 12620,
+      "dtwMs": 12840,
+      "p": 0.99995
+    },
+    {
+      "text": " a",
+      "fromMs": 12620,
+      "toMs": 12690,
+      "dtwMs": 12960,
+      "p": 0.975202
+    },
+    {
+      "text": " la",
+      "fromMs": 12690,
+      "toMs": 12820,
+      "dtwMs": 13000,
+      "p": 0.999971
+    },
+    {
+      "text": " cabeza",
+      "fromMs": 12820,
+      "toMs": 13300,
+      "dtwMs": 13280,
+      "p": 0.999676
+    },
+    {
+      "text": " Cuando",
+      "fromMs": 13300,
+      "toMs": 13620,
+      "dtwMs": 13560,
+      "p": 0.997263
+    },
+    {
+      "text": " pens",
+      "fromMs": 13620,
+      "toMs": 13830,
+      "dtwMs": 13820,
+      "p": 0.85882
+    },
+    {
+      "text": "ás",
+      "fromMs": 13830,
+      "toMs": 13930,
+      "dtwMs": 13920,
+      "p": 0.98933
+    },
+    {
+      "text": " en",
+      "fromMs": 13930,
+      "toMs": 14030,
+      "dtwMs": 14040,
+      "p": 0.999903
+    },
+    {
+      "text": " esta",
+      "fromMs": 14030,
+      "toMs": 14240,
+      "dtwMs": 14200,
+      "p": 0.991881
+    },
+    {
+      "text": " familia",
+      "fromMs": 14240,
+      "toMs": 14640,
+      "dtwMs": 14620,
+      "p": 0.999664
+    },
+    {
+      "text": "?",
+      "fromMs": 14640,
+      "toMs": 14640,
+      "dtwMs": 15800,
+      "p": 0.886279
+    },
+    {
+      "text": " Pe",
+      "fromMs": 21580,
+      "toMs": 21580,
+      "dtwMs": 21860,
+      "p": 0.971368
+    },
+    {
+      "text": "in",
+      "fromMs": 21580,
+      "toMs": 21580,
+      "dtwMs": 21980,
+      "p": 0.93877
+    },
+    {
+      "text": "ata",
+      "fromMs": 21580,
+      "toMs": 21580,
+      "dtwMs": 22140,
+      "p": 0.366971
+    },
+    {
+      "text": ",",
+      "fromMs": 21580,
+      "toMs": 21580,
+      "dtwMs": 22220,
+      "p": 0.830829
+    },
+    {
+      "text": " ab",
+      "fromMs": 21580,
+      "toMs": 21580,
+      "dtwMs": 22360,
+      "p": 0.997853
+    },
+    {
+      "text": "uel",
+      "fromMs": 21580,
+      "toMs": 22190,
+      "dtwMs": 22480,
+      "p": 0.999403
+    },
+    {
+      "text": "o",
+      "fromMs": 22310,
+      "toMs": 22920,
+      "dtwMs": 23640,
+      "p": 0.998601
+    },
+    {
+      "text": " Eso",
+      "fromMs": 22920,
+      "toMs": 24830,
+      "dtwMs": 24840,
+      "p": 0.826468
+    },
+    {
+      "text": " ¿",
+      "fromMs": 24840,
+      "toMs": 24890,
+      "dtwMs": 25260,
+      "p": 0.695928
+    },
+    {
+      "text": "U",
+      "fromMs": 24890,
+      "toMs": 24940,
+      "dtwMs": 25300,
+      "p": 0.163814
+    },
+    {
+      "text": "na",
+      "fromMs": 24940,
+      "toMs": 25050,
+      "dtwMs": 25360,
+      "p": 0.978205
+    },
+    {
+      "text": " canción",
+      "fromMs": 25050,
+      "toMs": 25430,
+      "dtwMs": 25600,
+      "p": 0.758062
+    },
+    {
+      "text": "?",
+      "fromMs": 25430,
+      "toMs": 25620,
+      "dtwMs": 26020,
+      "p": 0.99975
+    },
+    {
+      "text": " No",
+      "fromMs": 26100,
+      "toMs": 26300,
+      "dtwMs": 26260,
+      "p": 0.920446
+    },
+    {
+      "text": ",",
+      "fromMs": 26300,
+      "toMs": 26480,
+      "dtwMs": 26620,
+      "p": 0.793117
+    },
+    {
+      "text": " pero",
+      "fromMs": 26480,
+      "toMs": 26820,
+      "dtwMs": 26940,
+      "p": 0.997179
+    },
+    {
+      "text": " dice",
+      "fromMs": 26830,
+      "toMs": 27220,
+      "dtwMs": 27220,
+      "p": 0.997461
+    },
+    {
+      "text": " ¿",
+      "fromMs": 27220,
+      "toMs": 27320,
+      "dtwMs": 27600,
+      "p": 0.467219
+    },
+    {
+      "text": "Qué",
+      "fromMs": 27320,
+      "toMs": 27630,
+      "dtwMs": 27680,
+      "p": 0.997383
+    },
+    {
+      "text": " frase",
+      "fromMs": 27630,
+      "toMs": 28110,
+      "dtwMs": 28160,
+      "p": 0.9993
+    },
+    {
+      "text": ",",
+      "fromMs": 28130,
+      "toMs": 28360,
+      "dtwMs": 28580,
+      "p": 0.998904
+    },
+    {
+      "text": " refr",
+      "fromMs": 28360,
+      "toMs": 28780,
+      "dtwMs": 28780,
+      "p": 0.999722
+    },
+    {
+      "text": "án",
+      "fromMs": 28780,
+      "toMs": 29020,
+      "dtwMs": 29000,
+      "p": 0.999989
+    },
+    {
+      "text": ",",
+      "fromMs": 29020,
+      "toMs": 29170,
+      "dtwMs": 29160,
+      "p": 0.973274
+    },
+    {
+      "text": " enseñ",
+      "fromMs": 29170,
+      "toMs": 29570,
+      "dtwMs": 29540,
+      "p": 0.999365
+    },
+    {
+      "text": "anza",
+      "fromMs": 29570,
+      "toMs": 29900,
+      "dtwMs": 29880,
+      "p": 0.999981
+    },
+    {
+      "text": " O",
+      "fromMs": 29900,
+      "toMs": 29990,
+      "dtwMs": 30160,
+      "p": 0.796106
+    },
+    {
+      "text": " canción",
+      "fromMs": 29990,
+      "toMs": 30510,
+      "dtwMs": 30560,
+      "p": 0.998511
+    },
+    {
+      "text": " Es",
+      "fromMs": 30620,
+      "toMs": 30860,
+      "dtwMs": 31840,
+      "p": 0.552494
+    },
+    {
+      "text": "a",
+      "fromMs": 30860,
+      "toMs": 30980,
+      "dtwMs": 32820,
+      "p": 0.899827
+    },
+    {
+      "text": " frase",
+      "fromMs": 30980,
+      "toMs": 31560,
+      "dtwMs": 33040,
+      "p": 0.999167
+    },
+    {
+      "text": " siempre",
+      "fromMs": 31570,
+      "toMs": 32430,
+      "dtwMs": 33300,
+      "p": 0.998022
+    },
+    {
+      "text": " se",
+      "fromMs": 32430,
+      "toMs": 32670,
+      "dtwMs": 33440,
+      "p": 0.986441
+    },
+    {
+      "text": " la",
+      "fromMs": 32670,
+      "toMs": 32910,
+      "dtwMs": 33520,
+      "p": 0.994954
+    },
+    {
+      "text": " dec",
+      "fromMs": 32910,
+      "toMs": 33270,
+      "dtwMs": 33680,
+      "p": 0.99975
+    },
+    {
+      "text": "imos",
+      "fromMs": 33270,
+      "toMs": 33780,
+      "dtwMs": 33780,
+      "p": 0.999809
+    },
+    {
+      "text": " a",
+      "fromMs": 33780,
+      "toMs": 33830,
+      "dtwMs": 33920,
+      "p": 0.839611
+    },
+    {
+      "text": " la",
+      "fromMs": 33830,
+      "toMs": 33930,
+      "dtwMs": 33980,
+      "p": 0.996702
+    },
+    {
+      "text": " ab",
+      "fromMs": 33930,
+      "toMs": 34030,
+      "dtwMs": 34100,
+      "p": 0.999186
+    },
+    {
+      "text": "uela",
+      "fromMs": 34030,
+      "toMs": 34260,
+      "dtwMs": 34240,
+      "p": 0.989908
+    },
+    {
+      "text": " Bu",
+      "fromMs": 34260,
+      "toMs": 34600,
+      "dtwMs": 35360,
+      "p": 0.994006
+    },
+    {
+      "text": "en",
+      "fromMs": 34600,
+      "toMs": 34930,
+      "dtwMs": 35480,
+      "p": 0.999041
+    },
+    {
+      "text": "ísimo",
+      "fromMs": 34930,
+      "toMs": 35800,
+      "dtwMs": 35760,
+      "p": 0.993189
+    }
+  ]
+}

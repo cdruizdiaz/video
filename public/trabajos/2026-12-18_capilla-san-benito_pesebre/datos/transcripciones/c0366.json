@@ -1,0 +1,169 @@
+{
+  "archivo": "c0366.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 16520,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5660,
+      "texto": "¡Feliz, feliz, feliz, feliz! ¡Oye, aplauso a Jesucito!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 0,
+      "toMs": 100,
+      "dtwMs": 340,
+      "p": 0.999947
+    },
+    {
+      "text": "F",
+      "fromMs": 100,
+      "toMs": 200,
+      "dtwMs": 500,
+      "p": 1
+    },
+    {
+      "text": "el",
+      "fromMs": 200,
+      "toMs": 400,
+      "dtwMs": 700,
+      "p": 1
+    },
+    {
+      "text": "iz",
+      "fromMs": 400,
+      "toMs": 600,
+      "dtwMs": 1060,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 600,
+      "toMs": 800,
+      "dtwMs": 1180,
+      "p": 0.288194
+    },
+    {
+      "text": " feliz",
+      "fromMs": 800,
+      "toMs": 1310,
+      "dtwMs": 2880,
+      "p": 0.999825
+    },
+    {
+      "text": ",",
+      "fromMs": 1310,
+      "toMs": 1510,
+      "dtwMs": 3120,
+      "p": 0.99464
+    },
+    {
+      "text": " feliz",
+      "fromMs": 1510,
+      "toMs": 2020,
+      "dtwMs": 3420,
+      "p": 0.999977
+    },
+    {
+      "text": ",",
+      "fromMs": 2020,
+      "toMs": 2220,
+      "dtwMs": 3660,
+      "p": 0.88873
+    },
+    {
+      "text": " feliz",
+      "fromMs": 2220,
+      "toMs": 2730,
+      "dtwMs": 3660,
+      "p": 1
+    },
+    {
+      "text": "!",
+      "fromMs": 2730,
+      "toMs": 3030,
+      "dtwMs": 3980,
+      "p": 0.99907
+    },
+    {
+      "text": " ¡",
+      "fromMs": 3030,
+      "toMs": 3130,
+      "dtwMs": 4040,
+      "p": 0.991775
+    },
+    {
+      "text": "O",
+      "fromMs": 3130,
+      "toMs": 3230,
+      "dtwMs": 4100,
+      "p": 0.999973
+    },
+    {
+      "text": "ye",
+      "fromMs": 3230,
+      "toMs": 3430,
+      "dtwMs": 4320,
+      "p": 1
+    },
+    {
+      "text": ",",
+      "fromMs": 3430,
+      "toMs": 3630,
+      "dtwMs": 4480,
+      "p": 0.998849
+    },
+    {
+      "text": " apl",
+      "fromMs": 3630,
+      "toMs": 3930,
+      "dtwMs": 4740,
+      "p": 0.959847
+    },
+    {
+      "text": "auso",
+      "fromMs": 3930,
+      "toMs": 4340,
+      "dtwMs": 4880,
+      "p": 0.999809
+    },
+    {
+      "text": " a",
+      "fromMs": 4340,
+      "toMs": 4440,
+      "dtwMs": 5020,
+      "p": 0.999992
+    },
+    {
+      "text": " Jes",
+      "fromMs": 4440,
+      "toMs": 4740,
+      "dtwMs": 5140,
+      "p": 0.999977
+    },
+    {
+      "text": "uc",
+      "fromMs": 4740,
+      "toMs": 4940,
+      "dtwMs": 5320,
+      "p": 1
+    },
+    {
+      "text": "ito",
+      "fromMs": 4940,
+      "toMs": 5240,
+      "dtwMs": 5640,
+      "p": 0.999382
+    },
+    {
+      "text": "!",
+      "fromMs": 5240,
+      "toMs": 5660,
+      "dtwMs": 5640,
+      "p": 1
+    }
+  ]
+}

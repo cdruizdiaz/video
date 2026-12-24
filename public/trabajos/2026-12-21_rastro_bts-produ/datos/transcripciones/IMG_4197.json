@@ -1,0 +1,260 @@
+{
+  "archivo": "IMG_4197.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13365,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 13360,
+      "texto": "si es pesado, si es pesado, tenes una frase de signific, una frase tuya? no, ahora hola, carcajada de minuto"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " si",
+      "fromMs": 10,
+      "toMs": 160,
+      "dtwMs": 140,
+      "p": 0.317856
+    },
+    {
+      "text": " es",
+      "fromMs": 160,
+      "toMs": 320,
+      "dtwMs": 280,
+      "p": 0.325783
+    },
+    {
+      "text": " pes",
+      "fromMs": 320,
+      "toMs": 560,
+      "dtwMs": 440,
+      "p": 0.751617
+    },
+    {
+      "text": "ado",
+      "fromMs": 560,
+      "toMs": 800,
+      "dtwMs": 580,
+      "p": 0.925415
+    },
+    {
+      "text": ",",
+      "fromMs": 800,
+      "toMs": 1640,
+      "dtwMs": 580,
+      "p": 0.220465
+    },
+    {
+      "text": " si",
+      "fromMs": 1640,
+      "toMs": 1710,
+      "dtwMs": 920,
+      "p": 0.0820387
+    },
+    {
+      "text": " es",
+      "fromMs": 1710,
+      "toMs": 1780,
+      "dtwMs": 1660,
+      "p": 0.784476
+    },
+    {
+      "text": " pes",
+      "fromMs": 1780,
+      "toMs": 1870,
+      "dtwMs": 1660,
+      "p": 0.995892
+    },
+    {
+      "text": "ado",
+      "fromMs": 1880,
+      "toMs": 2000,
+      "dtwMs": 1660,
+      "p": 0.987673
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2080,
+      "dtwMs": 1660,
+      "p": 0.380191
+    },
+    {
+      "text": " ten",
+      "fromMs": 2080,
+      "toMs": 2210,
+      "dtwMs": 1980,
+      "p": 0.379275
+    },
+    {
+      "text": "es",
+      "fromMs": 2210,
+      "toMs": 2290,
+      "dtwMs": 2080,
+      "p": 0.858032
+    },
+    {
+      "text": " una",
+      "fromMs": 2290,
+      "toMs": 2420,
+      "dtwMs": 2200,
+      "p": 0.955726
+    },
+    {
+      "text": " frase",
+      "fromMs": 2420,
+      "toMs": 2630,
+      "dtwMs": 2480,
+      "p": 0.96336
+    },
+    {
+      "text": " de",
+      "fromMs": 2630,
+      "toMs": 2710,
+      "dtwMs": 2640,
+      "p": 0.269512
+    },
+    {
+      "text": " signific",
+      "fromMs": 2710,
+      "toMs": 3040,
+      "dtwMs": 2780,
+      "p": 0.430558
+    },
+    {
+      "text": ",",
+      "fromMs": 3050,
+      "toMs": 3180,
+      "dtwMs": 3100,
+      "p": 0.211703
+    },
+    {
+      "text": " una",
+      "fromMs": 3180,
+      "toMs": 3460,
+      "dtwMs": 3260,
+      "p": 0.879356
+    },
+    {
+      "text": " frase",
+      "fromMs": 3470,
+      "toMs": 3960,
+      "dtwMs": 3940,
+      "p": 0.462915
+    },
+    {
+      "text": " tu",
+      "fromMs": 3960,
+      "toMs": 4540,
+      "dtwMs": 4540,
+      "p": 0.356472
+    },
+    {
+      "text": "ya",
+      "fromMs": 4540,
+      "toMs": 5120,
+      "dtwMs": 4720,
+      "p": 0.969595
+    },
+    {
+      "text": "?",
+      "fromMs": 5120,
+      "toMs": 5820,
+      "dtwMs": 5040,
+      "p": 0.663959
+    },
+    {
+      "text": " no",
+      "fromMs": 5820,
+      "toMs": 6300,
+      "dtwMs": 5380,
+      "p": 0.316854
+    },
+    {
+      "text": ",",
+      "fromMs": 6300,
+      "toMs": 7240,
+      "dtwMs": 5560,
+      "p": 0.259398
+    },
+    {
+      "text": " ahora",
+      "fromMs": 7240,
+      "toMs": 9600,
+      "dtwMs": 9560,
+      "p": 0.619868
+    },
+    {
+      "text": " hol",
+      "fromMs": 9600,
+      "toMs": 12400,
+      "dtwMs": 9860,
+      "p": 0.704242
+    },
+    {
+      "text": "a",
+      "fromMs": 12430,
+      "toMs": 13360,
+      "dtwMs": 10140,
+      "p": 0.998776
+    },
+    {
+      "text": ",",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 10140,
+      "p": 0.447956
+    },
+    {
+      "text": " car",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 12880,
+      "p": 0.692947
+    },
+    {
+      "text": "ca",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13000,
+      "p": 0.85245
+    },
+    {
+      "text": "j",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13100,
+      "p": 0.92254
+    },
+    {
+      "text": "ada",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13160,
+      "p": 0.669326
+    },
+    {
+      "text": " de",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13260,
+      "p": 0.144589
+    },
+    {
+      "text": " min",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13340,
+      "p": 0.504847
+    },
+    {
+      "text": "uto",
+      "fromMs": 13360,
+      "toMs": 13360,
+      "dtwMs": 13340,
+      "p": 0.637766
+    }
+  ]
+}

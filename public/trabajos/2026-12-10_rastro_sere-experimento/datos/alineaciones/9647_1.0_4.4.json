@@ -1,0 +1,35 @@
+{
+ "texto": "seri ¿por qué tenés dos relojes?",
+ "palabras": [
+  {
+   "palabra": "seri",
+   "ini": 2.58,
+   "fin": 2.78
+  },
+  {
+   "palabra": "¿por",
+   "ini": 3.06,
+   "fin": 3.16
+  },
+  {
+   "palabra": "qué",
+   "ini": 3.18,
+   "fin": 3.26
+  },
+  {
+   "palabra": "tenés",
+   "ini": 3.32,
+   "fin": 3.52
+  },
+  {
+   "palabra": "dos",
+   "ini": 3.54,
+   "fin": 3.64
+  },
+  {
+   "palabra": "relojes?",
+   "ini": 3.7,
+   "fin": 4.12
+  }
+ ]
+}

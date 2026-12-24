@@ -1,0 +1,305 @@
+{
+ "texto": "bueno Este es mi reloj, el que uso siempre, y esto no es un reloj: es una pulsera que te mide el ciclo de sueño, porque recibo un correo para ser voluntaria en una investigación de CONICET, en el IMAL, acá en Santa Fe. y bueno Básicamente es un estudio asociado a la neurología o al estudio de interfaces cerebro-computadoras.",
+ "palabras": [
+  {
+   "palabra": "bueno",
+   "ini": 3.46,
+   "fin": 3.64
+  },
+  {
+   "palabra": "Este",
+   "ini": 3.84,
+   "fin": 4.12
+  },
+  {
+   "palabra": "es",
+   "ini": 4.44,
+   "fin": 4.58
+  },
+  {
+   "palabra": "mi",
+   "ini": 4.7,
+   "fin": 4.76
+  },
+  {
+   "palabra": "reloj,",
+   "ini": 4.84,
+   "fin": 5.08
+  },
+  {
+   "palabra": "el",
+   "ini": 5.44,
+   "fin": 5.6
+  },
+  {
+   "palabra": "que",
+   "ini": 5.72,
+   "fin": 5.78
+  },
+  {
+   "palabra": "uso",
+   "ini": 5.86,
+   "fin": 5.98
+  },
+  {
+   "palabra": "siempre,",
+   "ini": 6.04,
+   "fin": 6.26
+  },
+  {
+   "palabra": "y",
+   "ini": 6.94,
+   "fin": 6.96
+  },
+  {
+   "palabra": "esto",
+   "ini": 7.04,
+   "fin": 7.2
+  },
+  {
+   "palabra": "no",
+   "ini": 7.26,
+   "fin": 7.3
+  },
+  {
+   "palabra": "es",
+   "ini": 7.32,
+   "fin": 7.38
+  },
+  {
+   "palabra": "un",
+   "ini": 7.4,
+   "fin": 7.44
+  },
+  {
+   "palabra": "reloj:",
+   "ini": 7.48,
+   "fin": 7.72
+  },
+  {
+   "palabra": "es",
+   "ini": 7.9,
+   "fin": 7.98
+  },
+  {
+   "palabra": "una",
+   "ini": 8.1,
+   "fin": 8.22
+  },
+  {
+   "palabra": "pulsera",
+   "ini": 8.3,
+   "fin": 8.86
+  },
+  {
+   "palabra": "que",
+   "ini": 9.12,
+   "fin": 9.26
+  },
+  {
+   "palabra": "te",
+   "ini": 9.5,
+   "fin": 9.58
+  },
+  {
+   "palabra": "mide",
+   "ini": 9.66,
+   "fin": 9.92
+  },
+  {
+   "palabra": "el",
+   "ini": 10.12,
+   "fin": 10.2
+  },
+  {
+   "palabra": "ciclo",
+   "ini": 10.32,
+   "fin": 10.56
+  },
+  {
+   "palabra": "de",
+   "ini": 10.6,
+   "fin": 10.64
+  },
+  {
+   "palabra": "sueño,",
+   "ini": 10.78,
+   "fin": 11.18
+  },
+  {
+   "palabra": "porque",
+   "ini": 11.8,
+   "fin": 12.0
+  },
+  {
+   "palabra": "recibo",
+   "ini": 13.76,
+   "fin": 14.0
+  },
+  {
+   "palabra": "un",
+   "ini": 14.04,
+   "fin": 14.08
+  },
+  {
+   "palabra": "correo",
+   "ini": 14.1,
+   "fin": 14.38
+  },
+  {
+   "palabra": "para",
+   "ini": 14.42,
+   "fin": 14.52
+  },
+  {
+   "palabra": "ser",
+   "ini": 14.56,
+   "fin": 14.64
+  },
+  {
+   "palabra": "voluntaria",
+   "ini": 14.7,
+   "fin": 15.22
+  },
+  {
+   "palabra": "en",
+   "ini": 15.44,
+   "fin": 15.56
+  },
+  {
+   "palabra": "una",
+   "ini": 15.82,
+   "fin": 15.96
+  },
+  {
+   "palabra": "investigación",
+   "ini": 16.0,
+   "fin": 16.48
+  },
+  {
+   "palabra": "de",
+   "ini": 16.52,
+   "fin": 16.58
+  },
+  {
+   "palabra": "CONICET,",
+   "ini": 16.78,
+   "fin": 17.22
+  },
+  {
+   "palabra": "en",
+   "ini": 17.88,
+   "fin": 18.22
+  },
+  {
+   "palabra": "el",
+   "ini": 18.32,
+   "fin": 18.4
+  },
+  {
+   "palabra": "IMAL,",
+   "ini": 18.54,
+   "fin": 18.84
+  },
+  {
+   "palabra": "acá",
+   "ini": 19.18,
+   "fin": 19.3
+  },
+  {
+   "palabra": "en",
+   "ini": 19.32,
+   "fin": 19.36
+  },
+  {
+   "palabra": "Santa",
+   "ini": 19.38,
+   "fin": 19.56
+  },
+  {
+   "palabra": "Fe.",
+   "ini": 19.64,
+   "fin": 19.72
+  },
+  {
+   "palabra": "y",
+   "ini": 20.34,
+   "fin": 20.36
+  },
+  {
+   "palabra": "bueno",
+   "ini": 20.4,
+   "fin": 20.56
+  },
+  {
+   "palabra": "Básicamente",
+   "ini": 20.7,
+   "fin": 21.32
+  },
+  {
+   "palabra": "es",
+   "ini": 21.82,
+   "fin": 21.92
+  },
+  {
+   "palabra": "un",
+   "ini": 22.5,
+   "fin": 22.58
+  },
+  {
+   "palabra": "estudio",
+   "ini": 22.64,
+   "fin": 23.1
+  },
+  {
+   "palabra": "asociado",
+   "ini": 23.46,
+   "fin": 23.78
+  },
+  {
+   "palabra": "a",
+   "ini": 23.8,
+   "fin": 23.82
+  },
+  {
+   "palabra": "la",
+   "ini": 23.84,
+   "fin": 23.92
+  },
+  {
+   "palabra": "neurología",
+   "ini": 24.24,
+   "fin": 24.84
+  },
+  {
+   "palabra": "o",
+   "ini": 24.92,
+   "fin": 24.94
+  },
+  {
+   "palabra": "al",
+   "ini": 25.06,
+   "fin": 25.14
+  },
+  {
+   "palabra": "estudio",
+   "ini": 25.2,
+   "fin": 25.62
+  },
+  {
+   "palabra": "de",
+   "ini": 26.32,
+   "fin": 26.44
+  },
+  {
+   "palabra": "interfaces",
+   "ini": 28.34,
+   "fin": 28.74
+  },
+  {
+   "palabra": "cerebro-computadoras.",
+   "ini": 28.84,
+   "fin": 29.82
+  }
+ ]
+}

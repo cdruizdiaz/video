@@ -1,0 +1,146 @@
+{
+  "archivo": "c0324.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 10010,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6540,
+      "texto": "Perfecto, y ahora solo saludenme un ratito, saludenme"
+    },
+    {
+      "desdeMs": 6540,
+      "hastaMs": 9980,
+      "texto": "Genial"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Perfect",
+      "fromMs": 10,
+      "toMs": 3670,
+      "dtwMs": 3920,
+      "p": 0.374532
+    },
+    {
+      "text": "o",
+      "fromMs": 3670,
+      "toMs": 4200,
+      "dtwMs": 4180,
+      "p": 0.999603
+    },
+    {
+      "text": ",",
+      "fromMs": 4200,
+      "toMs": 4270,
+      "dtwMs": 4260,
+      "p": 0.441476
+    },
+    {
+      "text": " y",
+      "fromMs": 4270,
+      "toMs": 4310,
+      "dtwMs": 4280,
+      "p": 0.970767
+    },
+    {
+      "text": " ahora",
+      "fromMs": 4310,
+      "toMs": 4460,
+      "dtwMs": 4440,
+      "p": 0.996993
+    },
+    {
+      "text": " solo",
+      "fromMs": 4540,
+      "toMs": 4680,
+      "dtwMs": 4660,
+      "p": 0.9238
+    },
+    {
+      "text": " salud",
+      "fromMs": 4680,
+      "toMs": 4990,
+      "dtwMs": 5140,
+      "p": 0.866171
+    },
+    {
+      "text": "en",
+      "fromMs": 4990,
+      "toMs": 5110,
+      "dtwMs": 5320,
+      "p": 0.659104
+    },
+    {
+      "text": "me",
+      "fromMs": 5110,
+      "toMs": 5230,
+      "dtwMs": 5380,
+      "p": 0.967313
+    },
+    {
+      "text": " un",
+      "fromMs": 5230,
+      "toMs": 5350,
+      "dtwMs": 5440,
+      "p": 0.992504
+    },
+    {
+      "text": " rat",
+      "fromMs": 5350,
+      "toMs": 5520,
+      "dtwMs": 5580,
+      "p": 0.999512
+    },
+    {
+      "text": "ito",
+      "fromMs": 5520,
+      "toMs": 5740,
+      "dtwMs": 5720,
+      "p": 0.999937
+    },
+    {
+      "text": ",",
+      "fromMs": 5740,
+      "toMs": 5880,
+      "dtwMs": 5840,
+      "p": 0.696822
+    },
+    {
+      "text": " salud",
+      "fromMs": 5880,
+      "toMs": 6240,
+      "dtwMs": 6060,
+      "p": 0.910399
+    },
+    {
+      "text": "en",
+      "fromMs": 6240,
+      "toMs": 6380,
+      "dtwMs": 6280,
+      "p": 0.995927
+    },
+    {
+      "text": "me",
+      "fromMs": 6380,
+      "toMs": 6530,
+      "dtwMs": 6460,
+      "p": 0.999312
+    },
+    {
+      "text": " Gen",
+      "fromMs": 6550,
+      "toMs": 8260,
+      "dtwMs": 8640,
+      "p": 0.576361
+    },
+    {
+      "text": "ial",
+      "fromMs": 8260,
+      "toMs": 9980,
+      "dtwMs": 9960,
+      "p": 0.999346
+    }
+  ]
+}

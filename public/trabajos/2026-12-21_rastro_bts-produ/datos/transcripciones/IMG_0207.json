@@ -1,0 +1,120 @@
+{
+  "archivo": "IMG_0207.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 3883,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 3880,
+      "texto": "y tenés la copu y en la hipato cuando quieras."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " y",
+      "fromMs": 0,
+      "toMs": 80,
+      "dtwMs": 200,
+      "p": 0.099675
+    },
+    {
+      "text": " ten",
+      "fromMs": 80,
+      "toMs": 330,
+      "dtwMs": 860,
+      "p": 0.499659
+    },
+    {
+      "text": "és",
+      "fromMs": 330,
+      "toMs": 480,
+      "dtwMs": 960,
+      "p": 0.16619
+    },
+    {
+      "text": " la",
+      "fromMs": 480,
+      "toMs": 650,
+      "dtwMs": 1260,
+      "p": 0.595239
+    },
+    {
+      "text": " cop",
+      "fromMs": 650,
+      "toMs": 900,
+      "dtwMs": 1480,
+      "p": 0.174863
+    },
+    {
+      "text": "u",
+      "fromMs": 900,
+      "toMs": 980,
+      "dtwMs": 1480,
+      "p": 0.367554
+    },
+    {
+      "text": " y",
+      "fromMs": 980,
+      "toMs": 1050,
+      "dtwMs": 1560,
+      "p": 0.936539
+    },
+    {
+      "text": " en",
+      "fromMs": 1060,
+      "toMs": 1220,
+      "dtwMs": 1660,
+      "p": 0.278734
+    },
+    {
+      "text": " la",
+      "fromMs": 1220,
+      "toMs": 1380,
+      "dtwMs": 1680,
+      "p": 0.812339
+    },
+    {
+      "text": " hip",
+      "fromMs": 1380,
+      "toMs": 1620,
+      "dtwMs": 1780,
+      "p": 0.468406
+    },
+    {
+      "text": "ato",
+      "fromMs": 1620,
+      "toMs": 1910,
+      "dtwMs": 1880,
+      "p": 0.049598
+    },
+    {
+      "text": " cuando",
+      "fromMs": 1910,
+      "toMs": 2820,
+      "dtwMs": 2100,
+      "p": 0.76115
+    },
+    {
+      "text": " quier",
+      "fromMs": 2820,
+      "toMs": 3570,
+      "dtwMs": 2300,
+      "p": 0.963838
+    },
+    {
+      "text": "as",
+      "fromMs": 3570,
+      "toMs": 3880,
+      "dtwMs": 2480,
+      "p": 0.998285
+    },
+    {
+      "text": ".",
+      "fromMs": 3880,
+      "toMs": 3880,
+      "dtwMs": 2700,
+      "p": 0.741817
+    }
+  ]
+}

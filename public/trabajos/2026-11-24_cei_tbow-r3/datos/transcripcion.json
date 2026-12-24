@@ -1,0 +1,1159 @@
+{
+  "archivo": "r3_16k.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 74792,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 25340,
+      "texto": "Wow. Say it's twenty. That's really old. Did you have dinosaurs? Was there Wi-Fi? Did you come back? That's very funny. Trust me. Twenty years fly by. Can you imagine yourself in twenty years time?"
+    },
+    {
+      "desdeMs": 30000,
+      "hastaMs": 52660,
+      "texto": "How was your job interview? Perfect. They love my English. I knew Say would come in handy. And how was the new job? Amazing. I'm learning a lot. I love it. I'm glad. And how was your trip to London? Oh, actually, it was great. I was the translator for the whole family. Look at all you have achieved. Do you remember when you started at Say?"
+    },
+    {
+      "desdeMs": 56260,
+      "hastaMs": 67300,
+      "texto": "Hey, where did you go? Nowhere. I kissed Sally. Yeah, meet you. Sure. You will thank me later."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Wow",
+      "fromMs": 40,
+      "toMs": 680,
+      "dtwMs": 1180,
+      "p": 0.725659
+    },
+    {
+      "text": ".",
+      "fromMs": 680,
+      "toMs": 1360,
+      "dtwMs": 2620,
+      "p": 0.193972
+    },
+    {
+      "text": " Say",
+      "fromMs": 1360,
+      "toMs": 2040,
+      "dtwMs": 3200,
+      "p": 0.872989
+    },
+    {
+      "text": " it",
+      "fromMs": 2040,
+      "toMs": 2490,
+      "dtwMs": 3560,
+      "p": 0.772089
+    },
+    {
+      "text": "'s",
+      "fromMs": 2490,
+      "toMs": 2940,
+      "dtwMs": 3700,
+      "p": 0.916971
+    },
+    {
+      "text": " twenty",
+      "fromMs": 2940,
+      "toMs": 4280,
+      "dtwMs": 4340,
+      "p": 0.890011
+    },
+    {
+      "text": ".",
+      "fromMs": 4340,
+      "toMs": 5000,
+      "dtwMs": 4820,
+      "p": 0.930298
+    },
+    {
+      "text": " That",
+      "fromMs": 5000,
+      "toMs": 5470,
+      "dtwMs": 5500,
+      "p": 0.953767
+    },
+    {
+      "text": "'s",
+      "fromMs": 5470,
+      "toMs": 5620,
+      "dtwMs": 5800,
+      "p": 0.981665
+    },
+    {
+      "text": " really",
+      "fromMs": 5890,
+      "toMs": 6400,
+      "dtwMs": 6220,
+      "p": 0.776257
+    },
+    {
+      "text": " old",
+      "fromMs": 6400,
+      "toMs": 6750,
+      "dtwMs": 7060,
+      "p": 0.996004
+    },
+    {
+      "text": ".",
+      "fromMs": 6750,
+      "toMs": 7120,
+      "dtwMs": 7620,
+      "p": 0.986942
+    },
+    {
+      "text": " Did",
+      "fromMs": 7120,
+      "toMs": 7380,
+      "dtwMs": 7840,
+      "p": 0.939323
+    },
+    {
+      "text": " you",
+      "fromMs": 7660,
+      "toMs": 7900,
+      "dtwMs": 8140,
+      "p": 0.999066
+    },
+    {
+      "text": " have",
+      "fromMs": 7900,
+      "toMs": 8420,
+      "dtwMs": 8620,
+      "p": 0.997297
+    },
+    {
+      "text": " dinosaurs",
+      "fromMs": 8420,
+      "toMs": 9590,
+      "dtwMs": 9420,
+      "p": 0.988844
+    },
+    {
+      "text": "?",
+      "fromMs": 9590,
+      "toMs": 9900,
+      "dtwMs": 10120,
+      "p": 0.998988
+    },
+    {
+      "text": " Was",
+      "fromMs": 9970,
+      "toMs": 10450,
+      "dtwMs": 11000,
+      "p": 0.879456
+    },
+    {
+      "text": " there",
+      "fromMs": 10510,
+      "toMs": 11200,
+      "dtwMs": 11380,
+      "p": 0.98733
+    },
+    {
+      "text": " Wi",
+      "fromMs": 11200,
+      "toMs": 11500,
+      "dtwMs": 11800,
+      "p": 0.959659
+    },
+    {
+      "text": "-",
+      "fromMs": 11500,
+      "toMs": 11640,
+      "dtwMs": 11980,
+      "p": 0.703272
+    },
+    {
+      "text": "Fi",
+      "fromMs": 11640,
+      "toMs": 11920,
+      "dtwMs": 12260,
+      "p": 0.976421
+    },
+    {
+      "text": "?",
+      "fromMs": 11930,
+      "toMs": 12400,
+      "dtwMs": 12740,
+      "p": 0.998795
+    },
+    {
+      "text": " Did",
+      "fromMs": 12400,
+      "toMs": 12680,
+      "dtwMs": 13200,
+      "p": 0.981438
+    },
+    {
+      "text": " you",
+      "fromMs": 12930,
+      "toMs": 13360,
+      "dtwMs": 13500,
+      "p": 0.995425
+    },
+    {
+      "text": " come",
+      "fromMs": 13360,
+      "toMs": 13990,
+      "dtwMs": 13960,
+      "p": 0.972662
+    },
+    {
+      "text": " back",
+      "fromMs": 13990,
+      "toMs": 14610,
+      "dtwMs": 14780,
+      "p": 0.637973
+    },
+    {
+      "text": "?",
+      "fromMs": 14710,
+      "toMs": 15090,
+      "dtwMs": 15240,
+      "p": 0.997139
+    },
+    {
+      "text": " That",
+      "fromMs": 15160,
+      "toMs": 15760,
+      "dtwMs": 16340,
+      "p": 0.426959
+    },
+    {
+      "text": "'s",
+      "fromMs": 15760,
+      "toMs": 16060,
+      "dtwMs": 16560,
+      "p": 0.997788
+    },
+    {
+      "text": " very",
+      "fromMs": 16060,
+      "toMs": 16710,
+      "dtwMs": 17020,
+      "p": 0.987475
+    },
+    {
+      "text": " funny",
+      "fromMs": 16710,
+      "toMs": 17510,
+      "dtwMs": 17640,
+      "p": 0.997231
+    },
+    {
+      "text": ".",
+      "fromMs": 17510,
+      "toMs": 17850,
+      "dtwMs": 18380,
+      "p": 0.980034
+    },
+    {
+      "text": " Trust",
+      "fromMs": 18180,
+      "toMs": 18560,
+      "dtwMs": 18640,
+      "p": 0.933105
+    },
+    {
+      "text": " me",
+      "fromMs": 18560,
+      "toMs": 18780,
+      "dtwMs": 19020,
+      "p": 0.999689
+    },
+    {
+      "text": ".",
+      "fromMs": 18780,
+      "toMs": 19110,
+      "dtwMs": 19500,
+      "p": 0.558344
+    },
+    {
+      "text": " Twenty",
+      "fromMs": 19490,
+      "toMs": 19950,
+      "dtwMs": 19800,
+      "p": 0.896567
+    },
+    {
+      "text": " years",
+      "fromMs": 19950,
+      "toMs": 20360,
+      "dtwMs": 20320,
+      "p": 0.991399
+    },
+    {
+      "text": " fly",
+      "fromMs": 20640,
+      "toMs": 21050,
+      "dtwMs": 20980,
+      "p": 0.969492
+    },
+    {
+      "text": " by",
+      "fromMs": 21050,
+      "toMs": 21300,
+      "dtwMs": 21660,
+      "p": 0.878549
+    },
+    {
+      "text": ".",
+      "fromMs": 21320,
+      "toMs": 21750,
+      "dtwMs": 22000,
+      "p": 0.997647
+    },
+    {
+      "text": " Can",
+      "fromMs": 21750,
+      "toMs": 22000,
+      "dtwMs": 22460,
+      "p": 0.963767
+    },
+    {
+      "text": " you",
+      "fromMs": 22010,
+      "toMs": 22280,
+      "dtwMs": 22620,
+      "p": 0.999376
+    },
+    {
+      "text": " imagine",
+      "fromMs": 22390,
+      "toMs": 22880,
+      "dtwMs": 22960,
+      "p": 0.999457
+    },
+    {
+      "text": " yourself",
+      "fromMs": 22890,
+      "toMs": 23580,
+      "dtwMs": 23680,
+      "p": 0.99686
+    },
+    {
+      "text": " in",
+      "fromMs": 23580,
+      "toMs": 23740,
+      "dtwMs": 24100,
+      "p": 0.996928
+    },
+    {
+      "text": " twenty",
+      "fromMs": 23740,
+      "toMs": 24270,
+      "dtwMs": 24480,
+      "p": 0.870505
+    },
+    {
+      "text": " years",
+      "fromMs": 24270,
+      "toMs": 24700,
+      "dtwMs": 24800,
+      "p": 0.990955
+    },
+    {
+      "text": " time",
+      "fromMs": 24700,
+      "toMs": 25030,
+      "dtwMs": 25220,
+      "p": 0.643414
+    },
+    {
+      "text": "?",
+      "fromMs": 25070,
+      "toMs": 25340,
+      "dtwMs": 25320,
+      "p": 0.997444
+    },
+    {
+      "text": " How",
+      "fromMs": 30030,
+      "toMs": 30240,
+      "dtwMs": 30220,
+      "p": 0.975719
+    },
+    {
+      "text": " was",
+      "fromMs": 30380,
+      "toMs": 30380,
+      "dtwMs": 30420,
+      "p": 0.839065
+    },
+    {
+      "text": " your",
+      "fromMs": 30520,
+      "toMs": 30800,
+      "dtwMs": 30580,
+      "p": 0.983543
+    },
+    {
+      "text": " job",
+      "fromMs": 30800,
+      "toMs": 31040,
+      "dtwMs": 30880,
+      "p": 0.994357
+    },
+    {
+      "text": " interview",
+      "fromMs": 31040,
+      "toMs": 31750,
+      "dtwMs": 31400,
+      "p": 0.891096
+    },
+    {
+      "text": "?",
+      "fromMs": 31750,
+      "toMs": 32000,
+      "dtwMs": 31960,
+      "p": 0.993991
+    },
+    {
+      "text": " Perfect",
+      "fromMs": 32000,
+      "toMs": 32370,
+      "dtwMs": 32440,
+      "p": 0.944179
+    },
+    {
+      "text": ".",
+      "fromMs": 32370,
+      "toMs": 32520,
+      "dtwMs": 32600,
+      "p": 0.712227
+    },
+    {
+      "text": " They",
+      "fromMs": 32520,
+      "toMs": 32730,
+      "dtwMs": 32680,
+      "p": 0.756589
+    },
+    {
+      "text": " love",
+      "fromMs": 32730,
+      "toMs": 32940,
+      "dtwMs": 32860,
+      "p": 0.95542
+    },
+    {
+      "text": " my",
+      "fromMs": 32940,
+      "toMs": 33040,
+      "dtwMs": 33040,
+      "p": 0.995532
+    },
+    {
+      "text": " English",
+      "fromMs": 33040,
+      "toMs": 33410,
+      "dtwMs": 33260,
+      "p": 0.926338
+    },
+    {
+      "text": ".",
+      "fromMs": 33410,
+      "toMs": 33600,
+      "dtwMs": 33720,
+      "p": 0.977812
+    },
+    {
+      "text": " I",
+      "fromMs": 33600,
+      "toMs": 33680,
+      "dtwMs": 33820,
+      "p": 0.911795
+    },
+    {
+      "text": " knew",
+      "fromMs": 33680,
+      "toMs": 33990,
+      "dtwMs": 34100,
+      "p": 0.995345
+    },
+    {
+      "text": " Say",
+      "fromMs": 33990,
+      "toMs": 34220,
+      "dtwMs": 34360,
+      "p": 0.394062
+    },
+    {
+      "text": " would",
+      "fromMs": 34220,
+      "toMs": 34600,
+      "dtwMs": 34540,
+      "p": 0.800043
+    },
+    {
+      "text": " come",
+      "fromMs": 34930,
+      "toMs": 34930,
+      "dtwMs": 34760,
+      "p": 0.991275
+    },
+    {
+      "text": " in",
+      "fromMs": 34940,
+      "toMs": 35090,
+      "dtwMs": 34900,
+      "p": 0.98207
+    },
+    {
+      "text": " handy",
+      "fromMs": 35090,
+      "toMs": 35480,
+      "dtwMs": 35340,
+      "p": 0.992262
+    },
+    {
+      "text": ".",
+      "fromMs": 35480,
+      "toMs": 35620,
+      "dtwMs": 35900,
+      "p": 0.967517
+    },
+    {
+      "text": " And",
+      "fromMs": 35850,
+      "toMs": 35920,
+      "dtwMs": 35980,
+      "p": 0.485831
+    },
+    {
+      "text": " how",
+      "fromMs": 35920,
+      "toMs": 36080,
+      "dtwMs": 36160,
+      "p": 0.96923
+    },
+    {
+      "text": " was",
+      "fromMs": 36080,
+      "toMs": 36240,
+      "dtwMs": 36280,
+      "p": 0.477174
+    },
+    {
+      "text": " the",
+      "fromMs": 36240,
+      "toMs": 36320,
+      "dtwMs": 36360,
+      "p": 0.802591
+    },
+    {
+      "text": " new",
+      "fromMs": 36320,
+      "toMs": 36640,
+      "dtwMs": 36540,
+      "p": 0.974507
+    },
+    {
+      "text": " job",
+      "fromMs": 36640,
+      "toMs": 36960,
+      "dtwMs": 36900,
+      "p": 0.988855
+    },
+    {
+      "text": "?",
+      "fromMs": 36960,
+      "toMs": 37180,
+      "dtwMs": 37260,
+      "p": 0.997971
+    },
+    {
+      "text": " Amazing",
+      "fromMs": 37320,
+      "toMs": 37810,
+      "dtwMs": 37820,
+      "p": 0.794464
+    },
+    {
+      "text": ".",
+      "fromMs": 37810,
+      "toMs": 38040,
+      "dtwMs": 38100,
+      "p": 0.763136
+    },
+    {
+      "text": " I",
+      "fromMs": 38040,
+      "toMs": 38090,
+      "dtwMs": 38200,
+      "p": 0.908739
+    },
+    {
+      "text": "'m",
+      "fromMs": 38090,
+      "toMs": 38190,
+      "dtwMs": 38280,
+      "p": 0.973086
+    },
+    {
+      "text": " learning",
+      "fromMs": 38190,
+      "toMs": 38600,
+      "dtwMs": 38500,
+      "p": 0.988172
+    },
+    {
+      "text": " a",
+      "fromMs": 38600,
+      "toMs": 38640,
+      "dtwMs": 38740,
+      "p": 0.989653
+    },
+    {
+      "text": " lot",
+      "fromMs": 38780,
+      "toMs": 38820,
+      "dtwMs": 38940,
+      "p": 0.996318
+    },
+    {
+      "text": ".",
+      "fromMs": 38820,
+      "toMs": 39000,
+      "dtwMs": 39120,
+      "p": 0.989289
+    },
+    {
+      "text": " I",
+      "fromMs": 39000,
+      "toMs": 39100,
+      "dtwMs": 39220,
+      "p": 0.953754
+    },
+    {
+      "text": " love",
+      "fromMs": 39100,
+      "toMs": 39490,
+      "dtwMs": 39400,
+      "p": 0.996778
+    },
+    {
+      "text": " it",
+      "fromMs": 39490,
+      "toMs": 39690,
+      "dtwMs": 39580,
+      "p": 0.998332
+    },
+    {
+      "text": ".",
+      "fromMs": 39690,
+      "toMs": 39920,
+      "dtwMs": 39860,
+      "p": 0.959375
+    },
+    {
+      "text": " I",
+      "fromMs": 39920,
+      "toMs": 40110,
+      "dtwMs": 40180,
+      "p": 0.861657
+    },
+    {
+      "text": "'m",
+      "fromMs": 40110,
+      "toMs": 40320,
+      "dtwMs": 40280,
+      "p": 0.990155
+    },
+    {
+      "text": " glad",
+      "fromMs": 40510,
+      "toMs": 40760,
+      "dtwMs": 40580,
+      "p": 0.997251
+    },
+    {
+      "text": ".",
+      "fromMs": 40760,
+      "toMs": 41100,
+      "dtwMs": 41100,
+      "p": 0.993032
+    },
+    {
+      "text": " And",
+      "fromMs": 41100,
+      "toMs": 41250,
+      "dtwMs": 41360,
+      "p": 0.930916
+    },
+    {
+      "text": " how",
+      "fromMs": 41250,
+      "toMs": 41400,
+      "dtwMs": 41520,
+      "p": 0.996242
+    },
+    {
+      "text": " was",
+      "fromMs": 41400,
+      "toMs": 41550,
+      "dtwMs": 41720,
+      "p": 0.99519
+    },
+    {
+      "text": " your",
+      "fromMs": 41550,
+      "toMs": 41760,
+      "dtwMs": 41820,
+      "p": 0.985708
+    },
+    {
+      "text": " trip",
+      "fromMs": 41760,
+      "toMs": 41960,
+      "dtwMs": 42060,
+      "p": 0.997062
+    },
+    {
+      "text": " to",
+      "fromMs": 41980,
+      "toMs": 42070,
+      "dtwMs": 42260,
+      "p": 0.997341
+    },
+    {
+      "text": " London",
+      "fromMs": 42070,
+      "toMs": 42380,
+      "dtwMs": 42540,
+      "p": 0.995404
+    },
+    {
+      "text": "?",
+      "fromMs": 42380,
+      "toMs": 42520,
+      "dtwMs": 43160,
+      "p": 0.995957
+    },
+    {
+      "text": " Oh",
+      "fromMs": 42580,
+      "toMs": 42800,
+      "dtwMs": 43680,
+      "p": 0.691736
+    },
+    {
+      "text": ",",
+      "fromMs": 42930,
+      "toMs": 42990,
+      "dtwMs": 43800,
+      "p": 0.876286
+    },
+    {
+      "text": " actually",
+      "fromMs": 43030,
+      "toMs": 43920,
+      "dtwMs": 44100,
+      "p": 0.991348
+    },
+    {
+      "text": ",",
+      "fromMs": 43920,
+      "toMs": 44140,
+      "dtwMs": 44240,
+      "p": 0.534106
+    },
+    {
+      "text": " it",
+      "fromMs": 44240,
+      "toMs": 44250,
+      "dtwMs": 44300,
+      "p": 0.985235
+    },
+    {
+      "text": " was",
+      "fromMs": 44260,
+      "toMs": 44380,
+      "dtwMs": 44400,
+      "p": 0.996447
+    },
+    {
+      "text": " great",
+      "fromMs": 44380,
+      "toMs": 44580,
+      "dtwMs": 44660,
+      "p": 0.995478
+    },
+    {
+      "text": ".",
+      "fromMs": 44710,
+      "toMs": 44760,
+      "dtwMs": 44900,
+      "p": 0.995881
+    },
+    {
+      "text": " I",
+      "fromMs": 44760,
+      "toMs": 44820,
+      "dtwMs": 44960,
+      "p": 0.98672
+    },
+    {
+      "text": " was",
+      "fromMs": 44820,
+      "toMs": 45000,
+      "dtwMs": 45100,
+      "p": 0.998919
+    },
+    {
+      "text": " the",
+      "fromMs": 45000,
+      "toMs": 45170,
+      "dtwMs": 45200,
+      "p": 0.780233
+    },
+    {
+      "text": " translator",
+      "fromMs": 45270,
+      "toMs": 45780,
+      "dtwMs": 45640,
+      "p": 0.997193
+    },
+    {
+      "text": " for",
+      "fromMs": 45780,
+      "toMs": 45960,
+      "dtwMs": 46000,
+      "p": 0.989606
+    },
+    {
+      "text": " the",
+      "fromMs": 45960,
+      "toMs": 46060,
+      "dtwMs": 46180,
+      "p": 0.994992
+    },
+    {
+      "text": " whole",
+      "fromMs": 46160,
+      "toMs": 46430,
+      "dtwMs": 46440,
+      "p": 0.996223
+    },
+    {
+      "text": " family",
+      "fromMs": 46500,
+      "toMs": 46800,
+      "dtwMs": 46940,
+      "p": 0.996096
+    },
+    {
+      "text": ".",
+      "fromMs": 46800,
+      "toMs": 47000,
+      "dtwMs": 47460,
+      "p": 0.997162
+    },
+    {
+      "text": " Look",
+      "fromMs": 47000,
+      "toMs": 47360,
+      "dtwMs": 47800,
+      "p": 0.854202
+    },
+    {
+      "text": " at",
+      "fromMs": 47360,
+      "toMs": 47540,
+      "dtwMs": 48080,
+      "p": 0.99846
+    },
+    {
+      "text": " all",
+      "fromMs": 47540,
+      "toMs": 47810,
+      "dtwMs": 48400,
+      "p": 0.998451
+    },
+    {
+      "text": " you",
+      "fromMs": 47810,
+      "toMs": 48080,
+      "dtwMs": 48640,
+      "p": 0.996864
+    },
+    {
+      "text": " have",
+      "fromMs": 48180,
+      "toMs": 48440,
+      "dtwMs": 48940,
+      "p": 0.992313
+    },
+    {
+      "text": " achieved",
+      "fromMs": 48440,
+      "toMs": 49070,
+      "dtwMs": 49640,
+      "p": 0.995275
+    },
+    {
+      "text": ".",
+      "fromMs": 49160,
+      "toMs": 49420,
+      "dtwMs": 50000,
+      "p": 0.980385
+    },
+    {
+      "text": " Do",
+      "fromMs": 49490,
+      "toMs": 49610,
+      "dtwMs": 50360,
+      "p": 0.997944
+    },
+    {
+      "text": " you",
+      "fromMs": 49610,
+      "toMs": 49880,
+      "dtwMs": 50460,
+      "p": 0.999939
+    },
+    {
+      "text": " remember",
+      "fromMs": 49880,
+      "toMs": 50360,
+      "dtwMs": 50960,
+      "p": 0.999664
+    },
+    {
+      "text": " when",
+      "fromMs": 50620,
+      "toMs": 50960,
+      "dtwMs": 51460,
+      "p": 0.996765
+    },
+    {
+      "text": " you",
+      "fromMs": 50960,
+      "toMs": 51230,
+      "dtwMs": 51600,
+      "p": 0.999426
+    },
+    {
+      "text": " started",
+      "fromMs": 51230,
+      "toMs": 51830,
+      "dtwMs": 52000,
+      "p": 0.996474
+    },
+    {
+      "text": " at",
+      "fromMs": 51830,
+      "toMs": 52030,
+      "dtwMs": 52280,
+      "p": 0.997023
+    },
+    {
+      "text": " Say",
+      "fromMs": 52050,
+      "toMs": 52310,
+      "dtwMs": 52540,
+      "p": 0.991996
+    },
+    {
+      "text": "?",
+      "fromMs": 52390,
+      "toMs": 52660,
+      "dtwMs": 54900,
+      "p": 0.992106
+    },
+    {
+      "text": " Hey",
+      "fromMs": 56290,
+      "toMs": 56530,
+      "dtwMs": 56900,
+      "p": 0.950457
+    },
+    {
+      "text": ",",
+      "fromMs": 56640,
+      "toMs": 56690,
+      "dtwMs": 57160,
+      "p": 0.5113
+    },
+    {
+      "text": " where",
+      "fromMs": 56780,
+      "toMs": 57160,
+      "dtwMs": 57320,
+      "p": 0.992746
+    },
+    {
+      "text": " did",
+      "fromMs": 57160,
+      "toMs": 57430,
+      "dtwMs": 57500,
+      "p": 0.997128
+    },
+    {
+      "text": " you",
+      "fromMs": 57430,
+      "toMs": 57700,
+      "dtwMs": 57600,
+      "p": 0.998809
+    },
+    {
+      "text": " go",
+      "fromMs": 57700,
+      "toMs": 57880,
+      "dtwMs": 58120,
+      "p": 0.999323
+    },
+    {
+      "text": "?",
+      "fromMs": 57880,
+      "toMs": 58180,
+      "dtwMs": 58820,
+      "p": 0.999401
+    },
+    {
+      "text": " Now",
+      "fromMs": 58180,
+      "toMs": 58770,
+      "dtwMs": 59680,
+      "p": 0.545687
+    },
+    {
+      "text": "here",
+      "fromMs": 58770,
+      "toMs": 59560,
+      "dtwMs": 60140,
+      "p": 0.998702
+    },
+    {
+      "text": ".",
+      "fromMs": 59560,
+      "toMs": 60160,
+      "dtwMs": 60920,
+      "p": 0.988502
+    },
+    {
+      "text": " I",
+      "fromMs": 60160,
+      "toMs": 60310,
+      "dtwMs": 61260,
+      "p": 0.971388
+    },
+    {
+      "text": " kissed",
+      "fromMs": 60310,
+      "toMs": 61220,
+      "dtwMs": 61840,
+      "p": 0.252493
+    },
+    {
+      "text": " Sally",
+      "fromMs": 61220,
+      "toMs": 61850,
+      "dtwMs": 62440,
+      "p": 0.769281
+    },
+    {
+      "text": ".",
+      "fromMs": 62150,
+      "toMs": 62440,
+      "dtwMs": 62980,
+      "p": 0.9993
+    },
+    {
+      "text": " Yeah",
+      "fromMs": 62440,
+      "toMs": 63010,
+      "dtwMs": 63360,
+      "p": 0.976324
+    },
+    {
+      "text": ",",
+      "fromMs": 63010,
+      "toMs": 63290,
+      "dtwMs": 63880,
+      "p": 0.865771
+    },
+    {
+      "text": " meet",
+      "fromMs": 63290,
+      "toMs": 63610,
+      "dtwMs": 64040,
+      "p": 0.606271
+    },
+    {
+      "text": " you",
+      "fromMs": 63920,
+      "toMs": 64290,
+      "dtwMs": 64520,
+      "p": 0.998715
+    },
+    {
+      "text": ".",
+      "fromMs": 64290,
+      "toMs": 64740,
+      "dtwMs": 65000,
+      "p": 0.999028
+    },
+    {
+      "text": " Sure",
+      "fromMs": 64740,
+      "toMs": 65090,
+      "dtwMs": 65620,
+      "p": 0.984977
+    },
+    {
+      "text": ".",
+      "fromMs": 65090,
+      "toMs": 65350,
+      "dtwMs": 66020,
+      "p": 0.80416
+    },
+    {
+      "text": " You",
+      "fromMs": 65350,
+      "toMs": 65590,
+      "dtwMs": 66220,
+      "p": 0.999335
+    },
+    {
+      "text": " will",
+      "fromMs": 65670,
+      "toMs": 65960,
+      "dtwMs": 66400,
+      "p": 0.999237
+    },
+    {
+      "text": " thank",
+      "fromMs": 65960,
+      "toMs": 66400,
+      "dtwMs": 66700,
+      "p": 0.982052
+    },
+    {
+      "text": " me",
+      "fromMs": 66400,
+      "toMs": 66570,
+      "dtwMs": 66860,
+      "p": 0.998018
+    },
+    {
+      "text": " later",
+      "fromMs": 66770,
+      "toMs": 67010,
+      "dtwMs": 67280,
+      "p": 0.999445
+    },
+    {
+      "text": ".",
+      "fromMs": 67010,
+      "toMs": 67230,
+      "dtwMs": 67280,
+      "p": 0.999712
+    }
+  ]
+}

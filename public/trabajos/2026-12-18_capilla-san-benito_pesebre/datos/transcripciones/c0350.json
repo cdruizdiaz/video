@@ -1,0 +1,176 @@
+{
+  "archivo": "c0350.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 9510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 8940,
+      "texto": "Y sigue eligiendo lugares sencillos para nacer, como nuestra familia, como nuestra comunidad, como nuestro corazón."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Y",
+      "fromMs": 0,
+      "toMs": 100,
+      "dtwMs": 1320,
+      "p": 0.160731
+    },
+    {
+      "text": " sigue",
+      "fromMs": 100,
+      "toMs": 610,
+      "dtwMs": 1600,
+      "p": 0.970897
+    },
+    {
+      "text": " elig",
+      "fromMs": 610,
+      "toMs": 1020,
+      "dtwMs": 1920,
+      "p": 0.996624
+    },
+    {
+      "text": "iendo",
+      "fromMs": 1020,
+      "toMs": 1530,
+      "dtwMs": 2180,
+      "p": 0.999971
+    },
+    {
+      "text": " lugares",
+      "fromMs": 1530,
+      "toMs": 2240,
+      "dtwMs": 2660,
+      "p": 0.996591
+    },
+    {
+      "text": " sencill",
+      "fromMs": 2240,
+      "toMs": 2940,
+      "dtwMs": 3160,
+      "p": 0.998294
+    },
+    {
+      "text": "os",
+      "fromMs": 2940,
+      "toMs": 3150,
+      "dtwMs": 3360,
+      "p": 0.999804
+    },
+    {
+      "text": " para",
+      "fromMs": 3150,
+      "toMs": 3560,
+      "dtwMs": 3580,
+      "p": 0.997809
+    },
+    {
+      "text": " n",
+      "fromMs": 3560,
+      "toMs": 3660,
+      "dtwMs": 3780,
+      "p": 0.711317
+    },
+    {
+      "text": "acer",
+      "fromMs": 3660,
+      "toMs": 4100,
+      "dtwMs": 4060,
+      "p": 0.997512
+    },
+    {
+      "text": ",",
+      "fromMs": 4100,
+      "toMs": 4240,
+      "dtwMs": 4680,
+      "p": 0.853138
+    },
+    {
+      "text": " como",
+      "fromMs": 4240,
+      "toMs": 4530,
+      "dtwMs": 4800,
+      "p": 0.773359
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 4600,
+      "toMs": 5030,
+      "dtwMs": 5080,
+      "p": 0.996717
+    },
+    {
+      "text": " familia",
+      "fromMs": 5030,
+      "toMs": 5530,
+      "dtwMs": 5680,
+      "p": 0.994778
+    },
+    {
+      "text": ",",
+      "fromMs": 5530,
+      "toMs": 5690,
+      "dtwMs": 6100,
+      "p": 0.999661
+    },
+    {
+      "text": " como",
+      "fromMs": 5700,
+      "toMs": 5980,
+      "dtwMs": 6300,
+      "p": 0.979802
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 5980,
+      "toMs": 6470,
+      "dtwMs": 6620,
+      "p": 0.999504
+    },
+    {
+      "text": " comunidad",
+      "fromMs": 6470,
+      "toMs": 7100,
+      "dtwMs": 7220,
+      "p": 0.997737
+    },
+    {
+      "text": ",",
+      "fromMs": 7100,
+      "toMs": 7260,
+      "dtwMs": 7700,
+      "p": 0.999394
+    },
+    {
+      "text": " como",
+      "fromMs": 7260,
+      "toMs": 7570,
+      "dtwMs": 8120,
+      "p": 0.96205
+    },
+    {
+      "text": " nuestro",
+      "fromMs": 7570,
+      "toMs": 8140,
+      "dtwMs": 8420,
+      "p": 0.998969
+    },
+    {
+      "text": " corazón",
+      "fromMs": 8140,
+      "toMs": 8700,
+      "dtwMs": 8920,
+      "p": 0.998201
+    },
+    {
+      "text": ".",
+      "fromMs": 8700,
+      "toMs": 8940,
+      "dtwMs": 8920,
+      "p": 0.991499
+    }
+  ]
+}

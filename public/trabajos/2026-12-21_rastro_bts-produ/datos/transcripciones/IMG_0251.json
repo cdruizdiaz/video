@@ -1,0 +1,141 @@
+{
+  "archivo": "IMG_0251.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 2600,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2600,
+      "texto": "en las CULS, pero si la hago, la pago rápido, esta es"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " en",
+      "fromMs": 0,
+      "toMs": 110,
+      "dtwMs": 60,
+      "p": 0.108064
+    },
+    {
+      "text": " las",
+      "fromMs": 170,
+      "toMs": 270,
+      "dtwMs": 140,
+      "p": 0.632622
+    },
+    {
+      "text": " C",
+      "fromMs": 270,
+      "toMs": 320,
+      "dtwMs": 280,
+      "p": 0.106636
+    },
+    {
+      "text": "UL",
+      "fromMs": 320,
+      "toMs": 380,
+      "dtwMs": 360,
+      "p": 0.544438
+    },
+    {
+      "text": "S",
+      "fromMs": 500,
+      "toMs": 500,
+      "dtwMs": 480,
+      "p": 0.773547
+    },
+    {
+      "text": ",",
+      "fromMs": 520,
+      "toMs": 650,
+      "dtwMs": 620,
+      "p": 0.313405
+    },
+    {
+      "text": " pero",
+      "fromMs": 650,
+      "toMs": 930,
+      "dtwMs": 1140,
+      "p": 0.735599
+    },
+    {
+      "text": " si",
+      "fromMs": 980,
+      "toMs": 1100,
+      "dtwMs": 1300,
+      "p": 0.91671
+    },
+    {
+      "text": " la",
+      "fromMs": 1100,
+      "toMs": 1250,
+      "dtwMs": 1420,
+      "p": 0.631493
+    },
+    {
+      "text": " hago",
+      "fromMs": 1250,
+      "toMs": 1560,
+      "dtwMs": 1560,
+      "p": 0.73537
+    },
+    {
+      "text": ",",
+      "fromMs": 1560,
+      "toMs": 1610,
+      "dtwMs": 1620,
+      "p": 0.525573
+    },
+    {
+      "text": " la",
+      "fromMs": 1610,
+      "toMs": 1640,
+      "dtwMs": 1680,
+      "p": 0.880498
+    },
+    {
+      "text": " p",
+      "fromMs": 1700,
+      "toMs": 1700,
+      "dtwMs": 1760,
+      "p": 0.909237
+    },
+    {
+      "text": "ago",
+      "fromMs": 1710,
+      "toMs": 1800,
+      "dtwMs": 1820,
+      "p": 0.987583
+    },
+    {
+      "text": " rápido",
+      "fromMs": 1800,
+      "toMs": 2370,
+      "dtwMs": 2200,
+      "p": 0.828411
+    },
+    {
+      "text": ",",
+      "fromMs": 2550,
+      "toMs": 2590,
+      "dtwMs": 2340,
+      "p": 0.419421
+    },
+    {
+      "text": " esta",
+      "fromMs": 2590,
+      "toMs": 2590,
+      "dtwMs": 2540,
+      "p": 0.815307
+    },
+    {
+      "text": " es",
+      "fromMs": 2590,
+      "toMs": 2590,
+      "dtwMs": 2560,
+      "p": 0.574132
+    }
+  ]
+}

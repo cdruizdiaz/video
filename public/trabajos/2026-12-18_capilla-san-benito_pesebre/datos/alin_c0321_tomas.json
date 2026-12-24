@@ -1,0 +1,62 @@
+[
+ {
+  "palabra": "Yo",
+  "ini": 0.2,
+  "fin": 0.58
+ },
+ {
+  "palabra": "traje",
+  "ini": 0.7,
+  "fin": 1.0
+ },
+ {
+  "palabra": "oro.",
+  "ini": 1.2,
+  "fin": 1.56
+ },
+ {
+  "palabra": "Más",
+  "ini": 1.66,
+  "fin": 1.8
+ },
+ {
+  "palabra": "fuerte",
+  "ini": 1.84,
+  "fin": 2.06
+ },
+ {
+  "palabra": "porque",
+  "ini": 2.12,
+  "fin": 2.24
+ },
+ {
+  "palabra": "hay",
+  "ini": 2.26,
+  "fin": 2.32
+ },
+ {
+  "palabra": "mucho",
+  "ini": 2.34,
+  "fin": 2.56
+ },
+ {
+  "palabra": "ruido.",
+  "ini": 2.66,
+  "fin": 2.9
+ },
+ {
+  "palabra": "Yo",
+  "ini": 2.96,
+  "fin": 3.0
+ },
+ {
+  "palabra": "traje",
+  "ini": 3.02,
+  "fin": 3.42
+ },
+ {
+  "palabra": "oro.",
+  "ini": 3.62,
+  "fin": 4.4
+ }
+]

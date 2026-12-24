@@ -1,0 +1,120 @@
+{
+  "archivo": "vc_00143.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 12032,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2840,
+      "texto": "¿Qué tenés para decir vos que sos de tantas entrevistas?"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 10,
+      "toMs": 50,
+      "dtwMs": 160,
+      "p": 0.929763
+    },
+    {
+      "text": "Qué",
+      "fromMs": 50,
+      "toMs": 220,
+      "dtwMs": 260,
+      "p": 0.988172
+    },
+    {
+      "text": " ten",
+      "fromMs": 220,
+      "toMs": 390,
+      "dtwMs": 400,
+      "p": 0.986728
+    },
+    {
+      "text": "és",
+      "fromMs": 390,
+      "toMs": 500,
+      "dtwMs": 480,
+      "p": 0.997963
+    },
+    {
+      "text": " para",
+      "fromMs": 500,
+      "toMs": 730,
+      "dtwMs": 640,
+      "p": 0.999028
+    },
+    {
+      "text": " decir",
+      "fromMs": 730,
+      "toMs": 1010,
+      "dtwMs": 1040,
+      "p": 0.999405
+    },
+    {
+      "text": " vos",
+      "fromMs": 1010,
+      "toMs": 1180,
+      "dtwMs": 1580,
+      "p": 0.819731
+    },
+    {
+      "text": " que",
+      "fromMs": 1180,
+      "toMs": 1340,
+      "dtwMs": 1720,
+      "p": 0.815333
+    },
+    {
+      "text": " sos",
+      "fromMs": 1350,
+      "toMs": 1520,
+      "dtwMs": 1880,
+      "p": 0.997912
+    },
+    {
+      "text": " de",
+      "fromMs": 1520,
+      "toMs": 1620,
+      "dtwMs": 2000,
+      "p": 0.994729
+    },
+    {
+      "text": " tant",
+      "fromMs": 1630,
+      "toMs": 1860,
+      "dtwMs": 2140,
+      "p": 0.998885
+    },
+    {
+      "text": "as",
+      "fromMs": 1860,
+      "toMs": 1970,
+      "dtwMs": 2260,
+      "p": 0.999428
+    },
+    {
+      "text": " entrev",
+      "fromMs": 1970,
+      "toMs": 2310,
+      "dtwMs": 2540,
+      "p": 0.997141
+    },
+    {
+      "text": "istas",
+      "fromMs": 2310,
+      "toMs": 2590,
+      "dtwMs": 2820,
+      "p": 0.998689
+    },
+    {
+      "text": "?",
+      "fromMs": 2590,
+      "toMs": 2840,
+      "dtwMs": 2820,
+      "p": 0.996753
+    }
+  ]
+}

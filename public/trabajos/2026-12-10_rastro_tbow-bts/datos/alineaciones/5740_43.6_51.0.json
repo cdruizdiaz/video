@@ -1,0 +1,45 @@
+{
+ "texto": "Porque veinte años no pasan sin dejar rastro.",
+ "palabras": [
+  {
+   "palabra": "Porque",
+   "ini": 46.54,
+   "fin": 46.76
+  },
+  {
+   "palabra": "veinte",
+   "ini": 46.82,
+   "fin": 47.04
+  },
+  {
+   "palabra": "años",
+   "ini": 47.1,
+   "fin": 47.28
+  },
+  {
+   "palabra": "no",
+   "ini": 49.0,
+   "fin": 49.38
+  },
+  {
+   "palabra": "pasan",
+   "ini": 49.7,
+   "fin": 49.94
+  },
+  {
+   "palabra": "sin",
+   "ini": 50.0,
+   "fin": 50.12
+  },
+  {
+   "palabra": "dejar",
+   "ini": 50.16,
+   "fin": 50.38
+  },
+  {
+   "palabra": "rastro.",
+   "ini": 50.44,
+   "fin": 50.72
+  }
+ ]
+}

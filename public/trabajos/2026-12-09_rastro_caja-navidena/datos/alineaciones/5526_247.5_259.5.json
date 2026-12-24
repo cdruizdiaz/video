@@ -1,0 +1,70 @@
+{
+ "texto": "¿Competimos? no se va a perder. ¿Por qué? Solo porque hice sesenta cajitas.",
+ "palabras": [
+  {
+   "palabra": "¿Competimos?",
+   "ini": 249.96,
+   "fin": 250.52
+  },
+  {
+   "palabra": "no",
+   "ini": 252.86,
+   "fin": 252.92
+  },
+  {
+   "palabra": "se",
+   "ini": 253.04,
+   "fin": 253.1
+  },
+  {
+   "palabra": "va",
+   "ini": 253.14,
+   "fin": 253.18
+  },
+  {
+   "palabra": "a",
+   "ini": 253.22,
+   "fin": 253.24
+  },
+  {
+   "palabra": "perder.",
+   "ini": 253.28,
+   "fin": 253.52
+  },
+  {
+   "palabra": "¿Por",
+   "ini": 254.46,
+   "fin": 254.56
+  },
+  {
+   "palabra": "qué?",
+   "ini": 254.62,
+   "fin": 254.72
+  },
+  {
+   "palabra": "Solo",
+   "ini": 256.12,
+   "fin": 256.32
+  },
+  {
+   "palabra": "porque",
+   "ini": 256.36,
+   "fin": 256.56
+  },
+  {
+   "palabra": "hice",
+   "ini": 256.58,
+   "fin": 256.74
+  },
+  {
+   "palabra": "sesenta",
+   "ini": 256.8,
+   "fin": 257.3
+  },
+  {
+   "palabra": "cajitas.",
+   "ini": 257.36,
+   "fin": 259.48
+  }
+ ]
+}

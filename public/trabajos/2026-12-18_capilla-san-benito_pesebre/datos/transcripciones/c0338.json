@@ -1,0 +1,181 @@
+{
+  "archivo": "c0338.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 14515,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 8180,
+      "texto": "María escuchó a Dios."
+    },
+    {
+      "desdeMs": 8900,
+      "hastaMs": 14040,
+      "texto": "Las cosas más importantes de la vida comienzan cuando aprendemos a escuchar."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " María",
+      "fromMs": 0,
+      "toMs": 2400,
+      "dtwMs": 6640,
+      "p": 0.377034
+    },
+    {
+      "text": " escuch",
+      "fromMs": 2400,
+      "toMs": 5280,
+      "dtwMs": 7440,
+      "p": 0.824381
+    },
+    {
+      "text": "ó",
+      "fromMs": 5280,
+      "toMs": 5760,
+      "dtwMs": 7680,
+      "p": 0.909604
+    },
+    {
+      "text": " a",
+      "fromMs": 5760,
+      "toMs": 6240,
+      "dtwMs": 7860,
+      "p": 0.996295
+    },
+    {
+      "text": " Dios",
+      "fromMs": 6240,
+      "toMs": 8180,
+      "dtwMs": 8100,
+      "p": 0.998159
+    },
+    {
+      "text": ".",
+      "fromMs": 8180,
+      "toMs": 8180,
+      "dtwMs": 8500,
+      "p": 0.690271
+    },
+    {
+      "text": " Las",
+      "fromMs": 8900,
+      "toMs": 8900,
+      "dtwMs": 9000,
+      "p": 0.998407
+    },
+    {
+      "text": " cosas",
+      "fromMs": 8900,
+      "toMs": 8980,
+      "dtwMs": 9420,
+      "p": 0.999966
+    },
+    {
+      "text": " más",
+      "fromMs": 8980,
+      "toMs": 9280,
+      "dtwMs": 9880,
+      "p": 0.9993
+    },
+    {
+      "text": " importantes",
+      "fromMs": 9280,
+      "toMs": 10400,
+      "dtwMs": 10580,
+      "p": 0.999249
+    },
+    {
+      "text": " de",
+      "fromMs": 10400,
+      "toMs": 10600,
+      "dtwMs": 10780,
+      "p": 0.996415
+    },
+    {
+      "text": " la",
+      "fromMs": 10600,
+      "toMs": 10800,
+      "dtwMs": 10920,
+      "p": 0.999954
+    },
+    {
+      "text": " vida",
+      "fromMs": 10800,
+      "toMs": 11240,
+      "dtwMs": 11200,
+      "p": 0.9998
+    },
+    {
+      "text": " com",
+      "fromMs": 11240,
+      "toMs": 11610,
+      "dtwMs": 11900,
+      "p": 0.866601
+    },
+    {
+      "text": "ien",
+      "fromMs": 11610,
+      "toMs": 11980,
+      "dtwMs": 12040,
+      "p": 0.99389
+    },
+    {
+      "text": "zan",
+      "fromMs": 11980,
+      "toMs": 12360,
+      "dtwMs": 12320,
+      "p": 0.99842
+    },
+    {
+      "text": " cuando",
+      "fromMs": 12360,
+      "toMs": 12720,
+      "dtwMs": 12920,
+      "p": 0.973797
+    },
+    {
+      "text": " aprend",
+      "fromMs": 12720,
+      "toMs": 13080,
+      "dtwMs": 13200,
+      "p": 0.999291
+    },
+    {
+      "text": "emos",
+      "fromMs": 13080,
+      "toMs": 13310,
+      "dtwMs": 13400,
+      "p": 0.995786
+    },
+    {
+      "text": " a",
+      "fromMs": 13310,
+      "toMs": 13370,
+      "dtwMs": 13560,
+      "p": 0.99867
+    },
+    {
+      "text": " escuch",
+      "fromMs": 13370,
+      "toMs": 13730,
+      "dtwMs": 13840,
+      "p": 0.999272
+    },
+    {
+      "text": "ar",
+      "fromMs": 13730,
+      "toMs": 13840,
+      "dtwMs": 14020,
+      "p": 0.928173
+    },
+    {
+      "text": ".",
+      "fromMs": 13840,
+      "toMs": 14040,
+      "dtwMs": 14020,
+      "p": 0.996367
+    }
+  ]
+}

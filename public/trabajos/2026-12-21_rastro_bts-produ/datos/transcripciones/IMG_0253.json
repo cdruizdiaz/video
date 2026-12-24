@@ -1,0 +1,76 @@
+{
+  "archivo": "IMG_0253.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5182,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1121
+      ],
+      [
+        1427,
+        2492
+      ],
+      [
+        3068,
+        5182
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 5182,
+      "texto": "los retratos normales."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " los",
+      "fromMs": 30,
+      "toMs": 770,
+      "dtwMs": 120,
+      "p": 0.666293
+    },
+    {
+      "text": " ret",
+      "fromMs": 770,
+      "toMs": 1546,
+      "dtwMs": 300,
+      "p": 0.984643
+    },
+    {
+      "text": "ratos",
+      "fromMs": 1546,
+      "toMs": 3102,
+      "dtwMs": 480,
+      "p": 0.997383
+    },
+    {
+      "text": " normal",
+      "fromMs": 3132,
+      "toMs": 4642,
+      "dtwMs": 720,
+      "p": 0.986924
+    },
+    {
+      "text": "es",
+      "fromMs": 4642,
+      "toMs": 4802,
+      "dtwMs": 1040,
+      "p": 0.999308
+    },
+    {
+      "text": ".",
+      "fromMs": 5182,
+      "toMs": 5182,
+      "dtwMs": 1121,
+      "p": 0.484526
+    }
+  ]
+}

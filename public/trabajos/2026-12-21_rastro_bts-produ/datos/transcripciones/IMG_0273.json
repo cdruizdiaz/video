@@ -1,0 +1,96 @@
+{
+  "archivo": "IMG_0273.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 5100,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        841,
+        3733
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 841,
+      "hastaMs": 3733,
+      "texto": "y uno con la camarita o con tu cámara"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " y",
+      "fromMs": 851,
+      "toMs": 1011,
+      "dtwMs": 1201,
+      "p": 0.529885
+    },
+    {
+      "text": " uno",
+      "fromMs": 1031,
+      "toMs": 1521,
+      "dtwMs": 1581,
+      "p": 0.0794726
+    },
+    {
+      "text": " con",
+      "fromMs": 1521,
+      "toMs": 2031,
+      "dtwMs": 1781,
+      "p": 0.959687
+    },
+    {
+      "text": " la",
+      "fromMs": 2031,
+      "toMs": 2371,
+      "dtwMs": 1861,
+      "p": 0.970415
+    },
+    {
+      "text": " camar",
+      "fromMs": 2371,
+      "toMs": 3221,
+      "dtwMs": 2041,
+      "p": 0.269121
+    },
+    {
+      "text": "ita",
+      "fromMs": 3221,
+      "toMs": 3611,
+      "dtwMs": 2281,
+      "p": 0.999178
+    },
+    {
+      "text": " o",
+      "fromMs": 3733,
+      "toMs": 3733,
+      "dtwMs": 2441,
+      "p": 0.733702
+    },
+    {
+      "text": " con",
+      "fromMs": 3733,
+      "toMs": 3733,
+      "dtwMs": 3001,
+      "p": 0.923972
+    },
+    {
+      "text": " tu",
+      "fromMs": 3733,
+      "toMs": 3733,
+      "dtwMs": 3101,
+      "p": 0.751409
+    },
+    {
+      "text": " cámara",
+      "fromMs": 3733,
+      "toMs": 3733,
+      "dtwMs": 3361,
+      "p": 0.764623
+    }
+  ]
+}

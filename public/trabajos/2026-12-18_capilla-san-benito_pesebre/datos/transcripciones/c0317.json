@@ -1,0 +1,50 @@
+{
+  "archivo": "c0317.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 8510,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2460,
+      "texto": "¡Va bien!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 0,
+      "toMs": 240,
+      "dtwMs": 700,
+      "p": 0.143161
+    },
+    {
+      "text": "V",
+      "fromMs": 240,
+      "toMs": 480,
+      "dtwMs": 700,
+      "p": 0.207699
+    },
+    {
+      "text": "a",
+      "fromMs": 480,
+      "toMs": 720,
+      "dtwMs": 780,
+      "p": 0.658113
+    },
+    {
+      "text": " bien",
+      "fromMs": 720,
+      "toMs": 1670,
+      "dtwMs": 2440,
+      "p": 0.964584
+    },
+    {
+      "text": "!",
+      "fromMs": 1720,
+      "toMs": 2460,
+      "dtwMs": 2440,
+      "p": 0.989332
+    }
+  ]
+}

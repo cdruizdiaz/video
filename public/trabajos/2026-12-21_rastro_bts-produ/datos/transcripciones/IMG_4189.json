@@ -1,0 +1,682 @@
+{
+  "archivo": "IMG_4189.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 13132,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "- ¿Está bien? - No, no, no, no."
+    },
+    {
+      "desdeMs": 2000,
+      "hastaMs": 4000,
+      "texto": "- ¿Está bien? - No, no, no, no."
+    },
+    {
+      "desdeMs": 4000,
+      "hastaMs": 6000,
+      "texto": "- ¿Está bien? - No, no, no."
+    },
+    {
+      "desdeMs": 6000,
+      "hastaMs": 8000,
+      "texto": "- ¿Está bien? - Sí, está bien."
+    },
+    {
+      "desdeMs": 8000,
+      "hastaMs": 10000,
+      "texto": "- ¿Está bien? - Sí, está bien."
+    },
+    {
+      "desdeMs": 10000,
+      "hastaMs": 12000,
+      "texto": "- ¿Está bien? - Sí, está bien."
+    },
+    {
+      "desdeMs": 12000,
+      "hastaMs": 13140,
+      "texto": "- ¿Está bien? - Sí, está bien."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " -",
+      "fromMs": 0,
+      "toMs": 150,
+      "dtwMs": 2320,
+      "p": 0.166634
+    },
+    {
+      "text": " ¿",
+      "fromMs": 150,
+      "toMs": 290,
+      "dtwMs": 3060,
+      "p": 0.203285
+    },
+    {
+      "text": "Est",
+      "fromMs": 300,
+      "toMs": 760,
+      "dtwMs": 3080,
+      "p": 0.267542
+    },
+    {
+      "text": "á",
+      "fromMs": 760,
+      "toMs": 910,
+      "dtwMs": 3100,
+      "p": 0.809971
+    },
+    {
+      "text": " bien",
+      "fromMs": 910,
+      "toMs": 1520,
+      "dtwMs": 3220,
+      "p": 0.974695
+    },
+    {
+      "text": "?",
+      "fromMs": 1520,
+      "toMs": 2000,
+      "dtwMs": 3480,
+      "p": 0.958577
+    },
+    {
+      "text": " -",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 3540,
+      "p": 0.93376
+    },
+    {
+      "text": " No",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 3680,
+      "p": 0.412247
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 3860,
+      "p": 0.15499
+    },
+    {
+      "text": " no",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 3860,
+      "p": 0.724593
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 3900,
+      "p": 0.534396
+    },
+    {
+      "text": " no",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 4040,
+      "p": 0.970897
+    },
+    {
+      "text": ",",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 4040,
+      "p": 0.423992
+    },
+    {
+      "text": " no",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 4700,
+      "p": 0.986662
+    },
+    {
+      "text": ".",
+      "fromMs": 2000,
+      "toMs": 2000,
+      "dtwMs": 4700,
+      "p": 0.581808
+    },
+    {
+      "text": " -",
+      "fromMs": 2000,
+      "toMs": 2060,
+      "dtwMs": 4700,
+      "p": 0.953025
+    },
+    {
+      "text": " ¿",
+      "fromMs": 2060,
+      "toMs": 2120,
+      "dtwMs": 4700,
+      "p": 0.414286
+    },
+    {
+      "text": "Est",
+      "fromMs": 2120,
+      "toMs": 2310,
+      "dtwMs": 4760,
+      "p": 0.877257
+    },
+    {
+      "text": "á",
+      "fromMs": 2310,
+      "toMs": 2370,
+      "dtwMs": 5020,
+      "p": 0.937814
+    },
+    {
+      "text": " bien",
+      "fromMs": 2370,
+      "toMs": 2620,
+      "dtwMs": 5460,
+      "p": 0.99956
+    },
+    {
+      "text": "?",
+      "fromMs": 2620,
+      "toMs": 2810,
+      "dtwMs": 5460,
+      "p": 0.980533
+    },
+    {
+      "text": " -",
+      "fromMs": 2810,
+      "toMs": 2860,
+      "dtwMs": 5460,
+      "p": 0.990208
+    },
+    {
+      "text": " No",
+      "fromMs": 2870,
+      "toMs": 2990,
+      "dtwMs": 5460,
+      "p": 0.563305
+    },
+    {
+      "text": ",",
+      "fromMs": 2990,
+      "toMs": 3110,
+      "dtwMs": 5760,
+      "p": 0.599496
+    },
+    {
+      "text": " no",
+      "fromMs": 3110,
+      "toMs": 3230,
+      "dtwMs": 6760,
+      "p": 0.911447
+    },
+    {
+      "text": ",",
+      "fromMs": 3230,
+      "toMs": 3350,
+      "dtwMs": 6940,
+      "p": 0.74687
+    },
+    {
+      "text": " no",
+      "fromMs": 3350,
+      "toMs": 3470,
+      "dtwMs": 6940,
+      "p": 0.991518
+    },
+    {
+      "text": ",",
+      "fromMs": 3470,
+      "toMs": 3590,
+      "dtwMs": 6940,
+      "p": 0.434523
+    },
+    {
+      "text": " no",
+      "fromMs": 3590,
+      "toMs": 3710,
+      "dtwMs": 7020,
+      "p": 0.99578
+    },
+    {
+      "text": ".",
+      "fromMs": 3710,
+      "toMs": 4000,
+      "dtwMs": 7020,
+      "p": 0.681112
+    },
+    {
+      "text": " -",
+      "fromMs": 4000,
+      "toMs": 4070,
+      "dtwMs": 7020,
+      "p": 0.985247
+    },
+    {
+      "text": " ¿",
+      "fromMs": 4070,
+      "toMs": 4140,
+      "dtwMs": 7100,
+      "p": 0.39412
+    },
+    {
+      "text": "Est",
+      "fromMs": 4140,
+      "toMs": 4360,
+      "dtwMs": 7100,
+      "p": 0.794223
+    },
+    {
+      "text": "á",
+      "fromMs": 4360,
+      "toMs": 4430,
+      "dtwMs": 7100,
+      "p": 0.974922
+    },
+    {
+      "text": " bien",
+      "fromMs": 4430,
+      "toMs": 4720,
+      "dtwMs": 7100,
+      "p": 0.999846
+    },
+    {
+      "text": "?",
+      "fromMs": 4720,
+      "toMs": 4940,
+      "dtwMs": 7100,
+      "p": 0.987089
+    },
+    {
+      "text": " -",
+      "fromMs": 4940,
+      "toMs": 5010,
+      "dtwMs": 7100,
+      "p": 0.994268
+    },
+    {
+      "text": " No",
+      "fromMs": 5010,
+      "toMs": 5150,
+      "dtwMs": 7140,
+      "p": 0.482181
+    },
+    {
+      "text": ",",
+      "fromMs": 5150,
+      "toMs": 5290,
+      "dtwMs": 7140,
+      "p": 0.903973
+    },
+    {
+      "text": " no",
+      "fromMs": 5290,
+      "toMs": 5430,
+      "dtwMs": 7140,
+      "p": 0.951083
+    },
+    {
+      "text": ",",
+      "fromMs": 5430,
+      "toMs": 5570,
+      "dtwMs": 7140,
+      "p": 0.75917
+    },
+    {
+      "text": " no",
+      "fromMs": 5570,
+      "toMs": 5710,
+      "dtwMs": 7140,
+      "p": 0.993659
+    },
+    {
+      "text": ".",
+      "fromMs": 5710,
+      "toMs": 6000,
+      "dtwMs": 7140,
+      "p": 0.550753
+    },
+    {
+      "text": " -",
+      "fromMs": 6000,
+      "toMs": 6060,
+      "dtwMs": 7140,
+      "p": 0.992344
+    },
+    {
+      "text": " ¿",
+      "fromMs": 6060,
+      "toMs": 6120,
+      "dtwMs": 7140,
+      "p": 0.710522
+    },
+    {
+      "text": "Est",
+      "fromMs": 6120,
+      "toMs": 6320,
+      "dtwMs": 7140,
+      "p": 0.846569
+    },
+    {
+      "text": "á",
+      "fromMs": 6320,
+      "toMs": 6380,
+      "dtwMs": 7140,
+      "p": 0.987321
+    },
+    {
+      "text": " bien",
+      "fromMs": 6380,
+      "toMs": 6650,
+      "dtwMs": 7140,
+      "p": 0.999857
+    },
+    {
+      "text": "?",
+      "fromMs": 6650,
+      "toMs": 6840,
+      "dtwMs": 7140,
+      "p": 0.993235
+    },
+    {
+      "text": " -",
+      "fromMs": 6840,
+      "toMs": 6910,
+      "dtwMs": 7140,
+      "p": 0.99697
+    },
+    {
+      "text": " Sí",
+      "fromMs": 6910,
+      "toMs": 7040,
+      "dtwMs": 7140,
+      "p": 0.782564
+    },
+    {
+      "text": ",",
+      "fromMs": 7040,
+      "toMs": 7170,
+      "dtwMs": 7200,
+      "p": 0.928233
+    },
+    {
+      "text": " está",
+      "fromMs": 7170,
+      "toMs": 7440,
+      "dtwMs": 7560,
+      "p": 0.322772
+    },
+    {
+      "text": " bien",
+      "fromMs": 7440,
+      "toMs": 7710,
+      "dtwMs": 7820,
+      "p": 0.995775
+    },
+    {
+      "text": ".",
+      "fromMs": 7710,
+      "toMs": 8000,
+      "dtwMs": 9260,
+      "p": 0.938967
+    },
+    {
+      "text": " -",
+      "fromMs": 8000,
+      "toMs": 8060,
+      "dtwMs": 9680,
+      "p": 0.986369
+    },
+    {
+      "text": " ¿",
+      "fromMs": 8060,
+      "toMs": 8120,
+      "dtwMs": 9680,
+      "p": 0.666553
+    },
+    {
+      "text": "Est",
+      "fromMs": 8120,
+      "toMs": 8320,
+      "dtwMs": 9680,
+      "p": 0.971697
+    },
+    {
+      "text": "á",
+      "fromMs": 8320,
+      "toMs": 8380,
+      "dtwMs": 9680,
+      "p": 0.972973
+    },
+    {
+      "text": " bien",
+      "fromMs": 8380,
+      "toMs": 8650,
+      "dtwMs": 9980,
+      "p": 0.999908
+    },
+    {
+      "text": "?",
+      "fromMs": 8650,
+      "toMs": 8840,
+      "dtwMs": 10180,
+      "p": 0.988976
+    },
+    {
+      "text": " -",
+      "fromMs": 8840,
+      "toMs": 8910,
+      "dtwMs": 10180,
+      "p": 0.993395
+    },
+    {
+      "text": " Sí",
+      "fromMs": 8910,
+      "toMs": 9040,
+      "dtwMs": 10500,
+      "p": 0.791581
+    },
+    {
+      "text": ",",
+      "fromMs": 9040,
+      "toMs": 9170,
+      "dtwMs": 10880,
+      "p": 0.763538
+    },
+    {
+      "text": " está",
+      "fromMs": 9170,
+      "toMs": 9440,
+      "dtwMs": 10920,
+      "p": 0.928858
+    },
+    {
+      "text": " bien",
+      "fromMs": 9440,
+      "toMs": 9710,
+      "dtwMs": 10920,
+      "p": 0.999032
+    },
+    {
+      "text": ".",
+      "fromMs": 9710,
+      "toMs": 10000,
+      "dtwMs": 11280,
+      "p": 0.954857
+    },
+    {
+      "text": " -",
+      "fromMs": 10000,
+      "toMs": 10060,
+      "dtwMs": 11520,
+      "p": 0.987452
+    },
+    {
+      "text": " ¿",
+      "fromMs": 10060,
+      "toMs": 10120,
+      "dtwMs": 11560,
+      "p": 0.796043
+    },
+    {
+      "text": "Est",
+      "fromMs": 10120,
+      "toMs": 10320,
+      "dtwMs": 11660,
+      "p": 0.977894
+    },
+    {
+      "text": "á",
+      "fromMs": 10320,
+      "toMs": 10380,
+      "dtwMs": 11740,
+      "p": 0.941925
+    },
+    {
+      "text": " bien",
+      "fromMs": 10380,
+      "toMs": 10650,
+      "dtwMs": 11740,
+      "p": 0.999952
+    },
+    {
+      "text": "?",
+      "fromMs": 10650,
+      "toMs": 10840,
+      "dtwMs": 11860,
+      "p": 0.978273
+    },
+    {
+      "text": " -",
+      "fromMs": 10840,
+      "toMs": 10910,
+      "dtwMs": 11860,
+      "p": 0.990337
+    },
+    {
+      "text": " Sí",
+      "fromMs": 10910,
+      "toMs": 11040,
+      "dtwMs": 11860,
+      "p": 0.708221
+    },
+    {
+      "text": ",",
+      "fromMs": 11040,
+      "toMs": 11170,
+      "dtwMs": 11860,
+      "p": 0.71412
+    },
+    {
+      "text": " está",
+      "fromMs": 11170,
+      "toMs": 11440,
+      "dtwMs": 11860,
+      "p": 0.865198
+    },
+    {
+      "text": " bien",
+      "fromMs": 11440,
+      "toMs": 11710,
+      "dtwMs": 12080,
+      "p": 0.999512
+    },
+    {
+      "text": ".",
+      "fromMs": 11710,
+      "toMs": 12000,
+      "dtwMs": 12460,
+      "p": 0.953377
+    },
+    {
+      "text": " -",
+      "fromMs": 12000,
+      "toMs": 12030,
+      "dtwMs": 12460,
+      "p": 0.982379
+    },
+    {
+      "text": " ¿",
+      "fromMs": 12030,
+      "toMs": 12060,
+      "dtwMs": 12460,
+      "p": 0.887775
+    },
+    {
+      "text": "Est",
+      "fromMs": 12060,
+      "toMs": 12170,
+      "dtwMs": 12460,
+      "p": 0.977581
+    },
+    {
+      "text": "á",
+      "fromMs": 12170,
+      "toMs": 12200,
+      "dtwMs": 12460,
+      "p": 0.951856
+    },
+    {
+      "text": " bien",
+      "fromMs": 12200,
+      "toMs": 12350,
+      "dtwMs": 12460,
+      "p": 0.999968
+    },
+    {
+      "text": "?",
+      "fromMs": 12350,
+      "toMs": 12460,
+      "dtwMs": 12580,
+      "p": 0.96794
+    },
+    {
+      "text": " -",
+      "fromMs": 12460,
+      "toMs": 12490,
+      "dtwMs": 12700,
+      "p": 0.986539
+    },
+    {
+      "text": " Sí",
+      "fromMs": 12490,
+      "toMs": 12560,
+      "dtwMs": 12700,
+      "p": 0.732559
+    },
+    {
+      "text": ",",
+      "fromMs": 12560,
+      "toMs": 12630,
+      "dtwMs": 12800,
+      "p": 0.733435
+    },
+    {
+      "text": " está",
+      "fromMs": 12630,
+      "toMs": 12770,
+      "dtwMs": 12800,
+      "p": 0.957443
+    },
+    {
+      "text": " bien",
+      "fromMs": 12770,
+      "toMs": 12930,
+      "dtwMs": 12800,
+      "p": 0.999504
+    },
+    {
+      "text": ".",
+      "fromMs": 12930,
+      "toMs": 13140,
+      "dtwMs": 12800,
+      "p": 0.957547
+    }
+  ]
+}

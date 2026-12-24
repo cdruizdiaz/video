@@ -1,0 +1,310 @@
+{
+  "archivo": "vc_00163.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 24544,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 1540,
+      "texto": "¡Bajá la ceja, Marcelo!"
+    },
+    {
+      "desdeMs": 13700,
+      "hastaMs": 15320,
+      "texto": "¡Bajá la ceja, Marcelo!"
+    },
+    {
+      "desdeMs": 16640,
+      "hastaMs": 18320,
+      "texto": "¡Bajá la ceja, Marcelo!"
+    },
+    {
+      "desdeMs": 22160,
+      "hastaMs": 24020,
+      "texto": "Vale, anda haciendo cortes."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 60,
+      "dtwMs": 360,
+      "p": 0.285941
+    },
+    {
+      "text": "B",
+      "fromMs": 60,
+      "toMs": 120,
+      "dtwMs": 440,
+      "p": 0.968094
+    },
+    {
+      "text": "aj",
+      "fromMs": 120,
+      "toMs": 250,
+      "dtwMs": 560,
+      "p": 0.914257
+    },
+    {
+      "text": "á",
+      "fromMs": 310,
+      "toMs": 310,
+      "dtwMs": 600,
+      "p": 0.981283
+    },
+    {
+      "text": " la",
+      "fromMs": 370,
+      "toMs": 440,
+      "dtwMs": 720,
+      "p": 0.868994
+    },
+    {
+      "text": " ce",
+      "fromMs": 440,
+      "toMs": 570,
+      "dtwMs": 920,
+      "p": 0.994213
+    },
+    {
+      "text": "ja",
+      "fromMs": 570,
+      "toMs": 700,
+      "dtwMs": 1020,
+      "p": 0.998475
+    },
+    {
+      "text": ",",
+      "fromMs": 700,
+      "toMs": 830,
+      "dtwMs": 1060,
+      "p": 0.390485
+    },
+    {
+      "text": " Marcel",
+      "fromMs": 830,
+      "toMs": 1230,
+      "dtwMs": 1300,
+      "p": 0.992661
+    },
+    {
+      "text": "o",
+      "fromMs": 1230,
+      "toMs": 1290,
+      "dtwMs": 1520,
+      "p": 0.999796
+    },
+    {
+      "text": "!",
+      "fromMs": 1290,
+      "toMs": 1540,
+      "dtwMs": 5740,
+      "p": 0.997628
+    },
+    {
+      "text": " ¡",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 5920,
+      "p": 0.989442
+    },
+    {
+      "text": "B",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14100,
+      "p": 0.997792
+    },
+    {
+      "text": "aj",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14240,
+      "p": 0.992509
+    },
+    {
+      "text": "á",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14320,
+      "p": 0.999918
+    },
+    {
+      "text": " la",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14400,
+      "p": 0.99962
+    },
+    {
+      "text": " ce",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14600,
+      "p": 0.999781
+    },
+    {
+      "text": "ja",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14780,
+      "p": 0.999908
+    },
+    {
+      "text": ",",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 14820,
+      "p": 0.999403
+    },
+    {
+      "text": " Marcel",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 15140,
+      "p": 0.99976
+    },
+    {
+      "text": "o",
+      "fromMs": 13700,
+      "toMs": 13700,
+      "dtwMs": 15320,
+      "p": 0.999996
+    },
+    {
+      "text": "!",
+      "fromMs": 13720,
+      "toMs": 15320,
+      "dtwMs": 16900,
+      "p": 0.999539
+    },
+    {
+      "text": " ¡",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 16940,
+      "p": 0.998262
+    },
+    {
+      "text": "B",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 17040,
+      "p": 0.998542
+    },
+    {
+      "text": "aj",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 17140,
+      "p": 0.977752
+    },
+    {
+      "text": "á",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 17300,
+      "p": 0.999968
+    },
+    {
+      "text": " la",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 17420,
+      "p": 0.999922
+    },
+    {
+      "text": " ce",
+      "fromMs": 16640,
+      "toMs": 16640,
+      "dtwMs": 17580,
+      "p": 0.999691
+    },
+    {
+      "text": "ja",
+      "fromMs": 16650,
+      "toMs": 16750,
+      "dtwMs": 17740,
+      "p": 0.999916
+    },
+    {
+      "text": ",",
+      "fromMs": 16750,
+      "toMs": 17000,
+      "dtwMs": 17760,
+      "p": 0.999853
+    },
+    {
+      "text": " Marcel",
+      "fromMs": 17020,
+      "toMs": 17790,
+      "dtwMs": 18100,
+      "p": 0.999659
+    },
+    {
+      "text": "o",
+      "fromMs": 17790,
+      "toMs": 17920,
+      "dtwMs": 18280,
+      "p": 0.999996
+    },
+    {
+      "text": "!",
+      "fromMs": 17920,
+      "toMs": 18320,
+      "dtwMs": 20740,
+      "p": 0.99991
+    },
+    {
+      "text": " Vale",
+      "fromMs": 22160,
+      "toMs": 22160,
+      "dtwMs": 21380,
+      "p": 0.799215
+    },
+    {
+      "text": ",",
+      "fromMs": 22160,
+      "toMs": 22160,
+      "dtwMs": 23140,
+      "p": 0.993087
+    },
+    {
+      "text": " anda",
+      "fromMs": 22160,
+      "toMs": 22160,
+      "dtwMs": 23300,
+      "p": 0.794845
+    },
+    {
+      "text": " haciendo",
+      "fromMs": 22170,
+      "toMs": 22580,
+      "dtwMs": 23540,
+      "p": 0.991202
+    },
+    {
+      "text": " cort",
+      "fromMs": 22580,
+      "toMs": 23530,
+      "dtwMs": 23880,
+      "p": 0.996215
+    },
+    {
+      "text": "es",
+      "fromMs": 23530,
+      "toMs": 24020,
+      "dtwMs": 24000,
+      "p": 0.856452
+    },
+    {
+      "text": ".",
+      "fromMs": 24020,
+      "toMs": 24020,
+      "dtwMs": 24000,
+      "p": 0.710827
+    }
+  ]
+}

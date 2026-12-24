@@ -1,0 +1,303 @@
+{
+  "archivo": "c0359.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 18020,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4860,
+      "texto": "En esta Navidad, comenzamos un camino."
+    },
+    {
+      "desdeMs": 5640,
+      "hastaMs": 8360,
+      "texto": "Jesús quiere seguir naciendo cada uno."
+    },
+    {
+      "desdeMs": 9080,
+      "hastaMs": 13080,
+      "texto": "En nuestra palabra, en nuestros gestos, en nuestra familia."
+    },
+    {
+      "desdeMs": 13760,
+      "hastaMs": 15900,
+      "texto": "Especialmente en nuestro corazón."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " En",
+      "fromMs": 10,
+      "toMs": 500,
+      "dtwMs": 2500,
+      "p": 0.830075
+    },
+    {
+      "text": " esta",
+      "fromMs": 500,
+      "toMs": 1500,
+      "dtwMs": 2720,
+      "p": 0.940304
+    },
+    {
+      "text": " Nav",
+      "fromMs": 1500,
+      "toMs": 2250,
+      "dtwMs": 2980,
+      "p": 0.902916
+    },
+    {
+      "text": "idad",
+      "fromMs": 2250,
+      "toMs": 3260,
+      "dtwMs": 3240,
+      "p": 0.999933
+    },
+    {
+      "text": ",",
+      "fromMs": 3260,
+      "toMs": 3390,
+      "dtwMs": 3500,
+      "p": 0.206635
+    },
+    {
+      "text": " comenz",
+      "fromMs": 3390,
+      "toMs": 3800,
+      "dtwMs": 4100,
+      "p": 0.979275
+    },
+    {
+      "text": "amos",
+      "fromMs": 3800,
+      "toMs": 4070,
+      "dtwMs": 4340,
+      "p": 0.998748
+    },
+    {
+      "text": " un",
+      "fromMs": 4070,
+      "toMs": 4200,
+      "dtwMs": 4540,
+      "p": 0.979325
+    },
+    {
+      "text": " camino",
+      "fromMs": 4200,
+      "toMs": 4610,
+      "dtwMs": 4800,
+      "p": 0.969561
+    },
+    {
+      "text": ".",
+      "fromMs": 4610,
+      "toMs": 4860,
+      "dtwMs": 5600,
+      "p": 0.825277
+    },
+    {
+      "text": " Jesús",
+      "fromMs": 5640,
+      "toMs": 5640,
+      "dtwMs": 5980,
+      "p": 0.999329
+    },
+    {
+      "text": " quiere",
+      "fromMs": 5650,
+      "toMs": 5950,
+      "dtwMs": 6700,
+      "p": 0.998671
+    },
+    {
+      "text": " seguir",
+      "fromMs": 5950,
+      "toMs": 6540,
+      "dtwMs": 7180,
+      "p": 0.999649
+    },
+    {
+      "text": " nac",
+      "fromMs": 6540,
+      "toMs": 6840,
+      "dtwMs": 7480,
+      "p": 0.923097
+    },
+    {
+      "text": "iendo",
+      "fromMs": 6840,
+      "toMs": 7330,
+      "dtwMs": 7780,
+      "p": 0.998447
+    },
+    {
+      "text": " cada",
+      "fromMs": 7330,
+      "toMs": 7730,
+      "dtwMs": 8080,
+      "p": 0.864275
+    },
+    {
+      "text": " uno",
+      "fromMs": 7730,
+      "toMs": 8030,
+      "dtwMs": 8300,
+      "p": 0.718191
+    },
+    {
+      "text": ".",
+      "fromMs": 8030,
+      "toMs": 8360,
+      "dtwMs": 8800,
+      "p": 0.947733
+    },
+    {
+      "text": " En",
+      "fromMs": 9080,
+      "toMs": 9080,
+      "dtwMs": 9180,
+      "p": 0.930048
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 9090,
+      "toMs": 9180,
+      "dtwMs": 9440,
+      "p": 0.989223
+    },
+    {
+      "text": " palabra",
+      "fromMs": 9180,
+      "toMs": 9820,
+      "dtwMs": 9860,
+      "p": 0.77677
+    },
+    {
+      "text": ",",
+      "fromMs": 9820,
+      "toMs": 10000,
+      "dtwMs": 10520,
+      "p": 0.995947
+    },
+    {
+      "text": " en",
+      "fromMs": 10000,
+      "toMs": 10180,
+      "dtwMs": 10660,
+      "p": 0.98904
+    },
+    {
+      "text": " nuestros",
+      "fromMs": 10180,
+      "toMs": 10920,
+      "dtwMs": 10960,
+      "p": 0.942486
+    },
+    {
+      "text": " gest",
+      "fromMs": 10920,
+      "toMs": 11290,
+      "dtwMs": 11340,
+      "p": 0.834756
+    },
+    {
+      "text": "os",
+      "fromMs": 11290,
+      "toMs": 11470,
+      "dtwMs": 11680,
+      "p": 0.999949
+    },
+    {
+      "text": ",",
+      "fromMs": 11470,
+      "toMs": 11700,
+      "dtwMs": 12220,
+      "p": 0.998892
+    },
+    {
+      "text": " en",
+      "fromMs": 11700,
+      "toMs": 11840,
+      "dtwMs": 12380,
+      "p": 0.91045
+    },
+    {
+      "text": " nuestra",
+      "fromMs": 11840,
+      "toMs": 12340,
+      "dtwMs": 12660,
+      "p": 0.96739
+    },
+    {
+      "text": " familia",
+      "fromMs": 12340,
+      "toMs": 12840,
+      "dtwMs": 12980,
+      "p": 0.679136
+    },
+    {
+      "text": ".",
+      "fromMs": 12840,
+      "toMs": 13080,
+      "dtwMs": 13580,
+      "p": 0.638151
+    },
+    {
+      "text": " Es",
+      "fromMs": 13760,
+      "toMs": 13760,
+      "dtwMs": 13920,
+      "p": 0.882832
+    },
+    {
+      "text": "pe",
+      "fromMs": 13760,
+      "toMs": 13760,
+      "dtwMs": 14060,
+      "p": 0.999041
+    },
+    {
+      "text": "cial",
+      "fromMs": 13770,
+      "toMs": 13770,
+      "dtwMs": 14260,
+      "p": 0.999708
+    },
+    {
+      "text": "mente",
+      "fromMs": 13770,
+      "toMs": 14210,
+      "dtwMs": 14680,
+      "p": 0.999989
+    },
+    {
+      "text": " en",
+      "fromMs": 14210,
+      "toMs": 14380,
+      "dtwMs": 15120,
+      "p": 0.913891
+    },
+    {
+      "text": " nuestro",
+      "fromMs": 14380,
+      "toMs": 14990,
+      "dtwMs": 15420,
+      "p": 0.999361
+    },
+    {
+      "text": " corazón",
+      "fromMs": 14990,
+      "toMs": 15600,
+      "dtwMs": 15840,
+      "p": 0.998925
+    },
+    {
+      "text": ".",
+      "fromMs": 15600,
+      "toMs": 15900,
+      "dtwMs": 15880,
+      "p": 0.999769
+    }
+  ]
+}

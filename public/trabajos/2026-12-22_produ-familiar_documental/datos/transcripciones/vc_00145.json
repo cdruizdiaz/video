@@ -1,0 +1,118 @@
+{
+  "archivo": "vc_00145.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 15520,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2960,
+      "texto": "¿Perdón?"
+    },
+    {
+      "desdeMs": 5280,
+      "hastaMs": 6800,
+      "texto": "Te agarré justo, Leti."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¿",
+      "fromMs": 10,
+      "toMs": 290,
+      "dtwMs": 100,
+      "p": 0.143497
+    },
+    {
+      "text": "P",
+      "fromMs": 290,
+      "toMs": 580,
+      "dtwMs": 2620,
+      "p": 0.857917
+    },
+    {
+      "text": "erd",
+      "fromMs": 580,
+      "toMs": 1460,
+      "dtwMs": 2760,
+      "p": 0.987617
+    },
+    {
+      "text": "ón",
+      "fromMs": 1460,
+      "toMs": 2050,
+      "dtwMs": 2960,
+      "p": 0.994613
+    },
+    {
+      "text": "?",
+      "fromMs": 2050,
+      "toMs": 2960,
+      "dtwMs": 3660,
+      "p": 0.999335
+    },
+    {
+      "text": " Te",
+      "fromMs": 5280,
+      "toMs": 5280,
+      "dtwMs": 5840,
+      "p": 0.685302
+    },
+    {
+      "text": " ag",
+      "fromMs": 5280,
+      "toMs": 5280,
+      "dtwMs": 5960,
+      "p": 0.976759
+    },
+    {
+      "text": "arr",
+      "fromMs": 5280,
+      "toMs": 5280,
+      "dtwMs": 6060,
+      "p": 0.786105
+    },
+    {
+      "text": "é",
+      "fromMs": 5280,
+      "toMs": 5280,
+      "dtwMs": 6060,
+      "p": 0.90176
+    },
+    {
+      "text": " justo",
+      "fromMs": 5280,
+      "toMs": 5280,
+      "dtwMs": 6380,
+      "p": 0.87129
+    },
+    {
+      "text": ",",
+      "fromMs": 5290,
+      "toMs": 5560,
+      "dtwMs": 6500,
+      "p": 0.858566
+    },
+    {
+      "text": " Let",
+      "fromMs": 5560,
+      "toMs": 6080,
+      "dtwMs": 6660,
+      "p": 0.934413
+    },
+    {
+      "text": "i",
+      "fromMs": 6080,
+      "toMs": 6250,
+      "dtwMs": 6780,
+      "p": 0.910483
+    },
+    {
+      "text": ".",
+      "fromMs": 6250,
+      "toMs": 6800,
+      "dtwMs": 6780,
+      "p": 0.78038
+    }
+  ]
+}

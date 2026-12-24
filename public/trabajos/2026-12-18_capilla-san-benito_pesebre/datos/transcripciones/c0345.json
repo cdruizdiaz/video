@@ -1,0 +1,78 @@
+{
+  "archivo": "c0345.wav",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 14015,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2240,
+      "texto": "el lugar aquí. Busca más adelante."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " el",
+      "fromMs": 10,
+      "toMs": 130,
+      "dtwMs": 120,
+      "p": 0.266778
+    },
+    {
+      "text": " lugar",
+      "fromMs": 130,
+      "toMs": 450,
+      "dtwMs": 340,
+      "p": 0.98717
+    },
+    {
+      "text": " aquí",
+      "fromMs": 450,
+      "toMs": 720,
+      "dtwMs": 680,
+      "p": 0.934819
+    },
+    {
+      "text": ".",
+      "fromMs": 720,
+      "toMs": 900,
+      "dtwMs": 980,
+      "p": 0.477899
+    },
+    {
+      "text": " Bus",
+      "fromMs": 990,
+      "toMs": 1110,
+      "dtwMs": 1340,
+      "p": 0.871738
+    },
+    {
+      "text": "ca",
+      "fromMs": 1200,
+      "toMs": 1340,
+      "dtwMs": 1460,
+      "p": 0.999199
+    },
+    {
+      "text": " más",
+      "fromMs": 1340,
+      "toMs": 1580,
+      "dtwMs": 1680,
+      "p": 0.996221
+    },
+    {
+      "text": " adelante",
+      "fromMs": 1580,
+      "toMs": 2240,
+      "dtwMs": 2220,
+      "p": 0.996987
+    },
+    {
+      "text": ".",
+      "fromMs": 2240,
+      "toMs": 2240,
+      "dtwMs": 2220,
+      "p": 0.982823
+    }
+  ]
+}

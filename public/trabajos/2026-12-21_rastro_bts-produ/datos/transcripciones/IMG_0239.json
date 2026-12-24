@@ -1,0 +1,244 @@
+{
+  "archivo": "IMG_0239.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 12020,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        890
+      ],
+      [
+        6756,
+        7972
+      ],
+      [
+        9471,
+        12020
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 12020,
+      "texto": "cà rāc, rāc, rāc, rāc, rāc, rāc, rāc."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " c",
+      "fromMs": 0,
+      "toMs": 260,
+      "dtwMs": 460,
+      "p": 0.18713
+    },
+    {
+      "text": "à",
+      "fromMs": 260,
+      "toMs": 520,
+      "dtwMs": 460,
+      "p": 0.048417
+    },
+    {
+      "text": " r",
+      "fromMs": 520,
+      "toMs": 780,
+      "dtwMs": 460,
+      "p": 0.0394423
+    },
+    {
+      "text": "ā",
+      "fromMs": 780,
+      "toMs": 890,
+      "dtwMs": 460,
+      "p": 0.0764316
+    },
+    {
+      "text": "c",
+      "fromMs": 6756,
+      "toMs": 6866,
+      "dtwMs": 600,
+      "p": 0.142889
+    },
+    {
+      "text": ",",
+      "fromMs": 6866,
+      "toMs": 7386,
+      "dtwMs": 780,
+      "p": 0.290876
+    },
+    {
+      "text": " r",
+      "fromMs": 7386,
+      "toMs": 7646,
+      "dtwMs": 6786,
+      "p": 0.066917
+    },
+    {
+      "text": "ā",
+      "fromMs": 7646,
+      "toMs": 7906,
+      "dtwMs": 6846,
+      "p": 0.727526
+    },
+    {
+      "text": "c",
+      "fromMs": 7906,
+      "toMs": 7966,
+      "dtwMs": 6846,
+      "p": 0.96934
+    },
+    {
+      "text": ",",
+      "fromMs": 9471,
+      "toMs": 9886,
+      "dtwMs": 6966,
+      "p": 0.519181
+    },
+    {
+      "text": " r",
+      "fromMs": 9886,
+      "toMs": 10146,
+      "dtwMs": 6966,
+      "p": 0.548184
+    },
+    {
+      "text": "ā",
+      "fromMs": 10236,
+      "toMs": 10406,
+      "dtwMs": 6966,
+      "p": 0.935567
+    },
+    {
+      "text": "c",
+      "fromMs": 10406,
+      "toMs": 10666,
+      "dtwMs": 6966,
+      "p": 0.979929
+    },
+    {
+      "text": ",",
+      "fromMs": 10666,
+      "toMs": 11186,
+      "dtwMs": 7206,
+      "p": 0.595694
+    },
+    {
+      "text": " r",
+      "fromMs": 11186,
+      "toMs": 11446,
+      "dtwMs": 7466,
+      "p": 0.663469
+    },
+    {
+      "text": "ā",
+      "fromMs": 11446,
+      "toMs": 11706,
+      "dtwMs": 7526,
+      "p": 0.96764
+    },
+    {
+      "text": "c",
+      "fromMs": 11706,
+      "toMs": 12016,
+      "dtwMs": 7526,
+      "p": 0.982799
+    },
+    {
+      "text": ",",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7626,
+      "p": 0.618398
+    },
+    {
+      "text": " r",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7626,
+      "p": 0.739367
+    },
+    {
+      "text": "ā",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7626,
+      "p": 0.977427
+    },
+    {
+      "text": "c",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7826,
+      "p": 0.987191
+    },
+    {
+      "text": ",",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7826,
+      "p": 0.644818
+    },
+    {
+      "text": " r",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7826,
+      "p": 0.763842
+    },
+    {
+      "text": "ā",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7826,
+      "p": 0.983582
+    },
+    {
+      "text": "c",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7826,
+      "p": 0.988306
+    },
+    {
+      "text": ",",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7971,
+      "p": 0.678721
+    },
+    {
+      "text": " r",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7971,
+      "p": 0.803213
+    },
+    {
+      "text": "ā",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7971,
+      "p": 0.986483
+    },
+    {
+      "text": "c",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 7971,
+      "p": 0.990281
+    },
+    {
+      "text": ".",
+      "fromMs": 12020,
+      "toMs": 12020,
+      "dtwMs": 9666,
+      "p": 0.124582
+    }
+  ]
+}

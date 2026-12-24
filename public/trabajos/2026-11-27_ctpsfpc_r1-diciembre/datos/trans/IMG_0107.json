@@ -1,0 +1,225 @@
+{
+  "archivo": "IMG_0107.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 7735,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 6600,
+      "texto": "Estará relevado de este deber sólo en casos excepcionales previstos en el artículo 21 del Código Mencionado."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " Est",
+      "fromMs": 0,
+      "toMs": 300,
+      "dtwMs": 1600,
+      "p": 0.0581036
+    },
+    {
+      "text": "ará",
+      "fromMs": 300,
+      "toMs": 610,
+      "dtwMs": 1760,
+      "p": 0.922455
+    },
+    {
+      "text": " relev",
+      "fromMs": 610,
+      "toMs": 1140,
+      "dtwMs": 2020,
+      "p": 0.961583
+    },
+    {
+      "text": "ado",
+      "fromMs": 1160,
+      "toMs": 1320,
+      "dtwMs": 2240,
+      "p": 0.996056
+    },
+    {
+      "text": " de",
+      "fromMs": 1490,
+      "toMs": 1650,
+      "dtwMs": 2440,
+      "p": 0.712851
+    },
+    {
+      "text": " este",
+      "fromMs": 1650,
+      "toMs": 2060,
+      "dtwMs": 2560,
+      "p": 0.982819
+    },
+    {
+      "text": " deber",
+      "fromMs": 2060,
+      "toMs": 2580,
+      "dtwMs": 2840,
+      "p": 0.98736
+    },
+    {
+      "text": " sólo",
+      "fromMs": 2580,
+      "toMs": 2900,
+      "dtwMs": 3140,
+      "p": 0.550563
+    },
+    {
+      "text": " en",
+      "fromMs": 3050,
+      "toMs": 3240,
+      "dtwMs": 3240,
+      "p": 0.988468
+    },
+    {
+      "text": " casos",
+      "fromMs": 3240,
+      "toMs": 3500,
+      "dtwMs": 3440,
+      "p": 0.969073
+    },
+    {
+      "text": " ex",
+      "fromMs": 3500,
+      "toMs": 3590,
+      "dtwMs": 3620,
+      "p": 0.961266
+    },
+    {
+      "text": "cep",
+      "fromMs": 3590,
+      "toMs": 3700,
+      "dtwMs": 3720,
+      "p": 0.999794
+    },
+    {
+      "text": "cional",
+      "fromMs": 3770,
+      "toMs": 3990,
+      "dtwMs": 3920,
+      "p": 0.998272
+    },
+    {
+      "text": "es",
+      "fromMs": 3990,
+      "toMs": 4100,
+      "dtwMs": 4140,
+      "p": 0.999338
+    },
+    {
+      "text": " prev",
+      "fromMs": 4220,
+      "toMs": 4320,
+      "dtwMs": 4340,
+      "p": 0.758552
+    },
+    {
+      "text": "ist",
+      "fromMs": 4320,
+      "toMs": 4390,
+      "dtwMs": 4500,
+      "p": 0.987255
+    },
+    {
+      "text": "os",
+      "fromMs": 4500,
+      "toMs": 4600,
+      "dtwMs": 4560,
+      "p": 0.999693
+    },
+    {
+      "text": " en",
+      "fromMs": 4600,
+      "toMs": 4680,
+      "dtwMs": 4680,
+      "p": 0.967257
+    },
+    {
+      "text": " el",
+      "fromMs": 4680,
+      "toMs": 4740,
+      "dtwMs": 4800,
+      "p": 0.986111
+    },
+    {
+      "text": " art",
+      "fromMs": 4740,
+      "toMs": 4910,
+      "dtwMs": 4980,
+      "p": 0.927165
+    },
+    {
+      "text": "ículo",
+      "fromMs": 4910,
+      "toMs": 5200,
+      "dtwMs": 5160,
+      "p": 0.996067
+    },
+    {
+      "text": " 21",
+      "fromMs": 5200,
+      "toMs": 5640,
+      "dtwMs": 5620,
+      "p": 0.957318
+    },
+    {
+      "text": " del",
+      "fromMs": 5640,
+      "toMs": 5830,
+      "dtwMs": 5820,
+      "p": 0.92961
+    },
+    {
+      "text": " C",
+      "fromMs": 5840,
+      "toMs": 5850,
+      "dtwMs": 5960,
+      "p": 0.33944
+    },
+    {
+      "text": "ód",
+      "fromMs": 5880,
+      "toMs": 5960,
+      "dtwMs": 6000,
+      "p": 0.995921
+    },
+    {
+      "text": "igo",
+      "fromMs": 5960,
+      "toMs": 6100,
+      "dtwMs": 6080,
+      "p": 0.999691
+    },
+    {
+      "text": " Men",
+      "fromMs": 6100,
+      "toMs": 6240,
+      "dtwMs": 6240,
+      "p": 0.738152
+    },
+    {
+      "text": "cion",
+      "fromMs": 6270,
+      "toMs": 6440,
+      "dtwMs": 6420,
+      "p": 0.999579
+    },
+    {
+      "text": "ado",
+      "fromMs": 6440,
+      "toMs": 6590,
+      "dtwMs": 6580,
+      "p": 0.998845
+    },
+    {
+      "text": ".",
+      "fromMs": 6600,
+      "toMs": 6600,
+      "dtwMs": 6580,
+      "p": 0.812278
+    }
+  ]
+}

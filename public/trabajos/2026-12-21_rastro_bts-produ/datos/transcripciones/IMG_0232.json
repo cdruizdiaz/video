@@ -1,0 +1,93 @@
+{
+  "archivo": "IMG_0232.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4317,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1991
+      ],
+      [
+        3758,
+        4317
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4317,
+      "texto": "no hay, no hay, no hay."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " no",
+      "fromMs": 140,
+      "toMs": 1140,
+      "dtwMs": 260,
+      "p": 0.0322221
+    },
+    {
+      "text": " hay",
+      "fromMs": 1140,
+      "toMs": 4316,
+      "dtwMs": 320,
+      "p": 0.392824
+    },
+    {
+      "text": ",",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 460,
+      "p": 0.171405
+    },
+    {
+      "text": " no",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 460,
+      "p": 0.512591
+    },
+    {
+      "text": " hay",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 540,
+      "p": 0.965166
+    },
+    {
+      "text": ",",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 760,
+      "p": 0.220244
+    },
+    {
+      "text": " no",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 1500,
+      "p": 0.778027
+    },
+    {
+      "text": " hay",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 1520,
+      "p": 0.96114
+    },
+    {
+      "text": ".",
+      "fromMs": 4317,
+      "toMs": 4317,
+      "dtwMs": 1920,
+      "p": 0.522623
+    }
+  ]
+}

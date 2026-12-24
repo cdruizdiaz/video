@@ -1,0 +1,79 @@
+{
+  "archivo": "IMG_0220.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 4600,
+  "vad": {
+    "metodo": "silencedetect",
+    "umbralDb": -35,
+    "silencioMinSeg": 0.8,
+    "margenSeg": 0.25,
+    "tramos": [
+      [
+        0,
+        1133
+      ],
+      [
+        2219,
+        4600
+      ]
+    ]
+  },
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 4106,
+      "texto": "hoy producción para rastro."
+    }
+  ],
+  "tokens": [
+    {
+      "text": " hoy",
+      "fromMs": 0,
+      "toMs": 200,
+      "dtwMs": 3086,
+      "p": 0.964282
+    },
+    {
+      "text": " producción",
+      "fromMs": 440,
+      "toMs": 2646,
+      "dtwMs": 3606,
+      "p": 0.999882
+    },
+    {
+      "text": " para",
+      "fromMs": 2966,
+      "toMs": 3206,
+      "dtwMs": 3806,
+      "p": 1
+    },
+    {
+      "text": " r",
+      "fromMs": 3336,
+      "toMs": 3356,
+      "dtwMs": 3966,
+      "p": 0.999992
+    },
+    {
+      "text": "ast",
+      "fromMs": 3356,
+      "toMs": 3776,
+      "dtwMs": 4046,
+      "p": 1
+    },
+    {
+      "text": "ro",
+      "fromMs": 3776,
+      "toMs": 3946,
+      "dtwMs": 4046,
+      "p": 1
+    },
+    {
+      "text": ".",
+      "fromMs": 4076,
+      "toMs": 4106,
+      "dtwMs": 4046,
+      "p": 0.704252
+    }
+  ]
+}

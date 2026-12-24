@@ -1,0 +1,50 @@
+{
+  "archivo": "vc_00486.mp4",
+  "modelo": "large-v3-turbo-q8_0",
+  "duracionMs": 2528,
+  "vad": null,
+  "segmentos": [
+    {
+      "desdeMs": 0,
+      "hastaMs": 2000,
+      "texto": "¡Gracias!"
+    }
+  ],
+  "tokens": [
+    {
+      "text": " ¡",
+      "fromMs": 10,
+      "toMs": 180,
+      "dtwMs": 340,
+      "p": 0.45856
+    },
+    {
+      "text": "G",
+      "fromMs": 180,
+      "toMs": 360,
+      "dtwMs": 420,
+      "p": 0.0763794
+    },
+    {
+      "text": "rac",
+      "fromMs": 360,
+      "toMs": 900,
+      "dtwMs": 420,
+      "p": 0.9079
+    },
+    {
+      "text": "ias",
+      "fromMs": 900,
+      "toMs": 1440,
+      "dtwMs": 500,
+      "p": 0.99433
+    },
+    {
+      "text": "!",
+      "fromMs": 1440,
+      "toMs": 2000,
+      "dtwMs": 1500,
+      "p": 0.656406
+    }
+  ]
+}

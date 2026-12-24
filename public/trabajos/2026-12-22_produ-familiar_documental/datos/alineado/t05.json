@@ -1,0 +1,322 @@
+[
+ {
+  "palabra": "Bueno,",
+  "ini": 0.42,
+  "fin": 0.64
+ },
+ {
+  "palabra": "a",
+  "ini": 0.82,
+  "fin": 0.84
+ },
+ {
+  "palabra": "los",
+  "ini": 0.88,
+  "fin": 0.96
+ },
+ {
+  "palabra": "abuelos",
+  "ini": 1.02,
+  "fin": 1.34
+ },
+ {
+  "palabra": "obviamente",
+  "ini": 1.36,
+  "fin": 1.78
+ },
+ {
+  "palabra": "decirles",
+  "ini": 2.64,
+  "fin": 2.94
+ },
+ {
+  "palabra": "que",
+  "ini": 2.96,
+  "fin": 3.02
+ },
+ {
+  "palabra": "los",
+  "ini": 3.04,
+  "fin": 3.1
+ },
+ {
+  "palabra": "quiero",
+  "ini": 3.14,
+  "fin": 3.26
+ },
+ {
+  "palabra": "mucho,",
+  "ini": 3.32,
+  "fin": 3.56
+ },
+ {
+  "palabra": "que",
+  "ini": 4.24,
+  "fin": 4.36
+ },
+ {
+  "palabra": "si",
+  "ini": 4.5,
+  "fin": 4.58
+ },
+ {
+  "palabra": "bien",
+  "ini": 4.64,
+  "fin": 4.84
+ },
+ {
+  "palabra": "generalmente",
+  "ini": 5.66,
+  "fin": 6.08
+ },
+ {
+  "palabra": "pasa",
+  "ini": 6.16,
+  "fin": 6.32
+ },
+ {
+  "palabra": "mucho",
+  "ini": 6.38,
+  "fin": 6.52
+ },
+ {
+  "palabra": "tiempo",
+  "ini": 6.58,
+  "fin": 6.76
+ },
+ {
+  "palabra": "que",
+  "ini": 6.82,
+  "fin": 6.88
+ },
+ {
+  "palabra": "no",
+  "ini": 6.92,
+  "fin": 6.98
+ },
+ {
+  "palabra": "nos",
+  "ini": 7.02,
+  "fin": 7.1
+ },
+ {
+  "palabra": "vemos,",
+  "ini": 7.16,
+  "fin": 7.5
+ },
+ {
+  "palabra": "saber",
+  "ini": 8.34,
+  "fin": 8.54
+ },
+ {
+  "palabra": "que",
+  "ini": 8.58,
+  "fin": 8.66
+ },
+ {
+  "palabra": "siempre",
+  "ini": 8.72,
+  "fin": 8.92
+ },
+ {
+  "palabra": "están",
+  "ini": 8.96,
+  "fin": 9.22
+ },
+ {
+  "palabra": "y",
+  "ini": 9.3,
+  "fin": 9.32
+ },
+ {
+  "palabra": "que",
+  "ini": 10.3,
+  "fin": 10.36
+ },
+ {
+  "palabra": "hemos",
+  "ini": 10.38,
+  "fin": 10.48
+ },
+ {
+  "palabra": "pasado",
+  "ini": 10.54,
+  "fin": 10.76
+ },
+ {
+  "palabra": "cosas",
+  "ini": 10.86,
+  "fin": 11.06
+ },
+ {
+  "palabra": "muy",
+  "ini": 11.1,
+  "fin": 11.22
+ },
+ {
+  "palabra": "lindas",
+  "ini": 11.26,
+  "fin": 11.58
+ },
+ {
+  "palabra": "y",
+  "ini": 11.7,
+  "fin": 11.72
+ },
+ {
+  "palabra": "que",
+  "ini": 11.74,
+  "fin": 11.8
+ },
+ {
+  "palabra": "han",
+  "ini": 11.82,
+  "fin": 11.9
+ },
+ {
+  "palabra": "formado",
+  "ini": 11.92,
+  "fin": 12.14
+ },
+ {
+  "palabra": "una",
+  "ini": 12.18,
+  "fin": 12.26
+ },
+ {
+  "palabra": "familia",
+  "ini": 12.3,
+  "fin": 12.54
+ },
+ {
+  "palabra": "hermosa,",
+  "ini": 12.58,
+  "fin": 12.9
+ },
+ {
+  "palabra": "así",
+  "ini": 12.94,
+  "fin": 13.06
+ },
+ {
+  "palabra": "que",
+  "ini": 13.12,
+  "fin": 13.24
+ },
+ {
+  "palabra": "decirles",
+  "ini": 13.52,
+  "fin": 13.82
+ },
+ {
+  "palabra": "que",
+  "ini": 13.84,
+  "fin": 13.9
+ },
+ {
+  "palabra": "los",
+  "ini": 13.94,
+  "fin": 14.02
+ },
+ {
+  "palabra": "quiero",
+  "ini": 14.06,
+  "fin": 14.22
+ },
+ {
+  "palabra": "mucho",
+  "ini": 14.28,
+  "fin": 14.54
+ },
+ {
+  "palabra": "y",
+  "ini": 14.64,
+  "fin": 14.66
+ },
+ {
+  "palabra": "es",
+  "ini": 16.18,
+  "fin": 16.22
+ },
+ {
+  "palabra": "muy",
+  "ini": 16.26,
+  "fin": 16.38
+ },
+ {
+  "palabra": "lindo",
+  "ini": 16.44,
+  "fin": 16.64
+ },
+ {
+  "palabra": "tener",
+  "ini": 16.74,
+  "fin": 16.92
+ },
+ {
+  "palabra": "una",
+  "ini": 16.96,
+  "fin": 17.04
+ },
+ {
+  "palabra": "familia",
+  "ini": 17.1,
+  "fin": 17.4
+ },
+ {
+  "palabra": "que",
+  "ini": 17.44,
+  "fin": 17.5
+ },
+ {
+  "palabra": "siempre",
+  "ini": 17.54,
+  "fin": 17.74
+ },
+ {
+  "palabra": "está",
+  "ini": 17.76,
+  "fin": 17.84
+ },
+ {
+  "palabra": "atrás",
+  "ini": 17.88,
+  "fin": 18.14
+ },
+ {
+  "palabra": "y",
+  "ini": 18.42,
+  "fin": 18.44
+ },
+ {
+  "palabra": "saber",
+  "ini": 18.5,
+  "fin": 18.66
+ },
+ {
+  "palabra": "que",
+  "ini": 18.7,
+  "fin": 18.76
+ },
+ {
+  "palabra": "podemos",
+  "ini": 18.82,
+  "fin": 19.02
+ },
+ {
+  "palabra": "contar",
+  "ini": 19.06,
+  "fin": 19.26
+ },
+ {
+  "palabra": "con",
+  "ini": 19.3,
+  "fin": 19.38
+ },
+ {
+  "palabra": "ellos.",
+  "ini": 19.42,
+  "fin": 19.66
+ }
+]

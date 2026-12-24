@@ -38,14 +38,38 @@ import { composiciones as rastroAffinityDia01 } from "./2026-10-23_rastro_affini
 import { composiciones as ctpsfpcVariosIdiomas } from "./2026-10-25_ctpsfpc_varios-idiomas/composiciones";
 import { composiciones as ctpsfpcQuePasaConTuTraduccion } from "./2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/composiciones";
 import { composiciones as animanaMantaDalma } from "./2026-10-27_animana_manta-dalma-bdw/composiciones";
+import { composiciones as animanaR1Noviembre } from "./2026-11-17_animana_r1-noviembre/composiciones";
+import { composiciones as animanaR3Noviembre } from "./2026-11-17_animana_r3-noviembre/composiciones";
 import { composiciones as docbaR1Nov } from "./2026-10-27_docba_r1-nov/composiciones";
 import { composiciones as docbaR3Nov } from "./2026-10-28_docba_r3-nov/composiciones";
 import { composiciones as docbaR2Nov } from "./2026-10-28_docba_r2-nov/composiciones";
 import { composiciones as docbaR4Nov } from "./2026-10-28_docba_r4-nov/composiciones";
+import { composiciones as docbaPlacasFinales } from "./2026-11-26_docba_placas-finales/composiciones";
 import { composiciones as voltoEp1LaboratoriosIa } from "./2026-11-06_volto_ep1-laboratorios-ia/composiciones";
 import { composiciones as voltoEp2Inferencia } from "./2026-11-12_volto_ep2-inferencia/composiciones";
 import { composiciones as cipaxR0 } from "./2026-11-13_cipax_r0/composiciones";
+import { composiciones as ctpsfpcR1Diciembre } from "./2026-11-27_ctpsfpc_r1-diciembre/composiciones";
+import { composiciones as ctpsfpcR2Diciembre } from "./2026-11-27_ctpsfpc_r2-diciembre/composiciones";
 import { composiciones as ceiBookOfWishesPlacas } from "./2026-11-16_cei_book-of-wishes-placas/composiciones";
+import { composiciones as bonetePlacaCierre } from "./2026-11-18_bonete_placa-cierre/composiciones";
+import { composiciones as ceiLogros } from "./2026-11-18_cei_logros/composiciones";
+import { composiciones as ceiTbowR1 } from "./2026-11-19_cei_tbow-r1/composiciones";
+import { composiciones as ceiTbowR2Plan } from "./2026-11-19_cei_tbow-r2-plan/composiciones";
+import { composiciones as ceiTbowR2 } from "./2026-11-24_cei_tbow-r2/composiciones";
+import { composiciones as ceiTbowR3 } from "./2026-11-24_cei_tbow-r3/composiciones";
+import { composiciones as ceiTbowTeaser } from "./2026-11-27_cei_tbow-teaser/composiciones";
+import { composiciones as animanaR2Noviembre } from "./2026-11-20_animana_r2-noviembre/composiciones";
+import { composiciones as animanaR4Noviembre } from "./2026-11-20_animana_r4-noviembre/composiciones";
+import { composiciones as ceiPlacaGracias } from "./2026-11-20_cei_placa-gracias/composiciones";
+import { composiciones as rastroCajaNavidena } from "./2026-12-09_rastro_caja-navidena/composiciones";
+import { composiciones as rastroSereExperimento } from "./2026-12-10_rastro_sere-experimento/composiciones";
+import { composiciones as rastroTbowBts } from "./2026-12-10_rastro_tbow-bts/composiciones";
+import { composiciones as ceiTbow20Anios } from "./2026-12-11_cei_tbow-20-anios/composiciones";
+import { composiciones as sanBenitoPesebre } from "./2026-12-18_capilla-san-benito_pesebre/composiciones";
+import { composiciones as ceiTbowR4 } from "./2026-12-14_cei_tbow-r4/composiciones";
+import { composiciones as rastroBtsProdu } from "./2026-12-21_rastro_bts-produ/composiciones";
+import { composiciones as ceiSaludoNavidad } from "./2026-12-21_cei_saludo-navidad/composiciones";
+import { composiciones as produFamiliarDocumental } from "./2026-12-22_produ-familiar_documental/composiciones";
 import type { Trabajo } from "./tipos";
 
 export const TRABAJOS: Trabajo[] = [
@@ -88,12 +112,36 @@ export const TRABAJOS: Trabajo[] = [
   { id: "2026-10-25_ctpsfpc_varios-idiomas", composiciones: ctpsfpcVariosIdiomas },
   { id: "2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion", composiciones: ctpsfpcQuePasaConTuTraduccion },
   { id: "2026-10-27_animana_manta-dalma-bdw", composiciones: animanaMantaDalma },
+  { id: "2026-11-17_animana_r1-noviembre", composiciones: animanaR1Noviembre },
+  { id: "2026-11-17_animana_r3-noviembre", composiciones: animanaR3Noviembre },
   { id: "2026-10-27_docba_r1-nov", composiciones: docbaR1Nov },
   { id: "2026-10-28_docba_r3-nov", composiciones: docbaR3Nov },
   { id: "2026-10-28_docba_r2-nov", composiciones: docbaR2Nov },
   { id: "2026-10-28_docba_r4-nov", composiciones: docbaR4Nov },
+  { id: "2026-11-26_docba_placas-finales", composiciones: docbaPlacasFinales },
   { id: "2026-11-06_volto_ep1-laboratorios-ia", composiciones: voltoEp1LaboratoriosIa },
   { id: "2026-11-12_volto_ep2-inferencia", composiciones: voltoEp2Inferencia },
   { id: "2026-11-13_cipax_r0", composiciones: cipaxR0 },
+  { id: "2026-11-27_ctpsfpc_r1-diciembre", composiciones: ctpsfpcR1Diciembre },
+  { id: "2026-11-27_ctpsfpc_r2-diciembre", composiciones: ctpsfpcR2Diciembre },
   { id: "2026-11-16_cei_book-of-wishes-placas", composiciones: ceiBookOfWishesPlacas },
+  { id: "2026-11-18_bonete_placa-cierre", composiciones: bonetePlacaCierre },
+  { id: "2026-11-18_cei_logros", composiciones: ceiLogros },
+  { id: "2026-11-19_cei_tbow-r1", composiciones: ceiTbowR1 },
+  { id: "2026-11-19_cei_tbow-r2-plan", composiciones: ceiTbowR2Plan },
+  { id: "2026-11-24_cei_tbow-r2", composiciones: ceiTbowR2 },
+  { id: "2026-11-24_cei_tbow-r3", composiciones: ceiTbowR3 },
+  { id: "2026-11-27_cei_tbow-teaser", composiciones: ceiTbowTeaser },
+  { id: "2026-11-20_animana_r2-noviembre", composiciones: animanaR2Noviembre },
+  { id: "2026-11-20_animana_r4-noviembre", composiciones: animanaR4Noviembre },
+  { id: "2026-11-20_cei_placa-gracias", composiciones: ceiPlacaGracias },
+  { id: "2026-12-09_rastro_caja-navidena", composiciones: rastroCajaNavidena },
+  { id: "2026-12-10_rastro_sere-experimento", composiciones: rastroSereExperimento },
+  { id: "2026-12-10_rastro_tbow-bts", composiciones: rastroTbowBts },
+  { id: "2026-12-11_cei_tbow-20-anios", composiciones: ceiTbow20Anios },
+  { id: "2026-12-18_capilla-san-benito_pesebre", composiciones: sanBenitoPesebre },
+  { id: "2026-12-14_cei_tbow-r4", composiciones: ceiTbowR4 },
+  { id: "2026-12-21_rastro_bts-produ", composiciones: rastroBtsProdu },
+  { id: "2026-12-21_cei_saludo-navidad", composiciones: ceiSaludoNavidad },
+  { id: "2026-12-22_produ-familiar_documental", composiciones: produFamiliarDocumental },
 ];
