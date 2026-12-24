@@ -11,6 +11,7 @@ export const LICENCIAS = {
   sonniss:
     "Sonniss GDC Game Audio Bundle License — https://sonniss.com/gdc-bundle-license/ (royalty-free, uso comercial, sin atribución; no redistribuir los sonidos sueltos; no usar para entrenar IA)",
   freesound: "Freesound CC0 — https://creativecommons.org/publicdomain/zero/1.0/ (dominio público; verificar en la página que sea CC0)",
+  openverse: "CC0 1.0 (vía Openverse) — https://creativecommons.org/publicdomain/zero/1.0/ (dominio público, sin atribución)",
   youtube: "YouTube Audio Library — revisar en la biblioteca si el tema pide atribución",
   mixkit: "Mixkit Free License — https://mixkit.co/license/",
   otra: "SIN LICENCIA REGISTRADA — anotarla con: node scripts/audio.mjs licencia <id> \"…\"",
@@ -225,3 +226,25 @@ export function expresionDucking(tramos, bajo, sube = 10, rampa = 0.3) {
   const pasos = tramos.map(([a, b]) => `st(0,min(ld(0),max(max(${a}-t,t-${b}),0)))`);
   return `st(0,1e6);${pasos.join(";")};pow(10,(${bajo}+${sube}*min(ld(0)/${rampa},1))/20)`;
 }
+
+/**
+ * ¿Se puede usar este resultado de Openverse? Solo CC0 y nunca Jamendo (gratis solo para uso no comercial).
+ * Se controla acá además de pedirlo en la búsqueda, y otra vez con los datos actuales antes de bajar.
+ */
+export const openverseSirve = (r) =>
+  r?.license === "cc0" && ![r.source, r.provider].includes("jamendo") && !r.mature && /^https:\/\//.test(r.url ?? "");
+
+/** Datos de un resultado de Openverse que interesan para elegir y registrar. */
+export const resumirOpenverse = (r) => ({
+  id: r.id,
+  titulo: r.title || "sin título",
+  autor: r.creator || undefined,
+  fuente: r.source,
+  link: r.foreign_landing_url,
+  url: r.url,
+  licencia: `CC0 ${r.license_version ?? "1.0"} — ${r.license_url ?? "https://creativecommons.org/publicdomain/zero/1.0/"}`,
+  duracionSeg: r.duration ? Math.round(r.duration / 10) / 100 : undefined,
+  ancho: r.width ?? undefined,
+  alto: r.height ?? undefined,
+  miniatura: r.thumbnail ?? undefined,
+});

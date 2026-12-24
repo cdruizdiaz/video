@@ -10,6 +10,8 @@ import {
   terminosDeBusqueda,
   tramosDeVoz,
   expresionDucking,
+  openverseSirve,
+  resumirOpenverse,
   // @ts-expect-error módulo .mjs sin tipos
 } from "../audio/biblioteca.mjs";
 
@@ -121,5 +123,22 @@ describe("ducking", () => {
     expect(evaluar(3)).toBeCloseTo(-16);
     expect(evaluar(8)).toBeCloseTo(-6);
     expect(expresionDucking([], -16)).toBe("0.50119");
+  });
+});
+
+describe("Openverse", () => {
+  const cc0 = { id: "a", title: "Door", license: "cc0", license_version: "1.0", source: "freesound", provider: "freesound", url: "https://x.org/a.mp3", duration: 1396 };
+  it("acepta solo CC0, nunca Jamendo ni contenido adulto", () => {
+    expect(openverseSirve(cc0)).toBe(true);
+    for (const license of ["by", "by-nc", "by-sa", "pdm", undefined]) expect(openverseSirve({ ...cc0, license })).toBe(false);
+    expect(openverseSirve({ ...cc0, source: "jamendo" })).toBe(false);
+    expect(openverseSirve({ ...cc0, provider: "jamendo" })).toBe(false);
+    expect(openverseSirve({ ...cc0, mature: true })).toBe(false);
+    expect(openverseSirve({ ...cc0, url: "http://x.org/a.mp3" })).toBe(false);
+  });
+  it("pasa la duración de milisegundos a segundos y arma la licencia", () => {
+    const r = resumirOpenverse(cc0);
+    expect(r.duracionSeg).toBe(1.4);
+    expect(r.licencia).toContain("CC0 1.0");
   });
 });

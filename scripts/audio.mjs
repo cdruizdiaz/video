@@ -31,6 +31,12 @@
 //        → ordena por cómo SUENAN (Earshot), no por el nombre: "a short dull thud"; --en limita a lo que da buscar
 //        (la primera vez escucha toda la biblioteca y lo guarda; sin descripción, solo eso)
 //   node scripts/audio.mjs sfx usar <n|ruta> <trabajo> [--nombre x]   → public/trabajos/<trabajo>/audio/sfx_<nombre>.wav
+//   node scripts/audio.mjs openverse buscar <términos en inglés> [--img] [--hasta-s 5] [--max 20]
+//        → sonidos (o imágenes con --img) SOLO CC0; lista numerada + tmp/openverse-busqueda.html.
+//        Sin cuenta hay 10 búsquedas por día: las repetidas salen de tmp/openverse-cache/ y no gastan
+//   node scripts/audio.mjs openverse bajar <n> [--trabajo ID]
+//        → sonido: a la biblioteca (sfx/openverse/) y al registro; después  sfx usar  como cualquier efecto
+//        → imagen: a public/trabajos/<ID>/img/ (--trabajo obligatorio) y a public/biblioteca/REGISTRO-imagenes.json
 //   node scripts/audio.mjs verificar                        archivos faltantes o cambiados (sha256), sin red
 import { execFileSync, spawnSync } from "node:child_process";
 import crypto from "node:crypto";
@@ -46,7 +52,9 @@ import {
   idDeUrlPixabay,
   leerAccesoDirecto,
   leerNombrePixabay,
+  openverseSirve,
   puntajeEfecto,
+  resumirOpenverse,
   slug,
   terminosDeBusqueda,
   tramosDeVoz,
@@ -70,6 +78,11 @@ const BANDEJA = process.env.AUDIO_BANDEJA ?? HERR.bandejaAudio ?? "C:/Videos/ban
 const REGISTRO = process.env.AUDIO_REGISTRO ?? path.join(RAIZ, "public/biblioteca/REGISTRO-audio.json");
 const INDICE_SFX = path.join(BIB, "sfx/indice.json");
 const BUSQUEDA_SFX = path.join(RAIZ, "tmp/sfx-busqueda.json");
+const REGISTRO_IMG = path.join(RAIZ, "public/biblioteca/REGISTRO-imagenes.json");
+const BUSQUEDA_OV = path.join(RAIZ, "tmp/openverse-busqueda.json");
+const CACHE_OV = path.join(RAIZ, "tmp/openverse-cache");
+const API_OV = "https://api.openverse.org/v1";
+const MAX_DESCARGA_MB = 60;
 const EXT_AUDIO = /\.(mp3|wav|m4a|aac|ogg|flac|aif|aiff|opus)$/i;
 
 // Valores por defecto de la preparación (CLAUDE.md → Música)
@@ -95,7 +108,7 @@ const posicionales = () => {
   const res = [];
   for (let i = 0; i < args.length; i++) {
     if (args[i].startsWith("--")) {
-      if (!["--favoritos", "--sfx", "--quitar", "--final", "--inicio", "--sin-voz"].includes(args[i])) i++;
+      if (!["--favoritos", "--sfx", "--img", "--quitar", "--final", "--inicio", "--sin-voz"].includes(args[i])) i++;
       continue;
     }
     res.push(args[i]);
@@ -618,7 +631,7 @@ function sfxUsar() {
 
   const registro = leerRegistro();
   const id = `${efecto.fuente}-${slug(efecto.nombre).slice(0, 48)}`;
-  let entrada = registro.find((x) => x.id === id);
+  let entrada = registro.find((x) => x.id === id || x.archivo === posix(path.join("sfx", efecto.ruta)));
   if (!entrada) {
     entrada = {
       id,
@@ -640,6 +653,108 @@ function sfxUsar() {
   guardarRegistro(registro);
   anotarEnTrabajo(trabajo, `Efecto: ${efecto.nombre} (\`${id}\`, ${efecto.fuente}) → \`audio/sfx_${nombre}.wav\``);
   console.log(`Listo: ${rel(destino)} · staticFile("trabajos/${trabajo}/audio/sfx_${nombre}.wav")`);
+}
+
+// ---------- Openverse (solo CC0) ----------
+async function pedirOpenverse(ruta) {
+  const r = await fetch(`${API_OV}${ruta}`, { headers: { "User-Agent": "suite-video/1.0" }, signal: AbortSignal.timeout(30000) });
+  if (r.status === 429) throw new Error("Openverse: se terminó el cupo de hoy (10 búsquedas por día sin cuenta). Mañana se renueva; las ya hechas siguen en caché.");
+  if (!r.ok) throw new Error(`Openverse respondió ${r.status}: ${(await r.text()).slice(0, 300)}`);
+  return { datos: await r.json(), quedan: r.headers.get("x-ratelimit-available-anon_search") };
+}
+
+const escapar = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+async function openverseBuscar() {
+  const consulta = posicionales().slice(2).join(" ").trim();
+  if (!consulta) throw new Error("Uso: openverse buscar <términos en inglés> [--img]");
+  const tipo = bandera("--img") ? "images" : "audio";
+  const cache = path.join(CACHE_OV, `${tipo}-${slug(consulta)}.json`);
+  fs.rmSync(BUSQUEDA_OV, { force: true }); // si esta búsqueda falla, "bajar <n>" no debe tomar la lista anterior
+  let datos = leerJson(cache, null);
+  if (datos) console.log("(búsqueda ya hecha: sale de la caché, no gasta cupo)");
+  else {
+    const r = await pedirOpenverse(`/${tipo}/?${new URLSearchParams({ q: consulta, license: "cc0", ...(tipo === "audio" && { excluded_source: "jamendo" }), page_size: "20" })}`);
+    datos = r.datos;
+    fs.mkdirSync(CACHE_OV, { recursive: true });
+    fs.writeFileSync(cache, JSON.stringify(datos));
+    if (r.quedan !== null) console.log(`(quedan ${r.quedan} búsquedas de Openverse por hoy)`);
+  }
+  const hastaS = opcion("--hasta-s") ? Number(opcion("--hasta-s")) : Infinity;
+  const res = (datos.results ?? [])
+    .filter(openverseSirve)
+    .map(resumirOpenverse)
+    .filter((e) => (e.duracionSeg ?? 0) <= hastaS)
+    .slice(0, Number(opcion("--max", 20)));
+  fs.writeFileSync(BUSQUEDA_OV, JSON.stringify({ consulta, tipo, resultados: res }, null, 2));
+  const medida = (e) => (tipo === "audio" ? `${e.duracionSeg ?? "?"} s` : `${e.ancho}x${e.alto}`);
+  const filas = res
+    .map(
+      (e, i) =>
+        `<tr><td>${i + 1}</td><td><b>${escapar(e.titulo)}</b><br><small>${escapar(e.autor)} · <a href="${escapar(e.link)}">${escapar(e.fuente)}</a></small></td><td>${medida(e)}</td><td>` +
+        (tipo === "audio" ? `<audio controls preload="none" src="${escapar(e.url)}"></audio>` : `<img loading="lazy" height="160" src="${escapar(e.miniatura ?? e.url)}">`) +
+        "</td></tr>",
+    )
+    .join("");
+  const pagina = BUSQUEDA_OV.replace(/\.json$/, ".html");
+  fs.writeFileSync(
+    pagina,
+    `<!DOCTYPE html><meta charset="utf-8"><title>Openverse: ${escapar(consulta)}</title><style>body{font-family:system-ui;margin:24px}td{padding:6px 10px;border-bottom:1px solid #eee}small{color:#777}</style>` +
+      `<h2>Openverse (CC0): "${escapar(consulta)}"</h2><p>Elegí por número.</p><table>${filas}</table>`,
+  );
+  res.forEach((e, i) => console.log(`${String(i + 1).padStart(3)}. ${e.titulo}  (${medida(e)} · ${e.fuente}${e.autor ? ` · ${e.autor}` : ""})`));
+  console.log(`${res.length} resultado(s) CC0 · para verlos o escucharlos: ${rel(pagina)}`);
+}
+
+async function openverseBajar() {
+  const n = Number(posicionales()[2]);
+  const { tipo, resultados } = leerJson(BUSQUEDA_OV, { resultados: [] });
+  const elegido = resultados[n - 1];
+  if (!elegido) throw new Error("Uso: openverse bajar <n>  (número de la última búsqueda)");
+  const trabajo = opcion("--trabajo");
+  const esImagen = tipo === "images";
+  if (esImagen && !trabajo) throw new Error("Para una imagen hace falta --trabajo <ID>");
+  if (trabajo && !fs.existsSync(path.join(RAIZ, "public/trabajos", trabajo))) throw new Error(`No existe public/trabajos/${trabajo}/`);
+
+  // La licencia se vuelve a mirar ahora: la búsqueda puede venir de la caché (este pedido no gasta búsquedas)
+  const { datos } = await pedirOpenverse(`/${tipo}/${elegido.id}/`);
+  if (!openverseSirve(datos)) throw new Error("Ya no figura como CC0: no se baja");
+  const e = resumirOpenverse(datos);
+  const id = `openverse-${e.id}`;
+  const registro = esImagen ? leerJson(REGISTRO_IMG, []) : leerRegistro();
+  const previa = registro.find((x) => x.id === id && (!esImagen || x.trabajo === trabajo));
+  if (previa) return console.log(`Ya estaba: ${previa.archivo}`);
+
+  const r = await fetch(e.url, { headers: { "User-Agent": "suite-video/1.0" }, signal: AbortSignal.timeout(120000) });
+  if (!r.ok) throw new Error(`No se pudo bajar (${r.status}): ${e.link}`);
+  const mime = (r.headers.get("content-type") ?? "").split(";")[0].trim();
+  if (Number(r.headers.get("content-length") ?? 0) > MAX_DESCARGA_MB * 1e6) throw new Error(`Pesa más de ${MAX_DESCARGA_MB} MB: bajarlo a mano de ${e.link}`);
+  const ext = esImagen
+    ? { "image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp" }[mime]
+    : { "audio/mpeg": ".mp3", "audio/mp3": ".mp3", "audio/wav": ".wav", "audio/x-wav": ".wav", "audio/ogg": ".ogg", "application/ogg": ".ogg", "audio/flac": ".flac", "audio/x-flac": ".flac" }[mime];
+  if (!ext) throw new Error(`Tipo de archivo inesperado (${mime || "sin tipo"}): ${e.link}`);
+  const nombre = `${slug(e.titulo.replace(/\.[a-z0-9]{2,4}$/i, "")).slice(0, 48) || "sin-titulo"}-${e.id.slice(0, 6)}${ext}`;
+  const destino = esImagen ? path.join(RAIZ, "public/trabajos", trabajo, "img", nombre) : path.join(BIB, "sfx/openverse", nombre);
+  fs.mkdirSync(path.dirname(destino), { recursive: true });
+  fs.writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
+  const comun = { titulo: e.titulo, autor: e.autor, link: e.link, linkExacto: true, sha256: sha256(destino), licencia: e.licencia, origen: e.fuente, agregado: hoy() };
+
+  if (esImagen) {
+    registro.push({ id, trabajo, archivo: rel(destino), ancho: e.ancho, alto: e.alto, ...comun });
+    fs.writeFileSync(REGISTRO_IMG, JSON.stringify(registro, null, 2) + "\n");
+    console.log(`Listo: ${rel(destino)} · ${e.licencia}`);
+    return console.log("CC0 cubre los derechos de autor, no la imagen de personas, marcas u obras que aparezcan en la foto.");
+  }
+  if (!tieneAudio(destino)) {
+    fs.rmSync(destino);
+    throw new Error("Lo que bajó no es un audio válido");
+  }
+  registro.push({ id, tipo: "sfx", fuente: "openverse", archivo: posix(path.relative(BIB, destino)), duracionSeg: duracionDe(destino), ...comun, usos: [] });
+  guardarRegistro(registro);
+  sfxIndexar();
+  console.log(`Listo: ${posix(destino)} · ${e.licencia}`);
+  if (e.fuente === "freesound") console.log(`(es la escucha en MP3 128k de Freesound; el original, con cuenta gratis: ${e.link})`);
+  console.log(`Para usarlo: node scripts/audio.mjs sfx usar openverse/${nombre} <trabajo>`);
 }
 
 // ---------- verificar ----------
@@ -679,6 +794,8 @@ try {
   else if (comando === "sfx" && sub === "buscar") sfxBuscar();
   else if (comando === "sfx" && sub === "oir") sfxOir();
   else if (comando === "sfx" && sub === "usar") sfxUsar();
+  else if (comando === "openverse" && sub === "buscar") await openverseBuscar();
+  else if (comando === "openverse" && sub === "bajar") await openverseBajar();
   else if (comando === "bandeja") {
     crearBandeja();
     console.log(`Bandeja lista: ${BANDEJA}`);
