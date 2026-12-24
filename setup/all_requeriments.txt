@@ -189,9 +189,9 @@ Blender trae su propio Python (bpy, bmesh, mathutils): no se instala nada para l
 6. NODE: dependencias del proyecto (package.json, se instalan con `npm install`)
 ------------------------------------------------------------------------------
 Todas las @remotion/* en la MISMA versión exacta que remotion (comprobar con `npx remotion versions`).
-  remotion 4.0.529 · @remotion/cli, studio, captions, google-fonts, install-whisper-cpp, media-utils,
-  motion-blur, tailwind-v4, three, transitions, zod-types, eslint-config-flat 4.0.529
-  react / react-dom 19.2.3 · three 0.186.1 · @react-three/fiber 9.8.1 · tailwindcss 4.0.0 · zod 4.5.4
+  remotion 4.0.551 · @remotion/cli, studio, captions, google-fonts, install-whisper-cpp, media-utils,
+  motion-blur, tailwind-v4, three, transitions, zod-types, eslint-config-flat 4.0.551
+  react / react-dom 19.2.3 · three 0.186.1 · @react-three/fiber 9.8.1 · tailwindcss 4.0.0 · zod 4.6.7
   dev: typescript 5.9.3 · eslint 9.19.0 · prettier 3.8.1 · vitest ^3.2.7 · @types/react 19.2.7 · @types/three 0.186.0 · @types/web 0.0.166
 Remotion baja solo su Chrome Headless Shell la primera vez que renderiza (necesita red).
 Google Fonts se bajan por @remotion/google-fonts al renderizar (necesita red).
