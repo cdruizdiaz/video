@@ -59,18 +59,21 @@ describe("sugerencias", () => {
   const base = { duracionS: 10, voz, segmentos: [{ desdeMs: 0, hastaMs: 9500, texto: "hola" }] };
   it("no dice nada si todo está bien", () => {
     expect(sugerencias({ ...base, motor: "whisper", tokens: [0, 2, 4, 6, 8].map((s) => tok(s)) })).toEqual([]);
-    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1)] })).toEqual([]);
+    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1), tok(4), tok(7)] })).toEqual([]);
   });
   it("sugiere Parakeet si hay sonido sin texto", () => {
     expect(huecosSinTexto([tok(0), tok(9)], voz)).toEqual([{ desde: 0, hasta: 9 }]);
     expect(sugerencias({ ...base, motor: "whisper", tokens: [tok(0), tok(9)] })[0]).toContain("--motor parakeet");
+  });
+  it("manda de vuelta a Whisper si Parakeet deja sonido sin texto", () => {
+    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(0), tok(9)] })[0]).toContain("Whisper (sin --motor)");
   });
   it("avisa de frases inventadas, crudos largos, dudas y prompt", () => {
     const tokens = [0, 2, 4, 6, 8].map((s) => tok(s));
     const inv = sugerencias({ ...base, motor: "whisper", tokens, segmentos: [{ desdeMs: 31000, texto: "CC por Antarctica Films Argentina" }] });
     expect(inv[0]).toContain("0:31");
     expect(sugerencias({ ...base, duracionS: 1200, motor: "whisper", tokens })[0]).toContain("Crudo largo");
-    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1, 0.3)], prompt: "Odoo" })).toHaveLength(2);
-    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1, 0.3)] })[0]).toContain('0:00 "hola"');
+    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1, 0.3), tok(4, 0.3), tok(7, 0.3)], prompt: "Odoo" })).toHaveLength(2);
+    expect(sugerencias({ ...base, motor: "parakeet", tokens: [tok(1, 0.3), tok(4, 0.3), tok(7, 0.3)] })[0]).toContain('0:00 "hola"');
   });
 });

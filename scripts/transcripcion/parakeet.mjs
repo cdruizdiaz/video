@@ -91,16 +91,17 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart
 /** Sugerencias en lenguaje simple para las editoras: cuándo vale la pena probar el otro motor o revisar algo. */
 export function sugerencias({ motor, idioma = "es", duracionS, tokens, segmentos, voz, prompt }) {
   const res = [];
+  const huecos = huecosSinTexto(tokens, voz);
+  const lista = huecos.slice(0, 4).map((h) => `${mmss(h.desde)}–${mmss(h.hasta)}`).join(", ");
   if (motor === "whisper") {
-    const huecos = huecosSinTexto(tokens, voz);
     if (huecos.length) {
-      const lista = huecos.slice(0, 4).map((h) => `${mmss(h.desde)}–${mmss(h.hasta)}`).join(", ");
       res.push(`Hay sonido sin texto en ${lista}${huecos.length > 4 ? ` y ${huecos.length - 4} más` : ""}. Si ahí se habla, probá con Parakeet (--motor parakeet): suele rescatar voces bajas o lejanas. Si es música o ambiente, está bien así.`);
     }
     const raros = segmentos.filter((s) => INVENTOS.test(s.texto));
     if (raros.length) res.push(`Puede haber texto inventado por Whisper: ${raros.slice(0, 3).map((s) => `${mmss(s.desdeMs / 1000)} "${s.texto}"`).join(", ")}. Escuchar ese momento.`);
     if (duracionS >= 600 && idioma === "es") res.push("Crudo largo: para elegir fragmentos alcanza una primera lectura con Parakeet (--motor parakeet), unas 4 veces más rápida.");
   } else {
+    if (huecos.length) res.push(`Parakeet no sacó texto en ${lista}${huecos.length > 4 ? ` y ${huecos.length - 4} más` : ""}. Si ahí se habla con ruido fuerte de fondo, probá con Whisper (sin --motor): aguanta mejor el ruido.`);
     const dudosas = frasesDudosas(segmentos, tokens);
     if (dudosas.length) {
       const lista = dudosas.slice(0, 5).map((s) => `${mmss(s.desdeMs / 1000)} "${s.texto.slice(0, 60)}"`).join(", ");
