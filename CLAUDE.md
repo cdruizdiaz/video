@@ -40,7 +40,7 @@ Reglas:
   - **Inserts / b-roll sin sonido** siempre (proxy con `-an`, `muted`), salvo pedido contrario (DOCBA R3, 2026-10-28).
   - **Subtítulos a la par de la voz:** tiempos por palabra con alineación forzada `python scripts/alinear.py <audio> "texto" --desde s --hasta s`; no usar valles de energía ni confiar solo en el DTW de Whisper. Cada trozo entra en su primera palabra (−0,03 s).
   - **No estabilizar clips cortos por defecto** (vidstab deja un movimiento raro): probar primero sin estabilizar.
-  - **Crudos de iPhone HDR** (`color_transfer` = `arib-std-b67`): proxies con tonemap HLG→SDR BT.709 (ver `src/trabajos/2026-10-29_cei_halloween/hacer_proxies.sh`). Chequear con ffprobe antes de hacer proxies.
+  - **Crudos de iPhone HDR** (`color_transfer` = `arib-std-b67`): pasarlos a `.mp4` SDR BT.709 con `bash scripts/mov_a_mp4.sh <carpeta> <salida>` (2026-12-30; reemplaza a `hacer_proxies.sh` del Halloween del CEI, que oscurecía). Chequear con ffprobe antes de hacer proxies.
   - **Variar gráficos:** cada placa o gráfico nuevo cambia colores (dentro de la marca), composición y animación; nunca repetir el anterior.
   - **Ortografía RAE** en todo texto en pantalla (p. ej. "abasto", "ológrafa" sin h, aunque la voz o Whisper digan otra cosa).
   - **Bloomie sobre video real:** rig 2D plano tipo motion graphic, nunca el 3D de Blender (rechazado en `2026-10-21_rastro_pau-mascota`).

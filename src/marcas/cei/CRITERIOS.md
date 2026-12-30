@@ -22,7 +22,8 @@
 - Placa de pregunta: fondo azul simple (sin brillos ni flores desenfocadas), flor con borde blanco.
 
 ## Material
-- Crudos de iPhone: HDR (HLG) → proxies con tonemap a SDR BT.709 (`hacer_proxies.sh`).
+- **Los crudos llegan en `.MOV` del iPhone y se ven raros de color (lavados, verdosos): SIEMPRE, antes de editar, convertirlos a `.mp4` y corregir el color** (pedido del 2026-12-30). Son HDR (HLG): `bash scripts/mov_a_mp4.sh <carpeta de los .MOV> public/trabajos/<ID>/crudos`. Reemplaza a `hacer_proxies.sh` (npl 1000), que dejaba la imagen gris y oscura. Verificar en un cuadro: pared blanca limpia, piel natural, remera roja (ni bordó ni salmón). Vale también para el material de archivo que se use como inserto.
+- Un clip mal encuadrado puede venir solo para usar la **voz en off**: mirar los crudos antes de montar y taparlo con archivo o gráficos.
 - Halloween día 2 (`Clientes/CEI/Halloween 2`): chicos que se entrevistan entre ellos → pieza aparte, no se mezcla con "Los chicos".
 
 ## Placas y audio (2026-10-30)
