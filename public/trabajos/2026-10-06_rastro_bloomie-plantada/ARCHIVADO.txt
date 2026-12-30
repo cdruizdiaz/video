@@ -10,3 +10,6 @@ Restaurar:
   cp -r C:/Videos/archivo/2026-10-06_rastro_bloomie-plantada/public/. public/trabajos/2026-10-06_rastro_bloomie-plantada/
 Rehacer desde cero: ver "Cómo rehacerlo" en src/trabajos/2026-10-06_rastro_bloomie-plantada/TRABAJO.md
 (el kit original sigue en C:/Videos/crudos/2026-10-06_rastro_bloomie-plantada/).
+
+El 2026-12-30 se movió out/2026-10-06_rastro_bloomie-plantada/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-06_rastro_bloomie-plantada/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-06_rastro_bloomie-plantada/.

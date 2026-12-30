@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-10-23_rastro_affinity-dia-01
   cp -r "C:/Videos/archivo/2026-10-23_rastro_affinity-dia-01/public" public/trabajos/2026-10-23_rastro_affinity-dia-01
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-23_rastro_affinity-dia-01/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-10-23_rastro_affinity-dia-01/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-23_rastro_affinity-dia-01/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-23_rastro_affinity-dia-01/.

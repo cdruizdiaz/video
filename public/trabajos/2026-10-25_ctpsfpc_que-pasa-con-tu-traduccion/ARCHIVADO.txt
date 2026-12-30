@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion
   cp -r "C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/public" public/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/.

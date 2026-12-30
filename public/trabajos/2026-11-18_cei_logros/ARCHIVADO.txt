@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-11-18_cei_logros
   cp -r "C:/Videos/archivo/2026-11-18_cei_logros/public" public/trabajos/2026-11-18_cei_logros
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-18_cei_logros/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-11-18_cei_logros/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-11-18_cei_logros/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-11-18_cei_logros/.

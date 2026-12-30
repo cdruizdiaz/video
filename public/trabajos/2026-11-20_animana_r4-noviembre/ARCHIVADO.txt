@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-11-20_animana_r4-noviembre
   cp -r "C:/Videos/archivo/2026-11-20_animana_r4-noviembre/public" public/trabajos/2026-11-20_animana_r4-noviembre
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-20_animana_r4-noviembre/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-11-20_animana_r4-noviembre/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-11-20_animana_r4-noviembre/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-11-20_animana_r4-noviembre/.

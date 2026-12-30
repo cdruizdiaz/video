@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-10-06_volto_fashion-week
   cp -r "C:/Videos/archivo/2026-10-06_volto_fashion-week/public" public/trabajos/2026-10-06_volto_fashion-week
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-06_volto_fashion-week/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-10-06_volto_fashion-week/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-06_volto_fashion-week/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-06_volto_fashion-week/.

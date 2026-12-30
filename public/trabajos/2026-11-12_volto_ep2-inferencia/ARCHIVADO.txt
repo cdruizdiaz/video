@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-11-12_volto_ep2-inferencia
   cp -r "C:/Videos/archivo/2026-11-12_volto_ep2-inferencia/public" public/trabajos/2026-11-12_volto_ep2-inferencia
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-12_volto_ep2-inferencia/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-11-12_volto_ep2-inferencia/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-11-12_volto_ep2-inferencia/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-11-12_volto_ep2-inferencia/.

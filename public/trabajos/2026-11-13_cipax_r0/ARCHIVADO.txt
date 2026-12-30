@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-11-13_cipax_r0
   cp -r "C:/Videos/archivo/2026-11-13_cipax_r0/public" public/trabajos/2026-11-13_cipax_r0
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-13_cipax_r0/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-11-13_cipax_r0/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-11-13_cipax_r0/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-11-13_cipax_r0/.

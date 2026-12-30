@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-11-26_docba_placas-finales
   cp -r "C:/Videos/archivo/2026-11-26_docba_placas-finales/public" public/trabajos/2026-11-26_docba_placas-finales
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-26_docba_placas-finales/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-11-26_docba_placas-finales/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-11-26_docba_placas-finales/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-11-26_docba_placas-finales/.

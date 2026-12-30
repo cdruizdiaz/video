@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-10-23_rastro_newsletter-animana
   cp -r "C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/public" public/trabajos/2026-10-23_rastro_newsletter-animana
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-23_rastro_newsletter-animana/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-10-23_rastro_newsletter-animana/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-23_rastro_newsletter-animana/.

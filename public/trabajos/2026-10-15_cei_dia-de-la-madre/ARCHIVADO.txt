@@ -10,3 +10,6 @@ Para restaurar (desde la raíz del proyecto, Git Bash):
   rm -rf public/trabajos/2026-10-15_cei_dia-de-la-madre
   cp -r "C:/Videos/archivo/2026-10-15_cei_dia-de-la-madre/public" public/trabajos/2026-10-15_cei_dia-de-la-madre
 Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-15_cei_dia-de-la-madre/TRABAJO.md.
+
+El 2026-12-30 se movió out/2026-10-15_cei_dia-de-la-madre/ completo (entregas, borradores y revisión) a C:/Videos/archivo/2026-10-15_cei_dia-de-la-madre/.
+Para volver a verlo en el proyecto: copiar de ahí final/, revision/, etc. a out/2026-10-15_cei_dia-de-la-madre/.
