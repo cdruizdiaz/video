@@ -1,0 +1,12 @@
+Trabajo 2026-10-20_claudio_motion-graphic-prueba cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-20_claudio_motion-graphic-prueba/public/
+Sin entrega final ni borradores en esta PC.
+Originales de Mixkit usados: ninguno
+Originales de cámara (sin tocar): no hay en esta PC
+Código y TRABAJO.md: src/trabajos/2026-10-20_claudio_motion-graphic-prueba/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-20_claudio_motion-graphic-prueba
+  cp -r "C:/Videos/archivo/2026-10-20_claudio_motion-graphic-prueba/public" public/trabajos/2026-10-20_claudio_motion-graphic-prueba
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-20_claudio_motion-graphic-prueba/TRABAJO.md.

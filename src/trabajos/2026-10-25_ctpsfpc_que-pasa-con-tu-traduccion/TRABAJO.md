@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Colegio de Traductores de la Provincia de Santa Fe — 1.ª Circunscripción (`src/marcas/ctpsfpc`) |
 | Pieza | que-pasa-con-tu-traduccion: "¿Qué pasa con tu traducción?" |
-| Estado | 🟡 Entregado v4, esperando aprobación del cliente (sin música: la pone el cliente). Cerrar con `/cerrar-trabajo` cuando aprueben |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-25 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel informativo del Colegio: qué pasa con una traducción cuando se lleva a legalizar.
@@ -102,3 +102,15 @@
 1. Restaurar `public/trabajos/<ID>/` desde `C:/Videos/archivo/<ID>/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/preparar_voz.sh` y `node src/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/armar_transcripcion.mjs`
 3. `npx remotion render src/index.ts ctpsfpc-que-pasa-con-tu-traduccion-reel <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/<ID>/final/que-pasa-con-tu-traduccion_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregado v4, esperando aprobación del cliente (sin música: la pone el cliente).
+- **Archivo:** `C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/`. Copia de las entregas: C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `que-pasa-con-tu-traduccion_9x16_v4.mp4` | 40.4 s | -14.1 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/` (71.9 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/` según su `ARCHIVADO.txt`; composiciones: `ctpsfpc-que-pasa-con-tu-traduccion-reel`.

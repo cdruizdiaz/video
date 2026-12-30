@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (pruebas internas) |
 | Pieza | prueba de la fase 3 del plan de mejoras (video real 2,5D) |
-| Estado | 🟡 En curso (prueba) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-04 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** probar recorte de personas, oclusión por profundidad, foto con paralaje y anclaje con cámara en mano.
@@ -41,3 +41,9 @@
 3. `python scripts/profundidad.py public/trabajos/<ID>/crudos/guitarra.mp4 out/<ID>/revision/guitarra_prof.mp4 --cada 6 --hasta 4 --recorte public/trabajos/<ID>/crudos/guitarra_cerca.webm --punto 800,1150`
 4. `python scripts/profundidad.py public/trabajos/<ID>/img/foto_guitarra.jpg public/trabajos/<ID>/img/foto_guitarra_prof.png`
 5. `python scripts/seguimiento.py public/trabajos/<ID>/crudos/camara.mp4 public/trabajos/<ID>/datos/seguimiento_piso.json --punto 540,930`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (prueba)
+- **Archivo:** `C:/Videos/archivo/2026-10-04_claudio_prueba-25d-video/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-04_claudio_prueba-25d-video/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-25d-video-detras`, `claudio-prueba-25d-video-oclusion`, `claudio-prueba-25d-video-foto`, `claudio-prueba-25d-video-anclado`.

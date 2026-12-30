@@ -1,0 +1,12 @@
+Trabajo 2026-10-23_claudio_prueba-motionblur cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-23_claudio_prueba-motionblur/public/
+Sin entrega final ni borradores en esta PC.
+Originales de Mixkit usados: mixkit-1492-cinematic-whoosh-fast-transition.wav -> C:/Videos/archivo/2026-10-23_claudio_prueba-motionblur/biblioteca/
+Originales de cámara (sin tocar): no hay en esta PC
+Código y TRABAJO.md: src/trabajos/2026-10-23_claudio_prueba-motionblur/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-23_claudio_prueba-motionblur
+  cp -r "C:/Videos/archivo/2026-10-23_claudio_prueba-motionblur/public" public/trabajos/2026-10-23_claudio_prueba-motionblur
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-23_claudio_prueba-motionblur/TRABAJO.md.

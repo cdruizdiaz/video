@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | consumos-del-mes |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-21 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para las redes de RASTRO: Pau cuenta sus consumos del mes (series, libros, música, etc.). Armarlo **dinámico** y con la **narrativa más clara** posible (ordenar y recortar las tomas para que se entienda).
@@ -97,3 +97,10 @@
 1. Restaurar `public/trabajos/2026-10-21_rastro_consumos-del-mes/` desde `C:/Videos/archivo/2026-10-21_rastro_consumos-del-mes/` (si el trabajo está cerrado).
 2. `bash …/proxies.sh`; `node scripts/transcribir.mjs` por clip (`--sin-vad`) y la segunda pasada de IMG_9092 desde 8,5 s; `node …/armar_transcripcion.mjs`; `bash …/preparar_voz.sh`, `bash …/preparar_sonidos.sh` (`preparar_musica.sh` ya no hace falta: va sin música).
 3. `npx remotion render src/index.ts rastro-consumos-del-mes-reel <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-10-21_rastro_consumos-del-mes/final/consumos-del-mes_9x16_vN.mp4` (corrige el atraso del AAC y deja −14 LUFS).
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-21_rastro_consumos-del-mes/`. Sin entrega final en esta PC: copia de los borradores (out/2026-10-21_rastro_consumos-del-mes/revision/) en C:/Videos/archivo/2026-10-21_rastro_consumos-del-mes/revision/
+- **Originales de Mixkit archivados** (sha256): mixkit-738-hip-hop-02.mp3 `4b7bc45aedd3`, mixkit-1114-game-click.wav `9f44cd894987`, mixkit-2356-dry-pop-up-notification-alert.wav `aa1085ba2eb7`, mixkit-2357-bubble-pop-up-alert-notification.wav `78040d4d9f09`, mixkit-2894-boing-hit-sound.wav `9d0611005031`
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-21_rastro_consumos-del-mes/` (249.0 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-21_rastro_consumos-del-mes/` según su `ARCHIVADO.txt`; composiciones: `rastro-consumos-del-mes-reel`.

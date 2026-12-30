@@ -1,0 +1,12 @@
+Trabajo 2026-11-06_volto_ep1-laboratorios-ia cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/public/
+Copia de las entregas: C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/final/
+Originales de Mixkit usados: mixkit-134-deep-techno-ambience.mp3 -> C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-11-06_volto_ep1-laboratorios-ia/
+Código y TRABAJO.md: src/trabajos/2026-11-06_volto_ep1-laboratorios-ia/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-11-06_volto_ep1-laboratorios-ia
+  cp -r "C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/public" public/trabajos/2026-11-06_volto_ep1-laboratorios-ia
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-06_volto_ep1-laboratorios-ia/TRABAJO.md.

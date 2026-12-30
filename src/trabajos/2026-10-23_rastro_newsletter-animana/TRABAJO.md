@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`), caso: animaná |
 | Pieza | newsletter-animana |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-23 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para las redes de RASTRO. Pau explica cómo saber si funcionó una campaña de email marketing o un newsletter, con el caso del cliente **animaná**. Pedido: "Transcribilos y acomodá la narrativa". Usar las grabaciones de pantalla como insertos mientras habla y, donde no alcancen, placas con motion graphics para que sea dinámico.
@@ -81,3 +81,10 @@
    - `node scripts/transcribir.mjs` por clip (`--sin-vad --prompt "animaná, newsletter, EmailOctopus, Figma, RASTRO, creatipa"`) a `datos/tr/`, y después `node …/armar_transcripcion.mjs`;
    - `bash …/preparar_voz.sh` y `bash …/preparar_sonidos.sh`.
 3. `npx remotion render src/index.ts rastro-newsletter-animana-reel <tmp>.mp4 --crf=18`, y después `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-10-23_rastro_newsletter-animana/final/newsletter-animana_9x16_vN.mp4`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/`. Sin entrega final en esta PC: copia de los borradores (out/2026-10-23_rastro_newsletter-animana/revision/) en C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/revision/
+- **Originales de Mixkit archivados** (sha256): mixkit-1114-game-click.wav `9f44cd894987`, mixkit-2356-dry-pop-up-notification-alert.wav `aa1085ba2eb7`, mixkit-2357-bubble-pop-up-alert-notification.wav `78040d4d9f09`
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-23_rastro_newsletter-animana/` (286.9 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-23_rastro_newsletter-animana/` según su `ARCHIVADO.txt`; composiciones: `rastro-newsletter-animana-reel`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Capilla San Benito (sin kit de marca todavía: no hay `src/marcas/capilla-san-benito`) |
 | Pieza | pesebre |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-12-18 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** videos para redes sociales de la Capilla San Benito con el material del pesebre viviente. Uno arranca con el clip de los Reyes Magos ("yo traje oro, yo traje incienso, yo traje mirra"). Si hace falta, dos videos.
@@ -52,3 +52,10 @@
 1. Restaurar `public/trabajos/2026-12-18_capilla-san-benito_pesebre/` desde `C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-12-18_capilla-san-benito_pesebre/hacer_proxies.sh`, `bash …/preparar_musica.sh` y, para el reel "obra", `node …/estabilizar.mjs`
 3. `npx remotion render src/index.ts sanbenito-pesebre-reyes | -historia | -detras | -obra <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-12-18_capilla-san-benito_pesebre/final/<salida>_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/`. Sin entrega final en esta PC: copia de los borradores (out/2026-12-18_capilla-san-benito_pesebre/revision/) en C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/revision/
+- **Originales de Mixkit archivados** (sha256): mixkit-1021.mp3 `80fe58869520`, mixkit-1037-my-little-star.mp3 `8efc36df9024`
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-18_capilla-san-benito_pesebre/` (8.59 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-18_capilla-san-benito_pesebre/` según su `ARCHIVADO.txt`; composiciones: `sanbenito-pesebre-detras`, `sanbenito-pesebre-obra`, `sanbenito-pesebre-reyes`, `sanbenito-pesebre-historia`.

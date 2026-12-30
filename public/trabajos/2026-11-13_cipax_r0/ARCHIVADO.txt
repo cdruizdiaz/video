@@ -1,0 +1,12 @@
+Trabajo 2026-11-13_cipax_r0 cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-11-13_cipax_r0/public/
+Copia de las entregas: C:/Videos/archivo/2026-11-13_cipax_r0/final/
+Originales de Mixkit usados: mixkit-130-tech-house-vibes.mp3 mixkit-1492-cinematic-whoosh-fast-transition.wav mixkit-2356-dry-pop-up-notification-alert.wav mixkit-2357-bubble-pop-up-alert-notification.wav mixkit-2574-software-interface-start.wav mixkit-3005-explainer-video-pops-whoosh-light-pop.wav -> C:/Videos/archivo/2026-11-13_cipax_r0/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-11-13_cipax_r0/
+Código y TRABAJO.md: src/trabajos/2026-11-13_cipax_r0/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-11-13_cipax_r0
+  cp -r "C:/Videos/archivo/2026-11-13_cipax_r0/public" public/trabajos/2026-11-13_cipax_r0
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-13_cipax_r0/TRABAJO.md.

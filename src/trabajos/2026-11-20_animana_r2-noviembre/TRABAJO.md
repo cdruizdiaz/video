@@ -1,6 +1,10 @@
 # 2026-11-20_animana_r2-noviembre — Animaná · R2 de noviembre: Chaleco Tulipán
 
-- **Estado:** v6 para revisar
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 - **Cliente:** Animaná (criterios en `src/marcas/animana/CRITERIOS.md`)
 - **Formato:** 9:16, 1080×1920, 30 fps · 13 s desde la v4 (11,84 de fotos + 1,16 de placa); 10 s en la v3
 - **Entrega:** `out/2026-11-20_animana_r2-noviembre/final/`
@@ -63,3 +67,15 @@ Música pedida: `Downloads/lp-studio-music-whispers-in-the-rain-lo-fi-chill-2331
 1. `bash src/trabajos/2026-11-20_animana_r2-noviembre/preparar_material.sh` y `python src/trabajos/2026-11-20_animana_r2-noviembre/retocar.py` y `colorear.py` (Python del `.venv`)
 2. `npx remotion render src/index.ts animana-r2-noviembre-reel <tmp>.mp4 --crf=18`
 3. `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-20_animana_r2-noviembre/final/r2-noviembre_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** v6 para revisar
+- **Archivo:** `C:/Videos/archivo/2026-11-20_animana_r2-noviembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-20_animana_r2-noviembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r2-noviembre_9x16_v6.mp4` | 13.0 s | -14.0 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-20_animana_r2-noviembre/` (86.7 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-20_animana_r2-noviembre/` según su `ARCHIVADO.txt`; composiciones: `animana-r2-noviembre-reel`.

@@ -1,0 +1,12 @@
+Trabajo 2026-10-25_ctpsfpc_varios-idiomas cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/public/
+Copia de las entregas: C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/final/
+Originales de Mixkit usados: mixkit-33-motivating-mornings.mp3 mixkit-440-infinity.mp3 -> C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-10-25_ctpsfpc_varios-idiomas/
+Código y TRABAJO.md: src/trabajos/2026-10-25_ctpsfpc_varios-idiomas/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-25_ctpsfpc_varios-idiomas
+  cp -r "C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/public" public/trabajos/2026-10-25_ctpsfpc_varios-idiomas
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-25_ctpsfpc_varios-idiomas/TRABAJO.md.

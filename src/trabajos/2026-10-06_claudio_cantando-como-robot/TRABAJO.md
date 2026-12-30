@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (sin kit de marca: pieza personal, como los otros trabajos de claudio) |
 | Pieza | cantando como robot |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-06 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reemplazar al músico que canta con la guitarra por un robot, **sin cambiar el audio** (va el sonido original del crudo, sin procesar).
@@ -58,3 +58,9 @@
 2. Regenerar `datos/` con los dos comandos de Materiales (si faltan) y el video limpio: `python scripts/limpiar_persona.py C:/Videos/crudos/<ID>/20220424_144522.mp4 public/trabajos/<ID>/datos/esqueleto.json public/trabajos/<ID>/datos/seguimiento_micro.json public/trabajos/<ID>/crudos/20220424_144522_limpio.mp4 --guitarra derecha --control out/<ID>/revision/control_limpieza.png`
 3. Capa 3D: `node scripts/capa3d.mjs claudio-cantando-robot-capa 2026-10-06_claudio_cantando-como-robot`, y la final la monta con `capa`.
 4. `npx remotion render src/index.ts <id-composición> out/2026-10-06_claudio_cantando-como-robot/final/<salida>_vN.mp4 --crf=18 --gl=angle`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-06_claudio_cantando-como-robot/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-06_claudio_cantando-como-robot/` según su `ARCHIVADO.txt`; composiciones: `claudio-cantando-robot-borrador`, `claudio-cantando-robot-capa`, `claudio-cantando-robot-final`.

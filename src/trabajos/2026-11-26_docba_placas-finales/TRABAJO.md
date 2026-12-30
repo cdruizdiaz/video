@@ -1,5 +1,10 @@
 # 2026-11-26_docba_placas-finales
 
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 **Cliente:** DOCBA · **Pieza:** placas finales animadas sueltas · **Formato:** 9:16 (1080×1920, 30 fps) · **Modo:** plano (motion graphic)
 
 ## Brief
@@ -25,3 +30,26 @@
 | `placa-horario-naranja_9x16_v1.mov` · `placa-horario-naranja_9x16_v1.mp4` | 2026-11-26 | placa final suelta (docba-placa-horario-naranja, 1080×1920, 120 cuadros a 30 fps) |
 
 | `placa-horario-clara_9x16_v1.mov` · `placa-horario-clara_9x16_v1.mp4` | 2026-11-26 | placa final suelta (docba-placa-horario-clara, 1080×1920, 120 cuadros a 30 fps) |
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** sin anotar
+- **Archivo:** `C:/Videos/archivo/2026-11-26_docba_placas-finales/`. Copia de las entregas: C:/Videos/archivo/2026-11-26_docba_placas-finales/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `placa-origen-naranja_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-origen-naranja_9x16_v1.mp4` | 4.0 s | sin audio |
+| `placa-origen-clara_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-origen-clara_9x16_v1.mp4` | 4.0 s | sin audio |
+| `placa-fin-de-anio-naranja_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-fin-de-anio-naranja_9x16_v1.mp4` | 4.0 s | sin audio |
+| `placa-fin-de-anio-clara_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-fin-de-anio-clara_9x16_v1.mp4` | 4.0 s | sin audio |
+| `placa-horario-naranja_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-horario-naranja_9x16_v1.mp4` | 4.0 s | sin audio |
+| `placa-horario-clara_9x16_v1.mov` | 4.0 s | sin audio |
+| `placa-horario-clara_9x16_v1.mp4` | 4.0 s | sin audio |
+
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-26_docba_placas-finales/` según su `ARCHIVADO.txt`.

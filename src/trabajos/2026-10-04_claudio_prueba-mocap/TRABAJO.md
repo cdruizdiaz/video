@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (pruebas internas) |
 | Pieza | prueba de la fase 2 del plan de mejoras |
-| Estado | 🟡 En curso (prueba) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-04 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** probar la captura de movimiento desde video (`scripts/rig/mocap.py`), el lip sync con Rhubarb y los efectos de sonido automáticos del rig, con material que ya teníamos.
@@ -42,3 +42,9 @@
 2. `python scripts/rig/mocap.py public/trabajos/<ID>/crudos/<n>.mp4 bloomie public/trabajos/<ID>/datos/mocap_<n>.json --control out/<ID>/revision/control_<n>.png`
 3. `node scripts/voz.mjs "¡Hola! Soy Bloomie. Hoy vamos a plantar una semilla en el jardín, ¿me ayudás?" public/trabajos/<ID>/audio/voz_bloomie.wav --datos public/trabajos/<ID>/datos` (renombrar `voz_bloomie.json` → `voz_bloomie_whisper.json`).
 4. `node scripts/revisar.mjs <comp> <ID>`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (prueba)
+- **Archivo:** `C:/Videos/archivo/2026-10-04_claudio_prueba-mocap/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-04_claudio_prueba-mocap/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-mocap-guitarra`, `claudio-prueba-mocap-nene`, `claudio-prueba-mocap-habla`, `claudio-prueba-mocap-sonidos`.

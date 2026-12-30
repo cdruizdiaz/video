@@ -1,0 +1,12 @@
+Trabajo 2026-12-18_capilla-san-benito_pesebre cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/public/
+Sin entrega final en esta PC: copia de los borradores (out/2026-12-18_capilla-san-benito_pesebre/revision/) en C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/revision/
+Originales de Mixkit usados: mixkit-1021.mp3 mixkit-1037-my-little-star.mp3 -> C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-12-18_capilla-san-benito_pesebre/
+Código y TRABAJO.md: src/trabajos/2026-12-18_capilla-san-benito_pesebre/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-12-18_capilla-san-benito_pesebre
+  cp -r "C:/Videos/archivo/2026-12-18_capilla-san-benito_pesebre/public" public/trabajos/2026-12-18_capilla-san-benito_pesebre
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-12-18_capilla-san-benito_pesebre/TRABAJO.md.

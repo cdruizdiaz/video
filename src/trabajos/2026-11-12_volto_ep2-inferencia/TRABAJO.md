@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | VOLTO (`src/marcas/volto`) |
 | Pieza | Serie "Quién es quién en el mundo de la IA" — episodio 2: inferencia |
-| Estado | 🟢 Entregado v1 (2026-11-12) |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-12 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Pedido:** editar el ep. 2 "con los mismos criterios" que el ep. 1 (`2026-11-06_volto_ep1-laboratorios-ia`, v5). El material llega **ya cortado** (`preview_ep2_solo-cortes_9x16.mp4`): no se recortan tomas, salvo muletillas.
@@ -68,3 +68,15 @@
 1. Restaurar `public/trabajos/2026-11-12_volto_ep2-inferencia/` desde `C:/Videos/archivo/2026-11-12_volto_ep2-inferencia/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-11-12_volto_ep2-inferencia/`.
 3. `npx remotion render src/index.ts volto-ep2-inferencia <tmp>.mp4 --crf=18` + `bash scripts/terminar_audio.sh`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado v1 (2026-11-12)
+- **Archivo:** `C:/Videos/archivo/2026-11-12_volto_ep2-inferencia/`. Copia de las entregas: C:/Videos/archivo/2026-11-12_volto_ep2-inferencia/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `ep2-inferencia_9x16_v1.mp4` | 58.7 s | -14.1 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-12_volto_ep2-inferencia/` (212.7 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-12_volto_ep2-inferencia/` según su `ARCHIVADO.txt`.

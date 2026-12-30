@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (prueba interna) · promo de **HiperPrecios** (sin kit de marca) · personaje Bloomie (`personajes/bloomie`) |
 | Pieza | motion-graphic-prueba (promo HiperPrecios) |
-| Estado | 🟡 En curso (falta el video de fondo real) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-20 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** pieza de motion graphics para redes promocionando HiperPrecios (comparador de precios). Prueba de la suite completa al ritmo de la música: librosa, ffmpeg, Piper + Whisper, Rhubarb, PersonajeRig, profundidad, títulos con máscara y blur, camera punch y CTA con resorte. Plantilla nueva `MotionGraphicRitmo`.
@@ -44,3 +44,9 @@
 2. Música y pulsos: `bash src/trabajos/2026-10-20_claudio_motion-graphic-prueba/preparar_musica.sh`.
 3. Voz: `node scripts/voz.mjs "<frase N>" public/trabajos/<ID>/audio/voz_N.wav --datos public/trabajos/<ID>/datos --velocidad 0.92` (las 4 frases de arriba).
 4. `npx remotion render src/index.ts claudio-hiperprecios-promo out/<ID>/revision/render_vN.mp4 --crf=18` → `ffmpeg -i … -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -c:a aac -b:a 192k out/<ID>/final/hiperprecios-promo_9x16_vN.mp4` → verificar con `ebur128`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (falta el video de fondo real)
+- **Archivo:** `C:/Videos/archivo/2026-10-20_claudio_motion-graphic-prueba/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-20_claudio_motion-graphic-prueba/` según su `ARCHIVADO.txt`; composiciones: `claudio-hiperprecios-promo`.

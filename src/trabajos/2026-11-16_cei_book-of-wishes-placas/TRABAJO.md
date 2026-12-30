@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Placas de cierre de la serie "The book of wishes" (4 episodios) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-16 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** placa gráfica de cierre, tipo motion graphic, para cada reel de la serie "The book of wishes": título de la serie + "Episode N: <nombre>" + "Next episode: <siguiente>".
@@ -33,6 +33,14 @@
 |---|---|---|
 | `placa-ep1_9x16_v1.mp4` … `placa-ep4_9x16_v1.mp4` | 2026-11-16 | Primera versión (interna, no entregada) |
 | `placa-ep1_9x16_v2.mp4` … `placa-ep4_9x16_v2.mp4` | 2026-11-16 | La tapa arranca ya entreabierta (−72° en vez de −95°), sin cuadros de canto. `detectar_glitches` marca los cuadros 2–3 como "vacíos": falso positivo (tapa oscura entrando, revisado en `revision/primeros_v2.png`) |
+| `placa-ep2_9x16_v1.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep3_9x16_v1.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep2_9x16_v2.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep3_9x16_v2.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep1_9x16_v3.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep2_9x16_v3.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep3_9x16_v3.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-ep4_9x16_v3.mp4` | 2026-11-16 | anotada al cerrar (estaba en disco sin anotar) |
 
 - `placa-ep1_9x16_v4.mp4` (2026-11-19): sin el trazo oscuro fino de las letras doradas (`sinContorno`), pedido en el R1 (`2026-11-19_cei_tbow-r1`). Episodios 2–4 todavía con trazo (v3).
 - `placa-ep1_9x16_v5.mp4` (2026-11-19, **descartada por la cliente**: "dejalo con la estética anterior"): diseño nuevo "cálido" (`PlacaCalida.tsx`, composición `cei-book-of-wishes-ep1-calida`), pedido sobre el R1: "que parezca menos IA, más cálida, como el contenido que venimos logrando". Papel hueso con grano y viñeta tibia; 3 fotos impresas del propio episodio pegadas con cinta (el libro a 16 s, los chicos descubriéndolo a 19,5 s y Marian en 2006 a 26,5 s del original del R1: `img/ep1_*.jpg`), que caen como en el gráfico de logros y se mecen apenas; "The Book of Wishes" en New Spirit royal con "Wishes" vino y un subrayado a mano en calabaza; "EPISODE 1" en Filson calabaza; "The beginning" en vino; cartela "Next episode" royal que sube con resorte. Sin dorados, brillos ni tapa. 6,5 s, sin audio. `detectar_glitches`: los primeros 4 cuadros son solo papel (antes de que caiga la primera foto) y la caída de una foto (a propósito).
@@ -40,3 +48,18 @@
 
 ## Cómo rehacerlo
 1. `npx remotion render src/index.ts cei-book-of-wishes-ep<N> out/2026-11-16_cei_book-of-wishes-placas/final/placa-ep<N>_9x16_vN.mp4 --crf=18 --muted`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-11-16_cei_book-of-wishes-placas/`. Copia de las entregas: C:/Videos/archivo/2026-11-16_cei_book-of-wishes-placas/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `placa-ep1_9x16_v6.mp4` | 6.5 s | sin audio |
+| `placa-ep2_9x16_v3.mp4` | 6.5 s | sin audio |
+| `placa-ep3_9x16_v3.mp4` | 6.5 s | sin audio |
+| `placa-ep4_9x16_v3.mp4` | 6.5 s | sin audio |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-16_cei_book-of-wishes-placas/` (4.7 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-16_cei_book-of-wishes-placas/` según su `ARCHIVADO.txt`; composiciones: `cei-book-of-wishes-ep1-calida`, `cei-book-of-wishes-ep1-sola`.

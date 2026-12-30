@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Colegio de Traductores de la Provincia de Santa Fe — 1.ª Circunscripción (`src/marcas/ctpsfpc`) |
 | Pieza | r2-diciembre: la traducción con firma digital («…la misma validez jurídica que una con firma ológrafa») |
-| Estado | 🟡 Entregado v1, esperando aprobación del cliente (sin música: la pone el cliente). Cerrar con `/cerrar-trabajo` cuando aprueben |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-27 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel informativo del Colegio.
@@ -98,8 +98,21 @@
 ## Entregas
 | Archivo (`out/2026-11-27_ctpsfpc_r2-diciembre/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
+| `r2-diciembre_9x16_v1.mp4` | 2026-11-27 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-11-27_ctpsfpc_r2-diciembre/` desde `C:/Videos/archivo/2026-11-27_ctpsfpc_r2-diciembre/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-11-27_ctpsfpc_r2-diciembre/preparar_voz.sh` y `node src/trabajos/2026-11-27_ctpsfpc_r2-diciembre/armar_transcripcion.mjs`
 3. `npx remotion render src/index.ts ctpsfpc-r2-diciembre-reel <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-27_ctpsfpc_r2-diciembre/final/r2-diciembre_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregado v1, esperando aprobación del cliente (sin música: la pone el cliente).
+- **Archivo:** `C:/Videos/archivo/2026-11-27_ctpsfpc_r2-diciembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-27_ctpsfpc_r2-diciembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r2-diciembre_9x16_v1.mp4` | 30.4 s | -14.1 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-27_ctpsfpc_r2-diciembre/` (83.2 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-27_ctpsfpc_r2-diciembre/` según su `ARCHIVADO.txt`; composiciones: `ctpsfpc-r2-diciembre-reel`.

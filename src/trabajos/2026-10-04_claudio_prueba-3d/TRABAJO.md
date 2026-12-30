@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (pruebas internas) |
 | Pieza | prueba de la fase 4 del plan de mejoras (3D dentro de Remotion) |
-| Estado | 🟡 En curso (prueba) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-04 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** probar lienzo 3D recortado, capa 3D en caché, sombreado toon, plantilla Logo3D y modelos .glb animados.
@@ -37,3 +37,9 @@
 1. `python scripts/vectorizar_logo.py public/marcas/<m>/logo.png public/trabajos/<ID>/img/logo_<m>.svg` y copiar `logo.png` a `img/logo_<m>.png` (volto y rastro).
 2. `node scripts/capa3d.mjs claudio-prueba-3d-capa <ID>` (antes de `claudio-prueba-3d-final`).
 3. Revisar con `node scripts/revisar.mjs <comp> <ID> --gl angle`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (prueba)
+- **Archivo:** `C:/Videos/archivo/2026-10-04_claudio_prueba-3d/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-04_claudio_prueba-3d/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-3d-completo`, `claudio-prueba-3d-recortado`, `claudio-prueba-3d-capa`, `claudio-prueba-3d-final`, `claudio-prueba-3d-toon`, `claudio-prueba-3d-logo-volto`, `claudio-prueba-3d-logo-rastro`, `claudio-prueba-3d-robot`.

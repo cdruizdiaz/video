@@ -1,0 +1,12 @@
+Trabajo 2026-09-28_volto_ia2026 cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-09-28_volto_ia2026/public/
+Copia de las entregas: C:/Videos/archivo/2026-09-28_volto_ia2026/final/
+Originales de Mixkit usados: mixkit-175-digital-clouds.mp3 -> C:/Videos/archivo/2026-09-28_volto_ia2026/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-09-28_volto_ia2026/
+Código y TRABAJO.md: src/trabajos/2026-09-28_volto_ia2026/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-09-28_volto_ia2026
+  cp -r "C:/Videos/archivo/2026-09-28_volto_ia2026/public" public/trabajos/2026-09-28_volto_ia2026
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-09-28_volto_ia2026/TRABAJO.md.

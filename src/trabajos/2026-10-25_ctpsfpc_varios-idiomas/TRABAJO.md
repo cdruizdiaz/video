@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Colegio de Traductores de la Provincia de Santa Fe — 1.ª Circunscripción (`src/marcas/ctpsfpc`) |
 | Pieza | varios-idiomas: "Un traductor matriculado no solo firma traducciones" (traducción, ratificación, dictamen) |
-| Estado | 🟡 Entregado v2, esperando aprobación del cliente (sin música: la pone el cliente). Cerrar con `/cerrar-trabajo` cuando aprueben |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-25 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel informativo. Qué más puede firmar un traductor matriculado:
@@ -122,3 +122,16 @@
    - `node src/trabajos/2026-10-25_ctpsfpc_varios-idiomas/armar_transcripcion.mjs`
 3. `npx remotion render src/index.ts ctpsfpc-varios-idiomas-reel <tmp>.mp4 --crf=18`
 4. `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-10-25_ctpsfpc_varios-idiomas/final/varios-idiomas_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregado v2, esperando aprobación del cliente (sin música: la pone el cliente).
+- **Archivo:** `C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/`. Copia de las entregas: C:/Videos/archivo/2026-10-25_ctpsfpc_varios-idiomas/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `varios-idiomas_9x16_v2.mp4` | 48.8 s | -14.1 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-33-motivating-mornings.mp3 `9b433f0fa9f1`, mixkit-440-infinity.mp3 `b39a014450d4`
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-25_ctpsfpc_varios-idiomas/` (147.1 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-25_ctpsfpc_varios-idiomas/` según su `ARCHIVADO.txt`; composiciones: `ctpsfpc-varios-idiomas-reel`.

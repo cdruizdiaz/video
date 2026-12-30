@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | DOCBA (`src/marcas/docba`) |
 | Pieza | r2-nov (Reel 2 NOV: cierres de año de equipos) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-28 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** Reel 2 (pilar: loft social, experiencias y eventos). Dar a conocer los espacios para celebrar los cierres de año de equipos: ambiente cuidado + propuesta gastronómica variada. Host: equipo RASTRO (Lucía R o Lucía C). Guion original: `guion_original_r2.md` (copia de `Downloads/R2 NOV.md`).
@@ -53,6 +53,15 @@
 ## Entregas
 | Archivo (`out/2026-10-28_docba_r2-nov/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
+| `r2-nov-editado_9x16_v1.mp4` | 2026-10-29 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v2.mp4` | 2026-10-29 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v3.mp4` | 2026-10-29 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v4.mp4` | 2026-10-29 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v5.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v6.mp4` | 2026-11-04 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v7.mp4` | 2026-11-04 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v8.mp4` | 2026-11-04 | anotada al cerrar (estaba en disco sin anotar) |
+| `r2-nov-editado_9x16_v9.mp4` | 2026-11-26 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-10-28_docba_r2-nov/` desde `C:/Videos/archivo/2026-10-28_docba_r2-nov/` (si el trabajo está cerrado).
@@ -145,3 +154,15 @@ Pedido: sacar las letras naranjas del primer video y poner en su lugar la tipogr
 | `out/2026-10-28_docba_r2-nov/revision/borrador_r2-nov-editado_9x16_O.mp4` | 2026-11-26 | Borrador para la v9: igual a la v8 con los textos del primer plano en la letra de los subtítulos. −14,1 LUFS, sin glitches |
 | `out/2026-10-28_docba_r2-nov/revision/borrador_r2-nov-editado_9x16_P.mp4` | 2026-11-26 | Como el O, con "para cerrar el año" (1,18–1,96 s) y "con tu equipo?" (1,96–2,63 s) en una sola línea cada uno. −14,1 LUFS, sin glitches |
 | `out/2026-10-28_docba_r2-nov/final/r2-nov-editado_9x16_v9.mp4` | 2026-11-26 | **Entrega v9** (1080×1920, 30 fps, 24,17 s, −14,1 LUFS, CRF 18, sin glitches). Igual al borrador P: v8 con los textos del primer plano en la letra de los subtítulos (Plex Condensed blanca 66 px), "para cerrar el año" y "con tu equipo?" en una línea. Composición `docba-r2-nov-editado9`. |
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-28_docba_r2-nov/`. Copia de las entregas: C:/Videos/archivo/2026-10-28_docba_r2-nov/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r2-nov-editado_9x16_v9.mp4` | 24.2 s | -14.1 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-28_docba_r2-nov/` (207.1 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-28_docba_r2-nov/` según su `ARCHIVADO.txt`; composiciones: `docba-r2-nov`, `docba-r2-nov-cortes`, `docba-r2-nov-editado`, `docba-r2-nov-editado6`, `docba-r2-nov-editado9`.

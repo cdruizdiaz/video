@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Bonete (`src/marcas/bonete`) |
 | Pieza | Placa de cierre de los reels |
-| Estado | 🟢 Entregado: azul v1 y blanco v1 |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-18 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** placa gráfica para poner al final de los videos para redes de Bonete, con el logo animado "de una manera moderna pero sutil… moderno e innovador".
@@ -56,3 +56,16 @@
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-11-18_bonete_placa-cierre/` desde `C:/Videos/archivo/2026-11-18_bonete_placa-cierre/` (si el trabajo está cerrado).
 2. `npx remotion render src/index.ts bonete-placa-cierre-<azul|blanco> <tmp>.mp4 --crf=18 --muted` (muda: no hace falta `terminar_audio.sh`).
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado: azul v1 y blanco v1
+- **Archivo:** `C:/Videos/archivo/2026-11-18_bonete_placa-cierre/`. Copia de las entregas: C:/Videos/archivo/2026-11-18_bonete_placa-cierre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `placa-cierre-azul_9x16_v1.mp4` | 3.5 s | sin audio |
+| `placa-cierre-blanco_9x16_v1.mp4` | 3.5 s | sin audio |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-18_bonete_placa-cierre/` (0.2 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-18_bonete_placa-cierre/` según su `ARCHIVADO.txt`.

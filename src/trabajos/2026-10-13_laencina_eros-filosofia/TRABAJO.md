@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | La Encina Taller (`src/marcas/laencina`) |
 | Pieza | eros-filosofia (extracto "Eros y Filosofía") |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-13 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** video corto (máx. 60 s) con un extracto de un filósofo hablando sobre el amor, para promocionar el taller "Eros y Filosofía" de La Encina Taller.
@@ -88,3 +88,15 @@
 1. Restaurar `public/trabajos/2026-10-13_laencina_eros-filosofia/` desde `C:/Videos/archivo/2026-10-13_laencina_eros-filosofia/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-10-13_laencina_eros-filosofia/` (si los hay).
 3. `npx remotion render src/index.ts <id-composición> out/2026-10-13_laencina_eros-filosofia/final/<salida>_vN.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-13_laencina_eros-filosofia/`. Copia de las entregas: C:/Videos/archivo/2026-10-13_laencina_eros-filosofia/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `eros-filosofia_9x16_v1.mp4` | 59.1 s | -14.0 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-13_laencina_eros-filosofia/` (2.9 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-13_laencina_eros-filosofia/` según su `ARCHIVADO.txt`; composiciones: `laencina-eros-filosofia-9x16`, `laencina-eros-filosofia-sinsubs-9x16`.

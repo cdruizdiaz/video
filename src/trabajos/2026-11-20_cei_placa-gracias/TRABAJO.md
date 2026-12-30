@@ -1,6 +1,10 @@
 # 2026-11-20_cei_placa-gracias — CEI · placa final de agradecimiento
 
-- **Estado:** v1 para revisar
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 - **Cliente:** CEI (criterios en `src/marcas/cei/CRITERIOS.md`)
 - **Formato:** 9:16, 1080×1920, 30 fps, 7 s, sin audio (la música sube en la placa dentro del video donde se use)
 
@@ -21,3 +25,15 @@ Placa gráfica tipo motion graphic para el final de un video del CEI con la fras
 
 ## Cómo rehacerlo
 `npx remotion render src/index.ts cei-placa-gracias out/2026-11-20_cei_placa-gracias/final/placa-gracias_9x16_vN.mp4 --crf=18 --muted`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** v1 para revisar
+- **Archivo:** `C:/Videos/archivo/2026-11-20_cei_placa-gracias/`. Copia de las entregas: C:/Videos/archivo/2026-11-20_cei_placa-gracias/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `placa-gracias_9x16_v1.mp4` | 7.0 s | sin audio |
+
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-20_cei_placa-gracias/` según su `ARCHIVADO.txt`; composiciones: `cei-placa-gracias`.

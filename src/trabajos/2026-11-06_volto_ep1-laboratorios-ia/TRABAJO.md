@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | VOLTO (`src/marcas/volto`) |
 | Pieza | Serie "Quién es quién en el mundo de la IA" — episodio 1: laboratorios de IA |
-| Estado | 🟢 Entregado v5 (2026-11-12) |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-06 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Pedido:** replicar el reel de referencia `ep1-laboratorios-ia_9x16_v2.mp4` (armado en la otra PC; su trabajo no llegó al repo porque la PC se quedaba sin batería) desde el original `IMG_7203.MOV`, con estas correcciones:
@@ -69,3 +69,16 @@
 1. Restaurar `public/trabajos/2026-11-06_volto_ep1-laboratorios-ia/` desde `C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-11-06_volto_ep1-laboratorios-ia/`.
 3. `npx remotion render src/index.ts <id-composición> <tmp>.mp4 --crf=18` + `bash scripts/terminar_audio.sh`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado v5 (2026-11-12)
+- **Archivo:** `C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/`. Copia de las entregas: C:/Videos/archivo/2026-11-06_volto_ep1-laboratorios-ia/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `ep1-laboratorios-ia_9x16_v5.mp4` | 48.7 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-134-deep-techno-ambience.mp3 `b873f8373c4d`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-06_volto_ep1-laboratorios-ia/` (1.35 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-06_volto_ep1-laboratorios-ia/` según su `ARCHIVADO.txt`.

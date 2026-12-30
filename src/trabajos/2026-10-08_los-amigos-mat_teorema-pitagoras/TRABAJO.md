@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Los Amigos Mat (`src/marcas/los-amigos-mat` — **falta crear el kit**) |
 | Pieza | Teorema de Pitágoras |
-| Estado | 🟢 Entregada v9 (falta el logo oficial del canal) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-08 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** **video demo (MVP)** del nuevo canal de YouTube "Los Amigos Mat" (matemática para 1º a 5º año de la secundaria argentina). Animación educativa: dos o más personajes de Los Amigos Mat explican el teorema de Pitágoras con una **demostración geométrica**, en la que se ve que el cuadrado construido sobre la hipotenusa es igual a la suma de los cuadrados construidos sobre los catetos.
@@ -65,3 +65,10 @@
 1. Restaurar `public/trabajos/2026-10-08_los-amigos-mat_teorema-pitagoras/` desde `C:/Videos/archivo/2026-10-08_los-amigos-mat_teorema-pitagoras/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-10-08_los-amigos-mat_teorema-pitagoras/` (si los hay).
 3. `npx remotion render src/index.ts <id-composición> out/2026-10-08_los-amigos-mat_teorema-pitagoras/final/<salida>_vN.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregada v9 (falta el logo oficial del canal)
+- **Archivo:** `C:/Videos/archivo/2026-10-08_los-amigos-mat_teorema-pitagoras/`. Sin entrega final ni borradores en esta PC.
+- **Originales de Mixkit archivados** (sha256): mixkit-801-happy-home.mp3 `76b82159ba1d`, mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-08_los-amigos-mat_teorema-pitagoras/` según su `ARCHIVADO.txt`; composiciones: `amigos-mat-pitagoras-9x16`.

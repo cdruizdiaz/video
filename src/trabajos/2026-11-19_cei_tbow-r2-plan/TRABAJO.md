@@ -1,6 +1,10 @@
 # 2026-11-19_cei_tbow-r2-plan — CEI · The book of wishes R2: montaje "idean el plan"
 
-- **Estado:** v4 para revisar
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 - **Cliente:** CEI (criterios en `src/marcas/cei/CRITERIOS.md`)
 - **Formato:** 9:16, 1080×1920, 30 fps, sin audio (inserto para el tramo del R2 que arma la cliente)
 
@@ -70,3 +74,15 @@ partes con movimiento de cámara turbio.
 3. v4: `python …/trayectorias.py <tomas>` y `python …/fijar_tramos.py <toma:desde:hasta> …` con los tramos de `composiciones.ts`
 4. (opcional) `python src/trabajos/2026-11-19_cei_tbow-r2-plan/analizar.py` (Python del `.venv`; necesita las copias chicas de `out/<ID>/revision/an/`)
 5. `npx remotion render src/index.ts cei-tbow-r2-plan out/2026-11-19_cei_tbow-r2-plan/final/plan_9x16_vN.mp4 --crf=18 --muted`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** v4 para revisar
+- **Archivo:** `C:/Videos/archivo/2026-11-19_cei_tbow-r2-plan/`. Copia de las entregas: C:/Videos/archivo/2026-11-19_cei_tbow-r2-plan/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `plan_9x16_v4.mp4` | 16.1 s | sin audio |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-19_cei_tbow-r2-plan/` (1.61 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-19_cei_tbow-r2-plan/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-r2-plan`.

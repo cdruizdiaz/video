@@ -1,0 +1,12 @@
+Trabajo 2026-10-06_claudio_bloomie-toma-vida cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-06_claudio_bloomie-toma-vida/public/
+Sin entrega final ni borradores en esta PC.
+Originales de Mixkit usados: mixkit-1492-cinematic-whoosh-fast-transition.wav mixkit-2894-boing-hit-sound.wav mixkit-3062.wav -> C:/Videos/archivo/2026-10-06_claudio_bloomie-toma-vida/biblioteca/
+Originales de cámara (sin tocar): no hay en esta PC
+Código y TRABAJO.md: src/trabajos/2026-10-06_claudio_bloomie-toma-vida/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-06_claudio_bloomie-toma-vida
+  cp -r "C:/Videos/archivo/2026-10-06_claudio_bloomie-toma-vida/public" public/trabajos/2026-10-06_claudio_bloomie-toma-vida
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-06_claudio_bloomie-toma-vida/TRABAJO.md.

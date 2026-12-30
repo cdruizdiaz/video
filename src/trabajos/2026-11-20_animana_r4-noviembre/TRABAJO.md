@@ -1,6 +1,10 @@
 # 2026-11-20_animana_r4-noviembre — Animaná · R4 de noviembre: Manta Dukallpa
 
-- **Estado:** v3 para revisar
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 - **Cliente:** Animaná (criterios en `src/marcas/animana/CRITERIOS.md`, todos aplicados de entrada)
 - **Formato:** 9:16, 1080×1920, 30 fps · 32,2 s (30 de montaje + 2,2 de placa) desde la v3
 - **Entrega:** `out/2026-11-20_animana_r4-noviembre/final/`
@@ -58,3 +62,15 @@
 1. `bash src/trabajos/2026-11-20_animana_r4-noviembre/preparar_material.sh` y `python src/trabajos/2026-11-20_animana_r4-noviembre/retocar.py` (Python del `.venv`)
 2. `npx remotion render src/index.ts animana-r4-noviembre-reel <tmp>.mp4 --crf=18`
 3. `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-20_animana_r4-noviembre/final/r4-noviembre_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** v3 para revisar
+- **Archivo:** `C:/Videos/archivo/2026-11-20_animana_r4-noviembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-20_animana_r4-noviembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r4-noviembre_9x16_v3.mp4` | 32.2 s | -14.0 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-20_animana_r4-noviembre/` (185.5 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-20_animana_r4-noviembre/` según su `ARCHIVADO.txt`; composiciones: `animana-r4-noviembre-reel`.

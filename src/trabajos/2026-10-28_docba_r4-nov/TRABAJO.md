@@ -1,5 +1,10 @@
 # Trabajo 2026-10-28_docba_r4-nov — Reel 4 NOV de DOCBA
 
+| Campo | Valor |
+|---|---|
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
+| Cerrado | 2026-12-30 |
+
 ## Brief
 - **Cliente / pieza:** DOCBA (loft social, Córdoba) · Reel 4 de noviembre · 9:16, 30 fps · plantilla `ReelDocba`, criterios en `src/marcas/docba/CRITERIOS.md`.
 - **Pilar / objetivo:** Loft social, experiencia y eventos · comunicar un resumen de lo que ofrece DOCBA (diferenciales, curiosidades, espacios…). Host: equipo RASTRO.
@@ -41,6 +46,12 @@ Primer clip (host entrando): más luz pero natural: gamma 1,42 sobre ella (con l
 | Archivo (`out/2026-10-28_docba_r4-nov/final/`) | Fecha | Cambios |
 |---|---|---|
 | `r4-nov_9x16_v1.mp4` | 2026-10-29 | Final = borrador D (22,7 s, −14,3 LUFS, sin glitches): host con luz corregida, brindis original con luz suave, inserts C0170 y C0151, bowl→café, placa invertida, subtítulo "Y si se activa" |
+| `r4-nov_9x16_v2.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r4-nov_9x16_v3.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r4-nov_9x16_v4.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r4-nov_9x16_v5.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r4-nov_9x16_v6.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r4-nov_9x16_v7.mp4` | 2026-11-05 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Borrador E (2026-10-30, sobre la v1) — `revision/borrador_r4-nov_9x16_E.mp4`, 22,7 s, −14,3 LUFS
 1. Sin subtítulos en "A DOCBA no hace falta venir con un plan." y sin el "en DOCBA." del final.
@@ -54,3 +65,15 @@ Primer clip (host entrando): más luz pero natural: gamma 1,42 sobre ella (con l
 | `r4-nov_9x16_v5.mp4` | 2026-10-30 | **Entrega v5** (23,7 s, −14,2 LUFS). Reemplaza el criterio de la v4: el primer plano **arranca donde siempre** (2,4 s de IMG_9444) y **sigue corriendo 1 s más** (2,97 s; `luz_9444` rehecho a 3,0 s con `m_a3` desde 1,1). "A DOCBA no hace falta venir con un plan." suena igual que antes; la voz de "Venís…" en adelante (partida en el silencio de 2,85 s del archivo), los subtítulos, los planos siguientes y la música (compás en "Venís") se corrieron 1 s. La v4 (que alargaba por el principio) queda como descartada. |
 | `r4-nov_9x16_v6.mp4` | 2026-10-30 | **Entrega v6** (23,03 s, −14,3 LUFS). El primer plano **termina en 2:09** (interpretado como 2 s y 9 cuadros = 2,3 s; corte en el cuadro 69); mismo arranque, y la voz de "Venís…" en adelante, subtítulos, planos y música corridos 0,33 s respecto de la versión original (`OFF = 0.333`). ⚠ Si la usuaria quiso decir 2,9 s u otro valor, cambiar `OFF` (= fin − 1,97). |
 | `r4-nov_9x16_v7.mp4` | 2026-11-05 | **Entrega v7** (23,03 s, 691 cuadros, −14,3 LUFS, sin glitches). Base = la V3 de la usuaria (`Downloads/R4 NOV DOCBA V3.mp4`: nuestra v6 + sus títulos de Premiere "A DOCBA no hace…" y "DOCBA" naranja), con su audio tal cual (música y sonido aprobados). **La host no puede aparecer desde 0:16:** sus cuadros 0–474 quedan como en la V3 y desde 15,83 s se renderizó un tramo nuevo (`HOST_A_CAMARA = false` en composiciones.ts) donde "Vení como quieras… Te esperamos en DOCBA" queda como voz en off sobre inserts elegidos por la usuaria (`preparar_inserts.py fin_*`, color original + RIFE, temblor 0,06–0,13, sin estabilizar): C0133 cartel de la fachada · C0033 cowork · C0147 mural · C0017 se toma un café (desde 0:07). La **placa entra apenas termina "DOCBA"** (19,07 s, antes 19,23); la música no cambió (`MUSICA_PLACA`). Se pierde el título "DOCBA" naranja que ella había puesto sobre la host. |
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** sin anotar
+- **Archivo:** `C:/Videos/archivo/2026-10-28_docba_r4-nov/`. Copia de las entregas: C:/Videos/archivo/2026-10-28_docba_r4-nov/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r4-nov_9x16_v7.mp4` | 23.0 s | -14.3 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-28_docba_r4-nov/` (1.06 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-28_docba_r4-nov/` según su `ARCHIVADO.txt`; composiciones: `docba-r4-nov`, `docba-r4-nov-cortes`.

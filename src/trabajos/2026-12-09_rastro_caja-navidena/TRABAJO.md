@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | caja-navidena |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-12-09 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** video para redes del proceso de creación de la caja navideña que RASTRO entrega a sus clientes (detrás de escena).
@@ -108,3 +108,16 @@
 2. `bash src/trabajos/2026-12-09_rastro_caja-navidena/hacer_proxies.sh` y `python src/trabajos/2026-12-09_rastro_caja-navidena/armar_tomas.py` (alineación de frases → `tomas.generado.ts`)
 3. `bash src/trabajos/2026-12-09_rastro_caja-navidena/preparar_musica.sh`
 4. `npx remotion render src/index.ts <id-composición> out/2026-12-09_rastro_caja-navidena/final/<salida>_vN.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-12-09_rastro_caja-navidena/`. Copia de las entregas: C:/Videos/archivo/2026-12-09_rastro_caja-navidena/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `caja-navidena_9x16_v1.mp4` | 104.1 s | -14.2 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-1021.mp3 `80fe58869520`
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-09_rastro_caja-navidena/` (3.95 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-09_rastro_caja-navidena/` según su `ARCHIVADO.txt`; composiciones: `rastro-caja-navidena-9x16`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Reel R3 de "The book of wishes" (episodio 3, "Dear future") con apertura y cierre en el libro 3D y doble subtítulo |
-| Estado | 🟡 Entregada `r3-sin-apertura_9x16_v2` |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-24 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** igual que el R1 v10 y el R2 v2: apertura y cierre en el libro 3D del R1 (`PlacasLibro.tsx`) con las placas nuevas, más simples (`Clientes/CEI/TBOW/nuevas placas/BOW Chapter 3.svg` y `CS 3.svg`); título "The book of WISHES" letra por letra; fondo liso de la placa, sin brillos ni polvo; sin efectos de sonido. Subtítulos ("ponele subtítulos").
@@ -54,3 +54,16 @@
 - La chica de remera blanca: "I was the translator for the whole family" hasta que termina de decir "family" (47,0 s); "Look at all you have achieved." recién con el corte a la teacher (47,43 s).
 - "Hey, where did you go?" hasta 57,97 s (1:01 del reel); en español "Ey, ¿a dónde fueron?".
 - Final: "Sure, you'll thank me later." / "Seguro, después me van a agradecer.".
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregada `r3-sin-apertura_9x16_v2`
+- **Archivo:** `C:/Videos/archivo/2026-11-24_cei_tbow-r3/`. Copia de las entregas: C:/Videos/archivo/2026-11-24_cei_tbow-r3/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r3_9x16_v4.mp4` | 77.9 s | -14.0 LUFS |
+| `r3-sin-apertura_9x16_v2.mp4` | 74.8 s | -14.0 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-24_cei_tbow-r3/` (96.9 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-24_cei_tbow-r3/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-r3`, `cei-tbow-r3-sin-apertura`.

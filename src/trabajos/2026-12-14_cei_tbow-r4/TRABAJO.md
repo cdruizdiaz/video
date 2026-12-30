@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Reel R4 (último) de "The book of wishes": audio limpio + música, doble subtítulo, cierre en el libro 3D que se cierra definitivamente y placa "20 years of CEI" |
-| Estado | 🟡 Entregada `r4_9x16_v5` |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-12-14 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** editar el último reel de la serie. La cliente pasó tres archivos: el video solo con las voces, el mismo con solo la música y un ejemplo de cómo quedan fusionados. Pedido: mejorar el audio de voces (ruido de fondo molesto y glitches entre tomas) y después sumarle la música; si no se puede, usar el fusionado. Al final la música sigue: ahí va el cierre gráfico "como en los anteriores, pero que cierre definitivamente el libro" y a continuación la placa del 20 (`out/2026-12-11_cei_tbow-20-anios/revision/borrador_mezcla_2.mp4` = composición `cei-20-anios-mezcla`). Subtítulos como en los otros (doble: inglés + español).
@@ -65,3 +65,16 @@
 1. Proxy: `ffmpeg -i "C:/Videos/crudos/<ID>/solo voces.mov" -vf tpad=stop_mode=clone:stop_duration=1 -c:v libx264 -preset medium -crf 14 -g 30 -pix_fmt yuv420p -r 30 -an public/trabajos/<ID>/crudos/r4_hq.mp4`; `-vn -ac 1 -ar 16000 audio/r4_16k.wav`.
 2. `python src/trabajos/<ID>/limpiar_audio.py`, `capas_placas.py`, `texturas_hojas.py` y `subtitulos.py` (Python del `.venv`, con `PYTHONUTF8=1`; la placa necesita Chrome).
 3. Render por tramos, `--muted`: 0–735 y 808–1340 a escala 1, el cierre (736–807) con `--scale=2`; el audio entero con `--codec=wav`; unir achicando con lanczos, libx264 crf 18 slow, **atrasando el audio 2048 muestras** (`-af adelay=delays=2048S:all=1,apad=pad_dur=0.2`: el WAV no trae el relleno del AAC de Remotion que `terminar_audio.sh` descuenta), y `bash scripts/terminar_audio.sh`. Tramos de la v4: 0–715 y 788–1320 a escala 1, el cierre (716–787) con `--scale=2`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregada `r4_9x16_v5`
+- **Archivo:** `C:/Videos/archivo/2026-12-14_cei_tbow-r4/`. Copia de las entregas: C:/Videos/archivo/2026-12-14_cei_tbow-r4/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r4_9x16_v5.mp4` | 44.7 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-14_cei_tbow-r4/` (98.4 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-14_cei_tbow-r4/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-r4`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Motion graphic "logros": repaso de las actividades del año con un check de "logrado" en cada una |
-| Estado | 🟢 Entregado v2 |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-18 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** motion graphic para sumar a un reel del CEI que recuerda todas las cosas y eventos que se hicieron. "Animación rápida", que en cada foto vaya haciendo un check tipo "logrado", "lo más corto posible pero que se llegue a leer", a la par de la música que mandó el usuario.
@@ -49,3 +49,15 @@
 ## Cómo rehacerlo
 1. `bash src/trabajos/2026-11-18_cei_logros/preparar_musica.sh` (y `scripts/pulsos.py` si cambia la música).
 2. `npx remotion render src/index.ts cei-logros-checklist <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-18_cei_logros/final/logros-checklist_9x16_v<N>.mp4`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado v2
+- **Archivo:** `C:/Videos/archivo/2026-11-18_cei_logros/`. Copia de las entregas: C:/Videos/archivo/2026-11-18_cei_logros/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `logros-checklist_9x16_v2.mp4` | 13.1 s | -13.9 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-18_cei_logros/` (19.5 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-18_cei_logros/` según su `ARCHIVADO.txt`; composiciones: `cei-logros-checklist`.

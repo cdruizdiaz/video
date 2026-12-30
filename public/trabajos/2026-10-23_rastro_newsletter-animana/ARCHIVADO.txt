@@ -1,0 +1,12 @@
+Trabajo 2026-10-23_rastro_newsletter-animana cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/public/
+Sin entrega final en esta PC: copia de los borradores (out/2026-10-23_rastro_newsletter-animana/revision/) en C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/revision/
+Originales de Mixkit usados: mixkit-1114-game-click.wav mixkit-2356-dry-pop-up-notification-alert.wav mixkit-2357-bubble-pop-up-alert-notification.wav -> C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-10-23_rastro_newsletter-animana/
+Código y TRABAJO.md: src/trabajos/2026-10-23_rastro_newsletter-animana/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-23_rastro_newsletter-animana
+  cp -r "C:/Videos/archivo/2026-10-23_rastro_newsletter-animana/public" public/trabajos/2026-10-23_rastro_newsletter-animana
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-23_rastro_newsletter-animana/TRABAJO.md.

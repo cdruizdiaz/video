@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Reel R1 de la serie "The book of wishes" (episodio 1, "The beginning"): correcciones sobre el video armado |
-| Estado | 🟡 Entregada la v8 (video completo con apertura y cierre en el libro); a la espera de la revisión de la cliente |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-19 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief (pedido del 2026-11-19; los tiempos son del video ORIGINAL)
 - **Sacar el primer clip**: el reel arranca desde el segundo (el 1º, libros abiertos, dura 1,03 s).
@@ -102,3 +102,17 @@
 1. Proxy: `ffmpeg -i C:/Videos/crudos/<ID>/r1_original.mov -c:v libx264 -preset medium -crf 14 -g 30 -pix_fmt yuv420p -c:a aac -ar 48000 -b:a 256k public/trabajos/<ID>/crudos/r1_hq.mp4`; audio para alinear: `-vn -ac 1 -ar 16000 audio/r1_16k.wav`; cuadros: `-vf select=eq(n\,2150)` y `2367` → `img/`.
 2. `python src/trabajos/2026-11-19_cei_tbow-r1/limpiar_audio.py` (audio sin clics) y `python src/trabajos/2026-11-19_cei_tbow-r1/subtitulos.py` (Python del `.venv`, con `PYTHONIOENCODING=utf-8`).
 3. `npx remotion render src/index.ts cei-tbow-r1 <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-19_cei_tbow-r1/final/r1_9x16_v<N>.mp4`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregada la v8 (video completo con apertura y cierre en el libro); a la espera de la revisión de la cliente
+- **Archivo:** `C:/Videos/archivo/2026-11-19_cei_tbow-r1/`. Copia de las entregas: C:/Videos/archivo/2026-11-19_cei_tbow-r1/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r1_9x16_v10.mp4` | 87.8 s | -14.0 LUFS |
+| `r1-sin-apertura_9x16_v1.mp4` | 84.8 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`, mixkit-3062.wav `6b7938d7c408`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-19_cei_tbow-r1/` (315.0 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-19_cei_tbow-r1/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-r1`, `cei-tbow-r1-sin-apertura`.

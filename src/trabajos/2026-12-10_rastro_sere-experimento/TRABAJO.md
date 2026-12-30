@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | sere-experimento |
-| Estado | 🟢 Entregado (v2) |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-12-10 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para redes: Sere (equipo RASTRO) cuenta que participa como voluntaria de un experimento del CONICET (IMAL, Santa Fe) con una pulsera que le mide el sueño.
@@ -85,3 +85,15 @@
 1. Restaurar `public/trabajos/2026-12-10_rastro_sere-experimento/` desde `C:/Videos/archivo/2026-12-10_rastro_sere-experimento/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-12-10_rastro_sere-experimento/hacer_proxies.sh` y `python src/trabajos/2026-12-10_rastro_sere-experimento/armar_tomas.py`
 3. `npx remotion render src/index.ts rastro-sere-experimento-9x16 <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-12-10_rastro_sere-experimento/final/sere-experimento_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado (v2)
+- **Archivo:** `C:/Videos/archivo/2026-12-10_rastro_sere-experimento/`. Copia de las entregas: C:/Videos/archivo/2026-12-10_rastro_sere-experimento/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `sere-experimento_9x16_v2.mp4` | 30.9 s | -14.7 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-10_rastro_sere-experimento/` (222.2 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-10_rastro_sere-experimento/` según su `ARCHIVADO.txt`; composiciones: `rastro-sere-experimento-9x16`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Cipax Digital Solutions (`src/marcas/cipax`) |
 | Pieza | R0 — "¿Tenés una PyME?" (primer reel de la serie) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-13 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** primer reel de una serie para redes de Cipax. Usar las partes narrativamente claras de los crudos.
@@ -69,3 +69,17 @@
 1. Restaurar `public/trabajos/2026-11-13_cipax_r0/` desde `C:/Videos/archivo/2026-11-13_cipax_r0/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-11-13_cipax_r0/hacer_proxies.sh` y `bash src/trabajos/2026-11-13_cipax_r0/preparar_audio.sh`.
 3. `npx remotion render src/index.ts cipax-r0 <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-13_cipax_r0/final/r0_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-11-13_cipax_r0/`. Copia de las entregas: C:/Videos/archivo/2026-11-13_cipax_r0/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r0-placa-oscura_9x16_v1.mp4` | 4.0 s | -14.0 LUFS |
+| `r0-placa-clara_9x16_v1.mp4` | 4.0 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-130-tech-house-vibes.mp3 `95972c602ff0`, mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`, mixkit-2356-dry-pop-up-notification-alert.wav `aa1085ba2eb7`, mixkit-2357-bubble-pop-up-alert-notification.wav `78040d4d9f09`, mixkit-2574-software-interface-start.wav `7323c6ced960`, mixkit-3005-explainer-video-pops-whoosh-light-pop.wav `2ae8c9395cb0`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-13_cipax_r0/` (188.3 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-13_cipax_r0/` según su `ARCHIVADO.txt`; composiciones: `cipax-r0`, `cipax-r0-placa`, `cipax-r0-placa-clara`.

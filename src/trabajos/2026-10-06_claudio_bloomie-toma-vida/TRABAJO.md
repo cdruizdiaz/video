@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (demo) · personaje Bloomie (`src/marcas/bloomie`) |
 | Pieza | bloomie-toma-vida (Bloomie despierta, se descubre 3D, salta y saluda) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-06 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** animación 3D simple pero de buena calidad para demostrar el potencial de la suite (luz real sobre el volumen, órbita de cámara, squash & stretch, profundidad de campo).
@@ -51,3 +51,10 @@
 4. Revisar cuadros clave: `node scripts/blender/render.mjs <ID> toma-vida public/trabajos/<ID>/datos/animacion.json 150 --cara-png public/trabajos/<ID>/img/cara --extra public/trabajos/<ID>/datos/escena_extra.json --muestras 32 --solo 0,20,48,56,66,78,92,100,126,140`
 5. El mismo comando sin `--solo` → capa en `cache3d/` (se reusa mientras no cambie la huella)
 6. `npx remotion render src/index.ts claudio-bloomie-toma-vida-9x16 out/<ID>/final/bloomie-toma-vida_9x16_v<N>.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-06_claudio_bloomie-toma-vida/`. Sin entrega final ni borradores en esta PC.
+- **Originales de Mixkit archivados** (sha256): mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`, mixkit-2894-boing-hit-sound.wav `9d0611005031`, mixkit-3062.wav `6b7938d7c408`
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-06_claudio_bloomie-toma-vida/` según su `ARCHIVADO.txt`; composiciones: `claudio-bloomie-toma-vida-9x16`.

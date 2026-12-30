@@ -1,0 +1,12 @@
+Trabajo 2026-11-24_cei_tbow-r2 cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-11-24_cei_tbow-r2/public/
+Copia de las entregas: C:/Videos/archivo/2026-11-24_cei_tbow-r2/final/
+Originales de Mixkit usados: mixkit-3062.wav -> C:/Videos/archivo/2026-11-24_cei_tbow-r2/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-11-24_cei_tbow-r2/
+Código y TRABAJO.md: src/trabajos/2026-11-24_cei_tbow-r2/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-11-24_cei_tbow-r2
+  cp -r "C:/Videos/archivo/2026-11-24_cei_tbow-r2/public" public/trabajos/2026-11-24_cei_tbow-r2
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-24_cei_tbow-r2/TRABAJO.md.

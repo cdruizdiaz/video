@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | DOCBA (`src/marcas/docba`) |
 | Pieza | r3-nov (Reel 3 NOV) |
-| Estado | 🟢 Entregado (v1) |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-28 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** Reel 3 (pilar: loft social, experiencias y eventos). Mostrar a DOCBA como un lugar diferente, donde reunirse con el equipo de trabajo, motivando el encuentro de fin de año. Introducir de a poco las fechas de cierre de año. Host: equipo RASTRO (Lucía R o Lucía C). Guion técnico: `planificacion_nov.md` (copia de `Downloads/Nov. Planificación.md`).
@@ -58,6 +58,7 @@
 | Archivo (`out/2026-10-28_docba_r3-nov/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
 | `r3-nov_9x16_v1.mp4` | 2026-10-28 | Primera entrega = borrador M procesado a calidad final (CRF 18, −14,2 LUFS, 25,2 s, 1080×1920, 30 fps). Único aviso del detector: congelado final de la placa (intencional). |
+| `r3-nov_9x16_v2.mp4` | 2026-10-29 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-10-28_docba_r3-nov/` desde `C:/Videos/archivo/2026-10-28_docba_r3-nov/` (si el trabajo está cerrado).
@@ -133,3 +134,15 @@ La usuaria pidió cambiar el gráfico del inicio por `Downloads/MSJwppFondoblanc
 
 ## Entrega v2 (2026-10-28) — `out/2026-10-28_docba_r3-nov/final/r3-nov_9x16_v2.mp4`
 25,2 s, −14,2 LUFS (pico −1,5 dBFS). Igual que la v1 salvo la placa de inicio (diseño de fondo blanco, `MSJwppFondoblanco.ai`). Glitch corregido: el globo "Yo no puedo ese mes" desaparecía en 2 cuadros (75 y 76) porque las imágenes del chat eran `<img>` y no alcanzaban a cargar en el render; ahora son `<Img>` de Remotion (espera la carga). Verificado en el final cuadro por cuadro. Detector: solo el congelado de la placa final (intencional). Criterios de DOCBA actualizados.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado (v1)
+- **Archivo:** `C:/Videos/archivo/2026-10-28_docba_r3-nov/`. Copia de las entregas: C:/Videos/archivo/2026-10-28_docba_r3-nov/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r3-nov_9x16_v2.mp4` | 25.2 s | -14.2 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-28_docba_r3-nov/` (264.0 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-28_docba_r3-nov/` según su `ARCHIVADO.txt`; composiciones: `docba-r3-nov`, `docba-r3-nov-cortes`.

@@ -1,0 +1,12 @@
+Trabajo 2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/public/
+Copia de las entregas: C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/final/
+Originales de Mixkit usados: ninguno
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/
+Código y TRABAJO.md: src/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion
+  cp -r "C:/Videos/archivo/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/public" public/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-10-25_ctpsfpc_que-pasa-con-tu-traduccion/TRABAJO.md.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | DOCBA (`src/marcas/docba`) |
 | Pieza | R1 NOV (primer reel de noviembre) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-27 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel de Instagram: presentar DOCBA (loft social en Nueva Córdoba: cafetería, cowork, eventos y cava) como un lugar donde quedarse ("todo pasa bajo un mismo techo"). Pilar de contenido: gastronomía + loft.
@@ -62,6 +62,9 @@ Todos 3840×2160 con rotación −90° (vertical), 29,97 fps → proxies 1080×1
 ## Entregas
 | Archivo (`out/2026-10-27_docba_r1-nov/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
+| `r1-nov_9x16_v1.mp4` | 2026-10-28 | anotada al cerrar (estaba en disco sin anotar) |
+| `r1-nov_9x16_v2.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
+| `r1-nov_9x16_v3.mp4` | 2026-10-30 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-10-27_docba_r1-nov/` desde `C:/Videos/archivo/2026-10-27_docba_r1-nov/` (si el trabajo está cerrado).
@@ -201,3 +204,16 @@ Todos 3840×2160 con rotación −90° (vertical), 29,97 fps → proxies 1080×1
 | v2 | `out/2026-10-27_docba_r1-nov/final/r1-nov_9x16_v2.mp4` | 1080×1920, 30 fps, 26,4 s, −14,2 LUFS, CRF 18. Igual al borrador M pero **sin ningún texto en el primer plano** (sin subtítulos ni rótulos, pedido de la usuaria). Flash en 7,05 s y 18,57 s, whoosh al entrar la placa. Único aviso del detector: congelado final de la placa (intencional). |
 
 | v3 | `out/2026-10-27_docba_r1-nov/final/r1-nov_9x16_v3.mp4` | 2026-10-30. Igual a la v2 pero **sin el efecto de sonido de la placa final** (se quitó `placa.sfx`; la música sube en la placa como siempre). 1080×1920, 30 fps, 26,4 s, −14,3 LUFS, CRF 18. |
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-27_docba_r1-nov/`. Copia de las entregas: C:/Videos/archivo/2026-10-27_docba_r1-nov/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r1-nov_9x16_v3.mp4` | 26.4 s | -14.3 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-27_docba_r1-nov/` (169.5 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-27_docba_r1-nov/` según su `ARCHIVADO.txt`; composiciones: `docba-r1-nov`, `docba-r1-nov-cortes`.

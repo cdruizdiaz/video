@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | Manifiesto de marca animado — "Algo pasa, algo queda" |
-| Estado | 🟡 En curso — borrador de revisión listo, falta render final |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-01 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** pieza de identidad que presente a Rastro como estudio creativo e interdisciplinario; que el logo se sienta creado por los rastros de toda la animación.
@@ -45,3 +45,9 @@ python src/trabajos/2026-10-01_rastro_manifiesto/musica_manifiesto.py tmp/manifi
 ffmpeg -i tmp/manifiesto_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 public/trabajos/2026-10-01_rastro_manifiesto/audio/manifiesto-musica.wav
 npx remotion render src/index.ts rastro-manifiesto-16x9 out/2026-10-01_rastro_manifiesto/final/manifiesto-45s_16x9_vN.mp4 --crf=18
 ```
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso — borrador de revisión listo, falta render final
+- **Archivo:** `C:/Videos/archivo/2026-10-01_rastro_manifiesto/`. Sin entrega final en esta PC: copia de los borradores (out/2026-10-01_rastro_manifiesto/revision/) en C:/Videos/archivo/2026-10-01_rastro_manifiesto/revision/
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-01_rastro_manifiesto/` según su `ARCHIVADO.txt`; composiciones: `rastro-manifiesto-16x9`.

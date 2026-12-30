@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Animaná (`src/marcas/animana`) |
 | Pieza | R3 noviembre: "Chaguar" (Cartera Aiken · Cinturón Sol) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-17 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para redes sobre el chaguar y la Cartera Aiken, con un estilo parecido al de la referencia `R4 Final Chal amathilde.mp4`, que pasó el cliente.
@@ -96,3 +96,16 @@
 2. `python scripts/pulsos.py public/trabajos/2026-11-17_animana_r3-noviembre/audio/musica.wav public/trabajos/2026-11-17_animana_r3-noviembre/datos/pulsos.json`
 3. `npx remotion render src/index.ts animana-r3-noviembre-reel <tmp>.mp4 --crf=18`
 4. `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-17_animana_r3-noviembre/final/r3-noviembre_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-11-17_animana_r3-noviembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-17_animana_r3-noviembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r3-noviembre_9x16_v2.mp4` | 27.9 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-371-cat-walk.mp3 `e241cba000ce`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-17_animana_r3-noviembre/` (62.9 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-17_animana_r3-noviembre/` según su `ARCHIVADO.txt`; composiciones: `animana-r3-noviembre-reel`.

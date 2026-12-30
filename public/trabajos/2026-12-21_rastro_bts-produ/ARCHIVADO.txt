@@ -1,0 +1,12 @@
+Trabajo 2026-12-21_rastro_bts-produ cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-12-21_rastro_bts-produ/public/
+Sin entrega final en esta PC: copia de los borradores (out/2026-12-21_rastro_bts-produ/revision/) en C:/Videos/archivo/2026-12-21_rastro_bts-produ/revision/
+Originales de Mixkit usados: ninguno
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-12-21_rastro_bts-produ/
+Código y TRABAJO.md: src/trabajos/2026-12-21_rastro_bts-produ/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-12-21_rastro_bts-produ
+  cp -r "C:/Videos/archivo/2026-12-21_rastro_bts-produ/public" public/trabajos/2026-12-21_rastro_bts-produ
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-12-21_rastro_bts-produ/TRABAJO.md.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | tbow-bts |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-12-10 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para el Instagram de RASTRO: detrás de escena de "The Book of Wishes" (miniserie para los 20 años del CEI).
@@ -78,3 +78,15 @@
 1. Restaurar `public/trabajos/2026-12-10_rastro_tbow-bts/` desde `C:/Videos/archivo/2026-12-10_rastro_tbow-bts/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-12-10_rastro_tbow-bts/hacer_proxies.sh`, `bash …/inserts_tbow.sh`, `python …/sonidos.py`, `python …/encuadre_cierre.py`, `python …/armar_tomas.py` (también arma `audio/voz_montada.wav`)
 3. `npx remotion render src/index.ts rastro-tbow-bts-9x16 <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-12-10_rastro_tbow-bts/final/tbow-bts_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-12-10_rastro_tbow-bts/`. Copia de las entregas: C:/Videos/archivo/2026-12-10_rastro_tbow-bts/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `tbow-bts_9x16_v1.mp4` | 48.0 s | -14.0 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-10_rastro_tbow-bts/` (234.4 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-10_rastro_tbow-bts/` según su `ARCHIVADO.txt`; composiciones: `rastro-tbow-bts-9x16`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Teaser de "The book of wishes" para historia de IG |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-27 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** teaser para subir como video a una historia del CEI: montaje dinámico con tomas de los videos de "The book of wishes" (R1, R2 y R3) y, por encima, el texto "Something's coming". Con música y, al inicio, un golpe de intro cinematográfico.
@@ -48,3 +48,16 @@
 1. Restaurar `public/trabajos/2026-11-27_cei_tbow-teaser/` desde `C:/Videos/archivo/2026-11-27_cei_tbow-teaser/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-11-27_cei_tbow-teaser/` (si los hay).
 3. `npx remotion render src/index.ts <id-composición> <tmp>.mp4 --crf=18` + `bash scripts/terminar_audio.sh`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-11-27_cei_tbow-teaser/`. Copia de las entregas: C:/Videos/archivo/2026-11-27_cei_tbow-teaser/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `teaser_9x16_v4.mp4` | 15.0 s | -13.9 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-706.mp3 `c1129accbe28`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-27_cei_tbow-teaser/` (3.7 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-27_cei_tbow-teaser/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-teaser`.

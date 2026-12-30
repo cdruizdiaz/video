@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (pruebas internas) |
 | Pieza | prueba de la fase 5 del plan de mejoras (Blender sin interfaz) |
-| Estado | 🟡 En curso (prueba) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-04 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** Bloomie modelado en Blender desde su rig, animado con las mismas pistas que el 2D (camina, salta, saluda) y con la cara del rig como textura animada; capa con alfa para Remotion.
@@ -47,3 +47,9 @@
 - `datos/animacion_video.json`: camina de x 1180 a 380 sobre y 1150 (escala 0,85), `--rotY -0.9`, `--luz 135`.
 - Fondo y oclusión: `guitarra.mp4` y `guitarra_cerca.webm` de `2026-10-04_claudio_prueba-25d-video` (fase 3).
 - `node scripts/blender/render.mjs <ID> claudio-prueba-blender-video public/trabajos/<ID>/datos/animacion_video.json 110 --cara claudio-prueba-blender-cara --rotY -0.9 --luz 135 --muestras 8` (3 min).
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (prueba)
+- **Archivo:** `C:/Videos/archivo/2026-10-04_claudio_prueba-blender/`. Sin entrega final ni borradores en esta PC.
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-04_claudio_prueba-blender/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-blender-cara`, `claudio-prueba-blender-2d`, `claudio-prueba-blender-final`, `claudio-prueba-blender-glb`, `claudio-prueba-blender-video`.

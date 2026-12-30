@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (demo) · personaje Bloomie (`src/marcas/bloomie`) |
 | Pieza | bloomie-plantado (Bloomie cuenta un chiste en inglés: "I got stood up… I'm planted!") |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-06 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** Bloomie cuenta un chiste corto en inglés, en el mismo escenario de `2026-10-06_claudio_bloomie-toma-vida`, con voz, labios sincronizados y subtítulos. Demostración de calidad 3D + actuación.
@@ -53,3 +53,10 @@
 5. Cuadros clave: `node scripts/blender/render.mjs <ID> plantado public/trabajos/<ID>/datos/animacion.json 255 --cara-png public/trabajos/<ID>/img/cara --extra public/trabajos/<ID>/datos/escena_extra.json --muestras 32 --solo 12,40,70,100,126,147,160,205,222 --png out/<ID>/revision/blender`
 6. El mismo comando sin `--solo` → capa en `cache3d/` (~20 min) · `node scripts/revisar.mjs claudio-bloomie-plantado-9x16 <ID>`
 7. `npx remotion render src/index.ts claudio-bloomie-plantado-9x16 out/<ID>/final/bloomie-plantado_9x16_v<N>.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-06_claudio_bloomie-plantado/`. Sin entrega final ni borradores en esta PC.
+- **Originales de Mixkit archivados** (sha256): mixkit-2894-boing-hit-sound.wav `9d0611005031`, mixkit-3062.wav `6b7938d7c408`, mixkit-578-joke-drums.wav `13737226f757`
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-06_claudio_bloomie-plantado/` según su `ARCHIVADO.txt`; composiciones: `claudio-bloomie-plantado-9x16`.

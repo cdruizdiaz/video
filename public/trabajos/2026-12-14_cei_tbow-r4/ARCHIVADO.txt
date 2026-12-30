@@ -1,0 +1,12 @@
+Trabajo 2026-12-14_cei_tbow-r4 cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-12-14_cei_tbow-r4/public/
+Copia de las entregas: C:/Videos/archivo/2026-12-14_cei_tbow-r4/final/
+Originales de Mixkit usados: mixkit-1492-cinematic-whoosh-fast-transition.wav -> C:/Videos/archivo/2026-12-14_cei_tbow-r4/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-12-14_cei_tbow-r4/
+Código y TRABAJO.md: src/trabajos/2026-12-14_cei_tbow-r4/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-12-14_cei_tbow-r4
+  cp -r "C:/Videos/archivo/2026-12-14_cei_tbow-r4/public" public/trabajos/2026-12-14_cei_tbow-r4
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-12-14_cei_tbow-r4/TRABAJO.md.

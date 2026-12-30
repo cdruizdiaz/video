@@ -1,0 +1,12 @@
+Trabajo 2026-11-20_cei_placa-gracias cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-11-20_cei_placa-gracias/public/
+Copia de las entregas: C:/Videos/archivo/2026-11-20_cei_placa-gracias/final/
+Originales de Mixkit usados: ninguno
+Originales de cámara (sin tocar): no hay en esta PC
+Código y TRABAJO.md: src/trabajos/2026-11-20_cei_placa-gracias/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-11-20_cei_placa-gracias
+  cp -r "C:/Videos/archivo/2026-11-20_cei_placa-gracias/public" public/trabajos/2026-11-20_cei_placa-gracias
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-20_cei_placa-gracias/TRABAJO.md.

@@ -1,0 +1,12 @@
+Trabajo 2026-11-27_cei_tbow-teaser cerrado y archivado el 2026-12-30.
+
+Material pesado (proxies, audio, imágenes): C:/Videos/archivo/2026-11-27_cei_tbow-teaser/public/
+Copia de las entregas: C:/Videos/archivo/2026-11-27_cei_tbow-teaser/final/
+Originales de Mixkit usados: mixkit-706.mp3 -> C:/Videos/archivo/2026-11-27_cei_tbow-teaser/biblioteca/
+Originales de cámara (sin tocar): C:/Videos/crudos/2026-11-27_cei_tbow-teaser/
+Código y TRABAJO.md: src/trabajos/2026-11-27_cei_tbow-teaser/ (en el repo)
+
+Para restaurar (desde la raíz del proyecto, Git Bash):
+  rm -rf public/trabajos/2026-11-27_cei_tbow-teaser
+  cp -r "C:/Videos/archivo/2026-11-27_cei_tbow-teaser/public" public/trabajos/2026-11-27_cei_tbow-teaser
+Después seguir "Cómo rehacerlo" en src/trabajos/2026-11-27_cei_tbow-teaser/TRABAJO.md.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Colegio de Traductores de la Provincia de Santa Fe — 1.ª Circunscripción (`src/marcas/ctpsfpc`) |
 | Pieza | r1-diciembre: secreto profesional del traductor («Lo que dice un documento queda entre el cliente y el traductor») |
-| Estado | 🟡 Entregado v1, esperando aprobación del cliente (sin música: la pone el cliente). Cerrar con `/cerrar-trabajo` cuando aprueben |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-27 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel informativo del Colegio.
@@ -65,8 +65,21 @@
 ## Entregas
 | Archivo (`out/2026-11-27_ctpsfpc_r1-diciembre/final/`) | Fecha | Cambios respecto de la versión anterior |
 |---|---|---|
+| `r1-diciembre_9x16_v1.mp4` | 2026-11-27 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-11-27_ctpsfpc_r1-diciembre/` desde `C:/Videos/archivo/2026-11-27_ctpsfpc_r1-diciembre/` (si el trabajo está cerrado).
 2. `bash src/trabajos/2026-11-27_ctpsfpc_r1-diciembre/preparar_voz.sh` y `node src/trabajos/2026-11-27_ctpsfpc_r1-diciembre/armar_transcripcion.mjs`
 3. `npx remotion render src/index.ts ctpsfpc-r1-diciembre-reel <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-27_ctpsfpc_r1-diciembre/final/r1-diciembre_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregado v1, esperando aprobación del cliente (sin música: la pone el cliente).
+- **Archivo:** `C:/Videos/archivo/2026-11-27_ctpsfpc_r1-diciembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-27_ctpsfpc_r1-diciembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r1-diciembre_9x16_v1.mp4` | 31.9 s | -14.1 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-27_ctpsfpc_r1-diciembre/` (87.8 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-27_ctpsfpc_r1-diciembre/` según su `ARCHIVADO.txt`; composiciones: `ctpsfpc-r1-diciembre-reel`.

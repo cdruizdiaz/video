@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | claudio (prueba interna de la suite, sin kit de marca) |
 | Pieza | prueba-motionblur |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-23 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** probar el desenfoque de movimiento (motion blur) que se suma a la suite (plan `motion-blur.txt` en la raíz del repo) y armar una muestra comparativa para Lucía.
@@ -70,3 +70,10 @@ Blender `--motion-blur`: sin costo apreciable (73 s vs 74 s para 3 cuadros con a
 1. Restaurar `public/trabajos/2026-10-23_claudio_prueba-motionblur/` desde `C:/Videos/archivo/2026-10-23_claudio_prueba-motionblur/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-10-23_claudio_prueba-motionblur/` (si los hay).
 3. `npx remotion render src/index.ts <id-composición> <tmp>.mp4 --crf=18` y `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-10-23_claudio_prueba-motionblur/final/<salida>_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-23_claudio_prueba-motionblur/`. Sin entrega final ni borradores en esta PC.
+- **Originales de Mixkit archivados** (sha256): mixkit-1492-cinematic-whoosh-fast-transition.wav `02b8cd40b376`
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-23_claudio_prueba-motionblur/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-motionblur-sin`, `claudio-prueba-motionblur-camara`, `claudio-prueba-motionblur-estela`, `claudio-prueba-motionblur-comparativa`, `claudio-prueba-motionblur-estela-alfa`, `claudio-prueba-motionblur-poses`, `claudio-prueba-motionblur-3d`, `claudio-prueba-motionblur-logo`.

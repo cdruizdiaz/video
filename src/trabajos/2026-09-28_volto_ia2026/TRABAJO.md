@@ -64,3 +64,16 @@
 3. Música: `bash src/trabajos/2026-09-28_volto_ia2026/preparar_musica.sh`.
 4. Render: `npx remotion render src/index.ts volto-ia2026-40s out/2026-09-28_volto_ia2026/revision/ia2026-40s_9x16_vN_premix.mp4 --crf=18`
 5. Audio a -14 LUFS (loudnorm en dos pasadas, video copiado) → `out/2026-09-28_volto_ia2026/final/ia2026-40s_9x16_vN.mp4`; verificar con `ebur128`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Cerrado
+- **Archivo:** `C:/Videos/archivo/2026-09-28_volto_ia2026/`. Copia de las entregas: C:/Videos/archivo/2026-09-28_volto_ia2026/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `ia2026-40s_9x16_v1.mp4` | 40.1 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-175-digital-clouds.mp3 `71cd4ea39edc`
+- **Originales de cámara:** `C:/Videos/crudos/2026-09-28_volto_ia2026/` (70.0 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-09-28_volto_ia2026/` según su `ARCHIVADO.txt`; composiciones: `volto-ia2026-40s`.

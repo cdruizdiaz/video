@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Reel R2 de "The book of wishes" (episodio 2, "Building a dream") con apertura y cierre en el libro 3D |
-| Estado | 🟡 Entregada `r2-sin-apertura_9x16_v4` |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-24 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** sumarle al R2 que armó la cliente la misma apertura y el mismo cierre del R1 v8 (`2026-11-19_cei_tbow-r1`, `r1_9x16_v8.mp4`): apertura con la placa `chapter 2.svg` y el video adentro del libro desde su primer plano; cierre con la placa `coming soon ch3.svg` y el libro flotando. Textos siempre nítidos.
@@ -48,3 +48,17 @@
 1. Proxy: `ffmpeg -i C:/Videos/crudos/<ID>/r2.mov -c:v libx264 -preset medium -crf 14 -g 30 -pix_fmt yuv420p -r 30 -c:a aac -ar 48000 -b:a 256k public/trabajos/<ID>/crudos/r2_hq.mp4`.
 2. `python src/trabajos/2026-11-24_cei_tbow-r2/capas_placas.py` y `python src/trabajos/2026-11-24_cei_tbow-r2/texturas_hojas.py` (Python del `.venv`; necesita Chrome).
 3. Render como el R1 v8: apertura (0–239) y cierre (2070–2306) con `--scale=2 --muted`, el medio a escala 1 `--muted`, el audio entero con `--codec=aac`; unir achicando con lanczos, libx264 crf 18 slow, y `bash scripts/terminar_audio.sh`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregada `r2-sin-apertura_9x16_v4`
+- **Archivo:** `C:/Videos/archivo/2026-11-24_cei_tbow-r2/`. Copia de las entregas: C:/Videos/archivo/2026-11-24_cei_tbow-r2/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r2_9x16_v4.mp4` | 76.9 s | -13.9 LUFS |
+| `r2-sin-apertura_9x16_v4.mp4` | 73.9 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-3062.wav `6b7938d7c408`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-24_cei_tbow-r2/` (97.7 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-24_cei_tbow-r2/` según su `ARCHIVADO.txt`; composiciones: `cei-tbow-r2`, `cei-tbow-r2-sin-apertura`.

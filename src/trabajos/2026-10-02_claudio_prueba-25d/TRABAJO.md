@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | Claudio · marca Bloomie (`src/marcas/bloomie`; personaje de la biblioteca `personajes/bloomie`) |
 | Pieza | prueba-25d (Bloomie hace pesas) |
-| Estado | 🟡 En curso |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-10-02 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** prueba de animación 2,5D: Bloomie hace pesas y dice (en inglés británico) la idea de "Me tengo que poner fuerte para la salida en Redes", con un globo/sticker de historieta cuyo texto acompaña a las palabras a medida que las dice.
@@ -43,3 +43,10 @@
 
 ## Cómo rehacerlo
 1. (a completar: voz, render)
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso
+- **Archivo:** `C:/Videos/archivo/2026-10-02_claudio_prueba-25d/`. Sin entrega final ni borradores en esta PC.
+- **Originales de Mixkit archivados** (sha256): mixkit-2894-boing-hit-sound.wav `9d0611005031`
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-02_claudio_prueba-25d/` según su `ARCHIVADO.txt`; composiciones: `claudio-prueba-25d-pesas`, `claudio-prueba-25d-pesas-alfa`.

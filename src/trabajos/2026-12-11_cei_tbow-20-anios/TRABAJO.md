@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | Cierre "20 years of CEI" para el último reel de The book of wishes |
-| Estado | 🟡 En curso (dos diseños para elegir) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-12-11 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** motion graphic de cierre del último reel de TBOW: el número 20 se forma de a poco con fotos del CEI (primero aparecen las fotos, después se forma el 20 sobre ellas). Debajo, "years of CEI"; a los pocos segundos "CEI" rota por otras palabras ("learning", "love", …). Pedido: dos diseños.
@@ -41,3 +41,9 @@
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-12-11_cei_tbow-20-anios/` desde `C:/Videos/archivo/2026-12-11_cei_tbow-20-anios/` (si el trabajo está cerrado), o rehacer las fotos con `python src/trabajos/2026-12-11_cei_tbow-20-anios/preparar_fotos.py`.
 2. `npx remotion render src/index.ts cei-20-anios-<collage|muro> <tmp>.mp4 --crf=18 --muted` (sin audio).
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (dos diseños para elegir)
+- **Archivo:** `C:/Videos/archivo/2026-12-11_cei_tbow-20-anios/`. Sin entrega final en esta PC: copia de los borradores (out/2026-12-11_cei_tbow-20-anios/revision/) en C:/Videos/archivo/2026-12-11_cei_tbow-20-anios/revision/
+- **Originales de cámara:** no hay en esta PC
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-11_cei_tbow-20-anios/` según su `ARCHIVADO.txt`; composiciones: `cei-20-anios-collage`, `cei-20-anios-muro`, `cei-20-anios-mezcla`.

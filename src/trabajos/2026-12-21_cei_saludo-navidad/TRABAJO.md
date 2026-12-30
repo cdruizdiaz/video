@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | CEI (`src/marcas/cei`) |
 | Pieza | saludo-navidad |
-| Estado | 🟡 Entregada `saludo-navidad_9x16_v3` |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-12-21 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** saludo de Navidad a cámara: recortar para que arranque cuando empieza a hablar y cortar el final cuando se confunde; subtítulos con el criterio del CEI.
@@ -52,3 +52,16 @@
 3. `bash src/trabajos/<ID>/unir_bloomie.sh <placa>.mp4 out/<ID>/final/saludo-navidad_9x16_v3.mp4 out/<ID>/final/bloomie-saludo_9x16_vN.mp4`
 
 Desde la v4: `npx remotion render src/index.ts cei-bloomie-saludo <tmp>.mp4 --crf=18` + `bash scripts/terminar_audio.sh <tmp>.mp4 out/<ID>/final/bloomie-saludo_9x16_vN.mp4` (los pasos 2 y 3 de arriba eran de las v2–v3).
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 Entregada `saludo-navidad_9x16_v3`
+- **Archivo:** `C:/Videos/archivo/2026-12-21_cei_saludo-navidad/`. Copia de las entregas: C:/Videos/archivo/2026-12-21_cei_saludo-navidad/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `saludo-navidad_9x16_v3.mp4` | 12.0 s | -14.3 LUFS |
+| `bloomie-saludo_9x16_v4.mp4` | 14.6 s | -14.2 LUFS |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-21_cei_saludo-navidad/` (26.2 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-21_cei_saludo-navidad/` según su `ARCHIVADO.txt`; composiciones: `cei-saludo-navidad`, `cei-bloomie-saludo`, `cei-saludo-navidad-placa-bloomie`.

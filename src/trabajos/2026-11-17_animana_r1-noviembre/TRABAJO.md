@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | animaná (`src/marcas/animana`) |
 | Pieza | r1-noviembre (Reel 1 de la estrategia de noviembre: entrevista a Adriana Marina) |
-| Estado | 🟢 Entregado: v3 (2026-11-18) |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-11-17 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** reel para las redes de animaná con un fragmento de la entrevista a Adriana Marina, fundadora, y los productos de la temporada. Fuente: `Clientes/Animaná/Noviembre/R1/animana estrategia noviembre v3.md`.
@@ -137,3 +137,16 @@
 1. Restaurar `public/trabajos/2026-11-17_animana_r1-noviembre/` desde `C:/Videos/archivo/2026-11-17_animana_r1-noviembre/` (si el trabajo está cerrado).
 2. Proxies: `ffmpeg -i "Entrevista solo voz.mp4" -vf "fps=30,scale=-2:1080" -c:v libx264 -preset veryfast -crf 20 -g 30 -c:a aac -b:a 192k -ar 48000 crudos/entrevista_voz.mp4`; para el insert, lo mismo con `-an`. Inserts, fotos y voz: `bash src/trabajos/2026-11-17_animana_r1-noviembre/preparar_material.sh`. Subtítulos: `python scripts/alinear.py` (texto del tramo, `--desde 50.0 --hasta 105.4 --json datos/palabras.json`) → `node src/trabajos/2026-11-17_animana_r1-noviembre/armar_subtitulos.mjs`.
 3. `npx remotion render src/index.ts animana-r1-noviembre-reel <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-11-17_animana_r1-noviembre/final/r1-noviembre_9x16_v<N>.mp4`.
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado: v3 (2026-11-18)
+- **Archivo:** `C:/Videos/archivo/2026-11-17_animana_r1-noviembre/`. Copia de las entregas: C:/Videos/archivo/2026-11-17_animana_r1-noviembre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `r1-noviembre_9x16_v3.mp4` | 51.9 s | -14.0 LUFS |
+
+- **Originales de Mixkit archivados** (sha256): mixkit-351-slow-pop.mp3 `82f868158c78`
+- **Originales de cámara:** `C:/Videos/crudos/2026-11-17_animana_r1-noviembre/` (1.65 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-11-17_animana_r1-noviembre/` según su `ARCHIVADO.txt`; composiciones: `animana-r1-noviembre-reel`.

@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | bts-produ |
-| Estado | 🟡 En curso (borrador _b para revisar) |
+| Estado | 🟢 Cerrado (2026-12-30) **sin entrega final en esta PC**, a pedido del usuario |
 | Abierto | 2026-12-21 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** video para el TikTok de RASTRO con el detrás de escena del día de producción (fotos y contenido del equipo).
@@ -46,3 +46,9 @@
 0. `bash src/trabajos/2026-12-21_rastro_bts-produ/limpiar_voz.sh 0270` (voz limpia del clip del micro).
 1. Restaurar `public/trabajos/2026-12-21_rastro_bts-produ/` desde `C:/Videos/archivo/…` (si el trabajo está cerrado) o `bash src/trabajos/2026-12-21_rastro_bts-produ/hacer_proxies.sh`.
 2. `npx remotion render src/index.ts rastro-bts-produ-9x16 <tmp>.mp4 --crf=18` → `bash scripts/terminar_audio.sh <tmp>.mp4 out/2026-12-21_rastro_bts-produ/final/bts-produ_9x16_vN.mp4`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟡 En curso (borrador _b para revisar)
+- **Archivo:** `C:/Videos/archivo/2026-12-21_rastro_bts-produ/`. Sin entrega final en esta PC: copia de los borradores (out/2026-12-21_rastro_bts-produ/revision/) en C:/Videos/archivo/2026-12-21_rastro_bts-produ/revision/
+- **Originales de cámara:** `C:/Videos/crudos/2026-12-21_rastro_bts-produ/` (2.13 GB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-12-21_rastro_bts-produ/` según su `ARCHIVADO.txt`; composiciones: `rastro-bts-produ-9x16`.

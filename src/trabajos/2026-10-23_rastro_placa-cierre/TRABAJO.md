@@ -4,9 +4,9 @@
 |---|---|
 | Cliente / marca | RASTRO (`src/marcas/rastro`) |
 | Pieza | Placa de cierre de los reels |
-| Estado | 🟢 Entregado: papel v2, crema v1, negro v3, petróleo, bordó y turquesa v2 |
+| Estado | 🟢 Cerrado (2026-12-30), a pedido del usuario |
 | Abierto | 2026-10-23 |
-| Cerrado | — |
+| Cerrado | 2026-12-30 |
 
 ## Brief
 - **Objetivo:** placa gráfica para poner **siempre al final de los reels de RASTRO**: logo animado y abajo el eslogan. Varias versiones en los colores de la marca, para elegir la que combine con cada reel.
@@ -61,8 +61,31 @@
 | `placa-cierre-papel_9x16_v2.mp4` y `placa-cierre-negro_9x16_v2.mp4` | 2026-10-23 | **Entrega.** El eslogan entra apenas el logo está listo (1,33 y 1,53 s) |
 | `placa-cierre-crema_9x16_v1.mp4`, `-petroleo_`, `-bordo_`, `-turquesa_9x16_v1.mp4` | 2026-10-23 | **Entrega.** Colores nuevos, con los tiempos de la v2 |
 | `placa-cierre-negro_9x16_v3.mp4`, `-petroleo_`, `-bordo_`, `-turquesa_9x16_v2.mp4` | 2026-10-23 | **Entrega.** Logo todo blanco (figurita blanca) y eslogan blanco |
+| `placa-cierre-petroleo_9x16_v1.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-cierre-bordo_9x16_v1.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-cierre-turquesa_9x16_v1.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-cierre-petroleo_9x16_v2.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-cierre-bordo_9x16_v2.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
+| `placa-cierre-turquesa_9x16_v2.mp4` | 2026-10-23 | anotada al cerrar (estaba en disco sin anotar) |
 
 ## Cómo rehacerlo
 1. Restaurar `public/trabajos/2026-10-23_rastro_placa-cierre/` desde `C:/Videos/archivo/2026-10-23_rastro_placa-cierre/` (si el trabajo está cerrado).
 2. Regenerar audios preparados con los scripts de `src/trabajos/2026-10-23_rastro_placa-cierre/` (si los hay).
 3. `npx remotion render src/index.ts <id-composición> out/2026-10-23_rastro_placa-cierre/final/<salida>_vN.mp4 --crf=18`
+
+## Cierre (2026-12-30)
+- **Estado al cerrar:** 🟢 Entregado: papel v2, crema v1, negro v3, petróleo, bordó y turquesa v2
+- **Archivo:** `C:/Videos/archivo/2026-10-23_rastro_placa-cierre/`. Copia de las entregas: C:/Videos/archivo/2026-10-23_rastro_placa-cierre/final/
+- **Última versión de cada pieza** (medida con `ebur128`):
+
+| Archivo | Duración | Volumen |
+|---|---|---|
+| `placa-cierre-papel_9x16_v2.mp4` | 3.0 s | sin audio |
+| `placa-cierre-negro_9x16_v3.mp4` | 3.0 s | sin audio |
+| `placa-cierre-crema_9x16_v1.mp4` | 3.0 s | sin audio |
+| `placa-cierre-petroleo_9x16_v2.mp4` | 3.0 s | sin audio |
+| `placa-cierre-bordo_9x16_v2.mp4` | 3.0 s | sin audio |
+| `placa-cierre-turquesa_9x16_v2.mp4` | 3.0 s | sin audio |
+
+- **Originales de cámara:** `C:/Videos/crudos/2026-10-23_rastro_placa-cierre/` (0.3 MB, sin tocar)
+- **Para rehacerlo:** restaurar `public/trabajos/2026-10-23_rastro_placa-cierre/` según su `ARCHIVADO.txt`.
